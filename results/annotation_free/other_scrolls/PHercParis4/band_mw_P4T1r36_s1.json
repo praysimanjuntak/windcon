@@ -1,0 +1,20 @@
+{
+ "checkpoint": "$P/arms3/p4/runs/P4T1r36_s1/checkpoint_fitted.ckpt",
+ "meshes": {
+  "0000_mid_band_final": {
+   "nodes": 93723,
+   "winding_median": 49.13660430908203,
+   "spread": 1.8906372070312543,
+   "phase": 0.13660430908203125,
+   "share_within_half_a_winding_of_the_median": 0.5407424004780044,
+   "fit_spacing_voxels": [
+    8.774753303886122,
+    11.507511989552354,
+    16.509627950183425
+   ],
+   "fit_windings_per_100_voxels": 8.35364177917657,
+   "turns_spanned": 6.390950238153719,
+   "fit_windings_per_turn": 1.1113948403271112
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "title": "Where ours_Va loses against team_s1 on strips (every patch of a strip-* family (none is held out))",
+ "source": {
+  "joined": "$NOTES/patch_zones/mac_run/with_new/patches_joined.npz"
+ },
+ "fits": [
+  "ours_Va",
+  "ours_Vb",
+  "team_s1",
+  "team_s2",
+  "cpu_MSEM6_s1",
+  "cpu_WD_s1_Va",
+  "cpu_WD_s1_Vb",
+  "cpu_WE_s1_Va",
+  "cpu_WE_s1_Vb",
+  "cpu_WSc230",
+  "cpu_WSc230_Va",
+  "cpu_WSrel_Va",
+  "cpu_teamsettings_s1",
+  "WG_s1_Va",
+  "WG_s1_Vb",
+  "WG_s1_HxVb",
+  "WH_s1_Va",
+  "WH_s1_Vb",
+  "WH_s1_HxVb",
+  "WG_s2_Va",
+  "WG_s2_Vb",
+  "WL_s1_Va",
+  "WN_s1_Va",
+  "WN_s1_Vb",
+  "WM_s1_Va",
+  "WM_s1_Vb"
+ ],
+ "min_patches": 20,
+ "computed": "deficit of a cell = sum(sat_team_s1 - sat_<ours>) over its strips patches (area units); share = cell deficit / total deficit; cells with fewer than 20 patches not listed",
+ "set": "strips",
+ "total_deficit_area": 889507280.0,
+ "set_area": 6777270240.0,
+ "ours_Va": 0.5763092368587622,
+ "team_s1": 0.7075578441151256,
+ "cells_ours_behind": [
+  {
+   "ring": "900-1000",
+   "z_band": "7000-7500",
+   "n": 1515,
+   "area": 73094400.0,
+   "ours_Va": 0.4532374573154715,
+   "team_s1": 0.6828473863934856,
+   "deficit_area": 16783200.0,
+   "share_of_total_deficit": 0.018867973739349272
+  },
+  {
+   "ring": "1000-1200",
+   "z_band": "6000-6500",
+   "n": 1898,
+   "area": 87544000.0,
+   "ours_Va": 0.5479585122909623,
+   "team_s1": 0.736441560815133,
+   "deficit_area": 16500560.0,
+   "share_of_total_deficit": 0.018550224794112984
+  },
+  {
+   "ring": "800-900",
+   "z_band": "6500-7000",
+   "n": 1388,
+   "area": 80543200.0,
+   "ours_Va": 0.5781761837125915,
+   "team_s1": 0.7822624380456699,
+   "deficit_area": 16437760.0,
+   "share_of_total_deficit": 0.018479623910441743
+  },
+  {
+   "ring": "1000-1200",
+   "z_band": "6500-7000",
+   "n": 2072,
+   "area": 95644800.0,
+   "ours_Va": 0.5597887182575529,
+   "team_s1": 0.7175499347586068,
+   "deficit_area": 15089040.0,
+   "share_of_total_deficit": 0.016963368753991535
+  },
+  {
+   "ring": "900-1000",
+   "z_band": "3500-4000",
+   "n": 1468,
+   "area": 99470400.0,
+   "ours_Va": 0.5910437677942383,
+   "team_s1": 0.7392028181247888,
+   "deficit_area": 14737440.0,
+   "share_of_total_deficit": 0.016568093742864026
+  },
+  {
+   "ring": "700-800",
+   "z_band": "2000-2500",
+   "n": 1309,
+   "area": 80392800.0,
+   "ours_Va": 0.6088037734722512,
+   "team_s1": 0.7914390343413839,
+   "deficit_area": 14682560.0,
+   "share_of_total_deficit": 0.016506396664904194
+  },
+  {
+   "ring": "1000-1200",
+   "z_band": "5500-6000",
+   "n": 2018,
+   "area": 103806400.0,
+   "ours_Va": 0.5510465636030148,
+   "team_s1": 0.6907103993588064,
+   "deficit_area": 14498000.0,
+   "share_of_total_deficit": 0.016298911010599035
+  },
+  {
+   "ring": "800-900",
+   "z_band": "4500-5000",
+   "n": 1556,
+   "area": 89054400.0,
+   "ours_Va": 0.5627355863382382,
+   "team_s1": 0.7254343412565802,
+   "deficit_area": 14489040.0,
+   "share_of_total_deficit": 0.016288838018279062
+  },
+  {
+   "ring": "900-1000",
+   "z_band": "6500-7000",
+   "n": 1495,
+   "area": 92829600.0,
+   "ours_Va": 0.5801597766229737,
+   "team_s1": 0.7357523893240949,
+   "deficit_area": 14443600.0,
+   "share_of_total_deficit": 0.01623775355722777
+  },
+  {
+   "ring": "800-900",
+   "z_band": "3500-4000",
+   "n": 1444,
+   "area": 95255200.0,
+   "ours_Va": 0.5824874652512408,
+   "team_s1": 0.7300926353626889,
+   "deficit_area": 14060160.0,
+   "share_of_total_deficit": 0.015806683448391787
+  }
+ ],
+ "cells_ours_ahead": [
+  {
+   "ring": "400-500",
+   "z_band": "7500-8000",
+   "n": 537,
+   "area": 22586400.0,
+   "ours_Va": 0.5692487514610562,
+   "team_s1": 0.44808911557397374,
+   "deficit_area": -2736560.0,
+   "share_of_total_deficit": -0.0030764897168688715
+  },
+  {
+   "ring": "0-230",
+   "z_band": "7500-8000",
+   "n": 200,
+   "area": 6452800.0,
+   "ours_Va": 0.5726506322836598,
+   "team_s1": 0.19644185469873543,
+   "deficit_area": -2427600.0,
+   "share_of_total_deficit": -0.0027291513566926624
+  },
+  {
+   "ring": "400-500",
+   "z_band": "7000-7500",
+   "n": 605,
+   "area": 26612800.0,
+   "ours_Va": 0.5611224673841159,
+   "team_s1": 0.4872602657367883,
+   "deficit_area": -1965680.0,
+   "share_of_total_deficit": -0.002209852627625487
+  },
+  {
+   "ring": "0-230",
+   "z_band": "7000-7500",
+   "n": 255,
+   "area": 8006400.0,
+   "ours_Va": 0.48327338129496406,
+   "team_s1": 0.3469324540367706,
+   "deficit_area": -1091600.0,
+   "share_of_total_deficit": -0.0012271962518395577
+  },
+  {
+   "ring": "400-500",
+   "z_band": "6500-7000",
+   "n": 556,
+   "area": 23191200.0,
+   "ours_Va": 0.5253371968677775,
+   "team_s1": 0.48513229155886717,
+   "deficit_area": -932400.0,
+   "share_of_total_deficit": -0.0010482207632971819
+  },
+  {
+   "ring": "230-300",
+   "z_band": "1000-1500",
+   "n": 114,
+   "area": 3740000.0,
+   "ours_Va": 0.5385668449197861,
+   "team_s1": 0.32301604278074864,
+   "deficit_area": -806160.0,
+   "share_of_total_deficit": -0.0009062994965032777
+  },
+  {
+   "ring": "230-300",
+   "z_band": "3000-3500",
+   "n": 183,
+   "area": 8568800.0,
+   "ours_Va": 0.5570441602091308,
+   "team_s1": 0.47070301559144806,
+   "deficit_area": -739840.0,
+   "share_of_total_deficit": -0.0008317413658491924
+  },
+  {
+   "ring": "0-230",
+   "z_band": "6500-7000",
+   "n": 194,
+   "area": 5894400.0,
+   "ours_Va": 0.44458469055374594,
+   "team_s1": 0.3349619978284473,
+   "deficit_area": -646160.0,
+   "share_of_total_deficit": -0.0007264246336466184
+  },
+  {
+   "ring": "230-300",
+   "z_band": "6500-7000",
+   "n": 159,
+   "area": 4627200.0,
+   "ours_Va": 0.48208852005532504,
+   "team_s1": 0.3568637621023513,
+   "deficit_area": -579440.0,
+   "share_of_total_deficit": -0.0006514168158353915
+  },
+  {
+   "ring": "230-300",
+   "z_band": "2000-2500",
+   "n": 140,
+   "area": 6189600.0,
+   "ours_Va": 0.5514669768644177,
+   "team_s1": 0.47994054543104564,
+   "deficit_area": -442720.0,
+   "share_of_total_deficit": -0.0004977137455243762
+  }
+ ],
+ "regions": {
+  "inside radius 230 (r_med < 230)": {
+   "n": 3181,
+   "area_share": 0.01790372756332644,
+   "deficit_share": 0.002556291613487413,
+   "ours_Va": 0.44468494722198415,
+   "team_s1": 0.46342460424729515
+  },
+  "radius 300-700 above z 4700 (300 <= r_med < 700, z_med >= 4700)": {
+   "n": 18930,
+   "area_share": 0.1322023717915076,
+   "deficit_share": 0.09136509821482293,
+   "ours_Va": 0.5697562600226436,
+   "team_s1": 0.6604622112853628
+  },
+  "beyond radius 1000 (r_med >= 1000)": {
+   "n": 30156,
+   "area_share": 0.19396635421756475,
+   "deficit_share": 0.21896661711413987,
+   "ours_Va": 0.5350713210723204,
+   "team_s1": 0.6832365203812311
+  },
+  "below z 1500 (z_med < 1500)": {
+   "n": 8922,
+   "area_share": 0.06287024493802684,
+   "deficit_share": 0.058353923758780256,
+   "ours_Va": 0.5966672099026156,
+   "team_s1": 0.7184874959351181
+  },
+  "above z 6500 (z_med >= 6500)": {
+   "n": 32113,
+   "area_share": 0.20675403966184475,
+   "deficit_share": 0.18443999693852983,
+   "ours_Va": 0.5335482305520586,
+   "team_s1": 0.6506317601418184
+  },
+  "hand-traced lines zone (1900 <= z_med < 4400, r_med >= 690)": {
+   "n": 28588,
+   "area_share": 0.24717621412127724,
+   "deficit_share": 0.2767224569539217,
+   "ours_Va": 0.5922138994018553,
+   "team_s1": 0.7391513270215738
+  }
+ }
+}

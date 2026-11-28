@@ -1,0 +1,560 @@
+{
+ "checkpoint": "$P/p139/runs/139T1r36_s1/checkpoint_fitted.ckpt",
+ "meshes": {
+  "w023_20260311000000": {
+   "nodes": 22222,
+   "winding_median": 46.003387451171875,
+   "spread": 0.5312231063842745,
+   "phase": 0.003387451171875,
+   "share_within_half_a_winding_of_the_median": 0.9887498874988749,
+   "fit_spacing_voxels": [
+    13.235551768622443,
+    21.044333393541653,
+    40.38700942289963
+   ],
+   "fit_windings_per_100_voxels": 4.735992806647056,
+   "turns_spanned": 1.2153430585573946,
+   "fit_windings_per_turn": 1.141825643642347
+  },
+  "w024_20260215000000": {
+   "nodes": 23182,
+   "winding_median": 46.02121925354004,
+   "spread": 0.5805622100830021,
+   "phase": 0.021219253540039062,
+   "share_within_half_a_winding_of_the_median": 0.9903373306876024,
+   "fit_spacing_voxels": [
+    13.087405317833147,
+    20.47700044719783,
+    40.05753197381806
+   ],
+   "fit_windings_per_100_voxels": 4.800265925633243,
+   "turns_spanned": 1.218458639860922,
+   "fit_windings_per_turn": 0.8815724315655243
+  },
+  "w025_20250108000000": {
+   "nodes": 24000,
+   "winding_median": 48.05952453613281,
+   "spread": 0.6952833175659237,
+   "phase": 0.0595245361328125,
+   "share_within_half_a_winding_of_the_median": 0.9695833333333334,
+   "fit_spacing_voxels": [
+    11.822533909102184,
+    18.21828211841543,
+    32.91421123500985
+   ],
+   "fit_windings_per_100_voxels": 4.994318990071392,
+   "turns_spanned": 1.2207206751911701,
+   "fit_windings_per_turn": 1.166485231040393
+  },
+  "w026_20250108000001": {
+   "nodes": 26207,
+   "winding_median": 49.02979278564453,
+   "spread": 0.7719657897949261,
+   "phase": 0.02979278564453125,
+   "share_within_half_a_winding_of_the_median": 0.9492120425840425,
+   "fit_spacing_voxels": [
+    9.829733423742002,
+    15.566861392973523,
+    28.78821024002405
+   ],
+   "fit_windings_per_100_voxels": 5.389331147278317,
+   "turns_spanned": 1.2974792233165413,
+   "fit_windings_per_turn": 0.9173377522935937
+  },
+  "w027_20250108000002": {
+   "nodes": 25602,
+   "winding_median": 48.99259948730469,
+   "spread": 0.8812309265136733,
+   "phase": 0.0074005126953125,
+   "share_within_half_a_winding_of_the_median": 0.9265682368564956,
+   "fit_spacing_voxels": [
+    9.729288370784351,
+    15.492743688877528,
+    27.539352730573142
+   ],
+   "fit_windings_per_100_voxels": 5.506034925857078,
+   "turns_spanned": 1.2456746100554563,
+   "fit_windings_per_turn": 0.895006170214666
+  },
+  "w028_20250108000003": {
+   "nodes": 25996,
+   "winding_median": 51.046403884887695,
+   "spread": 0.8229513168334961,
+   "phase": 0.04640388488769531,
+   "share_within_half_a_winding_of_the_median": 0.9402600400061548,
+   "fit_spacing_voxels": [
+    10.068496345111766,
+    15.454325718496683,
+    26.07169008675228
+   ],
+   "fit_windings_per_100_voxels": 5.684287031395574,
+   "turns_spanned": 1.2231983168262186,
+   "fit_windings_per_turn": 1.0566021181200234
+  },
+  "w029_20250108000004": {
+   "nodes": 26257,
+   "winding_median": 52.025516510009766,
+   "spread": 0.7786285400390653,
+   "phase": 0.025516510009765625,
+   "share_within_half_a_winding_of_the_median": 0.949461096088662,
+   "fit_spacing_voxels": [
+    10.120207969769998,
+    15.682924283629625,
+    28.257448885206532
+   ],
+   "fit_windings_per_100_voxels": 5.8090538142238755,
+   "turns_spanned": 1.208868750702261,
+   "fit_windings_per_turn": 0.7796011497137052
+  },
+  "w030_20250108000005": {
+   "nodes": 26524,
+   "winding_median": 52.99978065490723,
+   "spread": 0.647160339355473,
+   "phase": 0.0002193450927734375,
+   "share_within_half_a_winding_of_the_median": 0.9803197104509124,
+   "fit_spacing_voxels": [
+    10.16981437767564,
+    16.237859266600594,
+    27.57117766256146
+   ],
+   "fit_windings_per_100_voxels": 5.977950627139027,
+   "turns_spanned": 1.1824267832362967,
+   "fit_windings_per_turn": 1.071735827129283
+  },
+  "w031_20260130000000": {
+   "nodes": 26857,
+   "winding_median": 54.06142807006836,
+   "spread": 0.7257652282714844,
+   "phase": 0.061428070068359375,
+   "share_within_half_a_winding_of_the_median": 0.954834866142905,
+   "fit_spacing_voxels": [
+    9.699185179796986,
+    15.934231420908269,
+    29.260000301827795
+   ],
+   "fit_windings_per_100_voxels": 6.1673150497530065,
+   "turns_spanned": 1.168511562949239,
+   "fit_windings_per_turn": 0.9564628042808824
+  },
+  "w032_20260203000000": {
+   "nodes": 27235,
+   "winding_median": 55.04753494262695,
+   "spread": 0.8914005279541044,
+   "phase": 0.047534942626953125,
+   "share_within_half_a_winding_of_the_median": 0.9189645676519185,
+   "fit_spacing_voxels": [
+    8.851786593708898,
+    14.208058102452245,
+    25.39001790327289
+   ],
+   "fit_windings_per_100_voxels": 6.329095316931537,
+   "turns_spanned": 1.163618225700365,
+   "fit_windings_per_turn": 0.9495364738686181
+  },
+  "w033_20260219000000": {
+   "nodes": 27554,
+   "winding_median": 56.08980369567871,
+   "spread": 1.4059181213378906,
+   "phase": 0.08980369567871094,
+   "share_within_half_a_winding_of_the_median": 0.8064164912535385,
+   "fit_spacing_voxels": [
+    8.314350869953298,
+    12.55497718129607,
+    22.251280127220088
+   ],
+   "fit_windings_per_100_voxels": 6.455772877187502,
+   "turns_spanned": 1.1493507384068637,
+   "fit_windings_per_turn": 0.8066960344960709
+  },
+  "w034_20260303000000": {
+   "nodes": 27705,
+   "winding_median": 57.130306243896484,
+   "spread": 1.4570579528808594,
+   "phase": 0.13030624389648438,
+   "share_within_half_a_winding_of_the_median": 0.7887024002887565,
+   "fit_spacing_voxels": [
+    8.240098367830608,
+    12.329733257294711,
+    19.529591684795918
+   ],
+   "fit_windings_per_100_voxels": 6.5259446678290045,
+   "turns_spanned": 1.1522763550741004,
+   "fit_windings_per_turn": 0.9197411591290039
+  },
+  "w035_20260317000000": {
+   "nodes": 19020,
+   "winding_median": 58.013587951660156,
+   "spread": 1.0279159545898438,
+   "phase": 0.01358795166015625,
+   "share_within_half_a_winding_of_the_median": 0.8961619348054679,
+   "fit_spacing_voxels": [
+    8.417179279594977,
+    13.134947576755897,
+    29.837068486388656
+   ],
+   "fit_windings_per_100_voxels": 6.406901049130827,
+   "turns_spanned": 0.8452389217127745,
+   "fit_windings_per_turn": 1.1449434377584775
+  },
+  "w036_20260316000000": {
+   "nodes": 25971,
+   "winding_median": 58.00931930541992,
+   "spread": 1.0663948059082031,
+   "phase": 0.009319305419921875,
+   "share_within_half_a_winding_of_the_median": 0.898232644103038,
+   "fit_spacing_voxels": [
+    8.135761691562598,
+    12.845198105907333,
+    25.929082857749872
+   ],
+   "fit_windings_per_100_voxels": 6.518143872641747,
+   "turns_spanned": 1.083818867238544,
+   "fit_windings_per_turn": 1.1691778004581426
+  },
+  "w037_20260310000000": {
+   "nodes": 26751,
+   "winding_median": 60.031578063964844,
+   "spread": 0.9714412689208984,
+   "phase": 0.03157806396484375,
+   "share_within_half_a_winding_of_the_median": 0.9089753654069007,
+   "fit_spacing_voxels": [
+    8.810822642344649,
+    13.32320241922163,
+    21.463330764296224
+   ],
+   "fit_windings_per_100_voxels": 6.50259552011239,
+   "turns_spanned": 1.103890895934442,
+   "fit_windings_per_turn": 1.139126094243387
+  },
+  "w038_20260306000000": {
+   "nodes": 27660,
+   "winding_median": 60.07806205749512,
+   "spread": 1.0997522354125948,
+   "phase": 0.07806205749511719,
+   "share_within_half_a_winding_of_the_median": 0.8765726681127982,
+   "fit_spacing_voxels": [
+    9.359778631469679,
+    13.771774177660742,
+    26.979748232881285
+   ],
+   "fit_windings_per_100_voxels": 6.425020256577014,
+   "turns_spanned": 1.1220381014312397,
+   "fit_windings_per_turn": 1.2381249496975708
+  },
+  "w039_20260302000000": {
+   "nodes": 28918,
+   "winding_median": 61.1872444152832,
+   "spread": 1.2250547409057617,
+   "phase": 0.18724441528320312,
+   "share_within_half_a_winding_of_the_median": 0.8139912857044056,
+   "fit_spacing_voxels": [
+    9.374413862399784,
+    15.051582203529724,
+    29.94442805083285
+   ],
+   "fit_windings_per_100_voxels": 6.22564615412875,
+   "turns_spanned": 1.1465212939661042,
+   "fit_windings_per_turn": 1.0652004935971666
+  },
+  "w040_20250831000000": {
+   "nodes": 29925,
+   "winding_median": 63.93122482299805,
+   "spread": 1.7930938720703153,
+   "phase": 0.06877517700195312,
+   "share_within_half_a_winding_of_the_median": 0.7090392648287385,
+   "fit_spacing_voxels": [
+    9.445269150392736,
+    15.175529874885125,
+    25.887888999987656
+   ],
+   "fit_windings_per_100_voxels": 5.88980799009708,
+   "turns_spanned": 1.1657269511112816,
+   "fit_windings_per_turn": 1.1515979388585145
+  },
+  "w041_20260108000000": {
+   "nodes": 30160,
+   "winding_median": 64.18440628051758,
+   "spread": 1.5221422195434613,
+   "phase": 0.18440628051757812,
+   "share_within_half_a_winding_of_the_median": 0.6289124668435013,
+   "fit_spacing_voxels": [
+    9.991024488015052,
+    15.442263228428788,
+    28.763256110664624
+   ],
+   "fit_windings_per_100_voxels": 5.608184347513805,
+   "turns_spanned": 1.1490950610273467,
+   "fit_windings_per_turn": 1.0335558222501744
+  },
+  "w042_20260206000000": {
+   "nodes": 29376,
+   "winding_median": 64.39077377319336,
+   "spread": 1.5183677673339844,
+   "phase": 0.3907737731933594,
+   "share_within_half_a_winding_of_the_median": 0.5282883986928104,
+   "fit_spacing_voxels": [
+    10.152656419663522,
+    15.687910312360525,
+    28.74464760547164
+   ],
+   "fit_windings_per_100_voxels": 5.598098429680061,
+   "turns_spanned": 1.1294140227159364,
+   "fit_windings_per_turn": 1.1802909314798504
+  },
+  "w043_20260112000000": {
+   "nodes": 30681,
+   "winding_median": 65.44383239746094,
+   "spread": 1.4789352416992188,
+   "phase": 0.4438323974609375,
+   "share_within_half_a_winding_of_the_median": 0.5526873309214172,
+   "fit_spacing_voxels": [
+    10.70259456590524,
+    16.89044957394372,
+    31.95124626729234
+   ],
+   "fit_windings_per_100_voxels": 5.480706917296134,
+   "turns_spanned": 1.135855118776231,
+   "fit_windings_per_turn": 0.8688279042590001
+  },
+  "w044_20260115000000": {
+   "nodes": 30805,
+   "winding_median": 66.47840881347656,
+   "spread": 1.4890228271484318,
+   "phase": 0.4784088134765625,
+   "share_within_half_a_winding_of_the_median": 0.5256614186008765,
+   "fit_spacing_voxels": [
+    10.991477905337456,
+    17.135274700134,
+    31.33370031742413
+   ],
+   "fit_windings_per_100_voxels": 5.422602270040348,
+   "turns_spanned": 1.1264460019576028,
+   "fit_windings_per_turn": 0.8824386080578119
+  },
+  "w045_20260126000000": {
+   "nodes": 31015,
+   "winding_median": 68.97813415527344,
+   "spread": 1.4650611877441406,
+   "phase": 0.0218658447265625,
+   "share_within_half_a_winding_of_the_median": 0.7682089311623408,
+   "fit_spacing_voxels": [
+    11.010718002445389,
+    17.555265365710873,
+    34.42604448625153
+   ],
+   "fit_windings_per_100_voxels": 5.288705250779105,
+   "turns_spanned": 1.108844528575489,
+   "fit_windings_per_turn": 1.8781007252695714
+  },
+  "w046_20260325000000": {
+   "nodes": 31118,
+   "winding_median": 69.08354949951172,
+   "spread": 1.5045574188232393,
+   "phase": 0.08354949951171875,
+   "share_within_half_a_winding_of_the_median": 0.7193585706022237,
+   "fit_spacing_voxels": [
+    10.670292031301397,
+    17.419942191736663,
+    34.45670140799819
+   ],
+   "fit_windings_per_100_voxels": 5.283992792204701,
+   "turns_spanned": 1.1064365833290966,
+   "fit_windings_per_turn": 0.7456416133109717
+  },
+  "w047_20260206000001": {
+   "nodes": 31497,
+   "winding_median": 70.00487518310547,
+   "spread": 0.7536422729492216,
+   "phase": 0.00487518310546875,
+   "share_within_half_a_winding_of_the_median": 0.9434549322157666,
+   "fit_spacing_voxels": [
+    10.782095103418918,
+    17.455029713848152,
+    31.27454284865378
+   ],
+   "fit_windings_per_100_voxels": 5.482018820734385,
+   "turns_spanned": 1.0762242281184253,
+   "fit_windings_per_turn": 0.8812735137148101
+  },
+  "w048_20260219000001": {
+   "nodes": 31820,
+   "winding_median": 71.00092315673828,
+   "spread": 0.9286251068115234,
+   "phase": 0.00092315673828125,
+   "share_within_half_a_winding_of_the_median": 0.9153048397234443,
+   "fit_spacing_voxels": [
+    10.978933701888847,
+    16.85650901842266,
+    29.416372103461818
+   ],
+   "fit_windings_per_100_voxels": 5.699181809792112,
+   "turns_spanned": 1.0576709299299751,
+   "fit_windings_per_turn": 1.0210079331159594
+  },
+  "w049_20260318000000": {
+   "nodes": 35371,
+   "winding_median": 72.96378326416016,
+   "spread": 0.8430709838867188,
+   "phase": 0.03621673583984375,
+   "share_within_half_a_winding_of_the_median": 0.9344943597862656,
+   "fit_spacing_voxels": [
+    11.044617653254686,
+    15.851728673146987,
+    26.15007083617705
+   ],
+   "fit_windings_per_100_voxels": 5.829096558029727,
+   "turns_spanned": 1.1817460214446849,
+   "fit_windings_per_turn": 0.9366318386210579
+  },
+  "w050_20260302000001": {
+   "nodes": 14018,
+   "winding_median": 73.95853424072266,
+   "spread": 0.7159221649169893,
+   "phase": 0.04146575927734375,
+   "share_within_half_a_winding_of_the_median": 0.9669710372378371,
+   "fit_spacing_voxels": [
+    10.155798119110113,
+    13.907212392901668,
+    20.488403446726196
+   ],
+   "fit_windings_per_100_voxels": 6.602872648506707,
+   "turns_spanned": 0.4918479655843452,
+   "fit_windings_per_turn": 1.5301408713178457
+  },
+  "w051_20260306000001": {
+   "nodes": 36758,
+   "winding_median": 73.9863510131836,
+   "spread": 0.6389854431152315,
+   "phase": 0.01364898681640625,
+   "share_within_half_a_winding_of_the_median": 0.9764132977855161,
+   "fit_spacing_voxels": [
+    10.326992813943036,
+    14.359727205499713,
+    21.307150236060213
+   ],
+   "fit_windings_per_100_voxels": 6.266819435701679,
+   "turns_spanned": 1.1426833347804832,
+   "fit_windings_per_turn": 1.0583675418527236
+  },
+  "w052_20260227000000": {
+   "nodes": 37097,
+   "winding_median": 74.95628356933594,
+   "spread": 0.6122390747070199,
+   "phase": 0.0437164306640625,
+   "share_within_half_a_winding_of_the_median": 0.9630697900099738,
+   "fit_spacing_voxels": [
+    9.748736056948836,
+    13.813956561686553,
+    23.322419928825624
+   ],
+   "fit_windings_per_100_voxels": 6.371074986757756,
+   "turns_spanned": 1.1431442966584684,
+   "fit_windings_per_turn": 0.9743933899649032
+  },
+  "w053_20260220000000": {
+   "nodes": 39069,
+   "winding_median": 75.96393585205078,
+   "spread": 0.7409332275390597,
+   "phase": 0.03606414794921875,
+   "share_within_half_a_winding_of_the_median": 0.9466840717704574,
+   "fit_spacing_voxels": [
+    9.193841405674604,
+    13.731826455913358,
+    25.60500097675327
+   ],
+   "fit_windings_per_100_voxels": 6.45239846545586,
+   "turns_spanned": 1.2378317403592907,
+   "fit_windings_per_turn": 1.0287607542151493
+  },
+  "w054_20260206000002": {
+   "nodes": 41593,
+   "winding_median": 76.98344421386719,
+   "spread": 0.9517440795898438,
+   "phase": 0.0165557861328125,
+   "share_within_half_a_winding_of_the_median": 0.9114995311711105,
+   "fit_spacing_voxels": [
+    8.820420507711024,
+    13.620700405279019,
+    25.671134648356063
+   ],
+   "fit_windings_per_100_voxels": 6.413055250848122,
+   "turns_spanned": 1.2720875106403664,
+   "fit_windings_per_turn": 1.0057516849592498
+  },
+  "w055_20251226000000": {
+   "nodes": 39157,
+   "winding_median": 77.96202087402344,
+   "spread": 0.9202880859375,
+   "phase": 0.0379791259765625,
+   "share_within_half_a_winding_of_the_median": 0.9153918839543377,
+   "fit_spacing_voxels": [
+    8.603982899951587,
+    13.895233425652306,
+    25.16381089512839
+   ],
+   "fit_windings_per_100_voxels": 6.3462927354952265,
+   "turns_spanned": 1.1807142075340682,
+   "fit_windings_per_turn": 0.9675707157793833
+  },
+  "w056_20260115000001": {
+   "nodes": 36912,
+   "winding_median": 78.993896484375,
+   "spread": 1.2567413330078097,
+   "phase": 0.006103515625,
+   "share_within_half_a_winding_of_the_median": 0.8583387516254877,
+   "fit_spacing_voxels": [
+    8.798402389702797,
+    13.992767257829911,
+    29.649267658202795
+   ],
+   "fit_windings_per_100_voxels": 6.226625107574364,
+   "turns_spanned": 1.0850935133469022,
+   "fit_windings_per_turn": 1.1804189026073395
+  },
+  "w057_20260127000000": {
+   "nodes": 37519,
+   "winding_median": 80.02825927734375,
+   "spread": 1.1031906127929716,
+   "phase": 0.02825927734375,
+   "share_within_half_a_winding_of_the_median": 0.8888563128015139,
+   "fit_spacing_voxels": [
+    9.503419989720726,
+    14.119573416327249,
+    26.047177128657477
+   ],
+   "fit_windings_per_100_voxels": 6.203221234140456,
+   "turns_spanned": 1.0707247874717032,
+   "fit_windings_per_turn": 1.1794019546997754
+  },
+  "w058_20260210000000": {
+   "nodes": 37900,
+   "winding_median": 80.99517822265625,
+   "spread": 1.020430755615223,
+   "phase": 0.00482177734375,
+   "share_within_half_a_winding_of_the_median": 0.9014511873350923,
+   "fit_spacing_voxels": [
+    9.825560912079427,
+    14.797646095877845,
+    27.120074940514908
+   ],
+   "fit_windings_per_100_voxels": 6.188634755098719,
+   "turns_spanned": 1.0653463170642814,
+   "fit_windings_per_turn": 1.3039597446278997
+  },
+  "w059_20250223000000": {
+   "nodes": 38700,
+   "winding_median": 82.01428604125977,
+   "spread": 1.7521232604980383,
+   "phase": 0.014286041259765625,
+   "share_within_half_a_winding_of_the_median": 0.8269250645994832,
+   "fit_spacing_voxels": [
+    10.25291628029717,
+    15.641983415378856,
+    26.73915656118769
+   ],
+   "fit_windings_per_100_voxels": 6.096492796721495,
+   "turns_spanned": 1.0570453794657402,
+   "fit_windings_per_turn": 1.0749480986996491
+  }
+ }
+}

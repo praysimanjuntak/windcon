@@ -1,0 +1,259 @@
+2026-11-22 04:48:23 UTC driver: attempt 1: SEED_FIT=team SEED=1 SCROLL_KEYS=$POD/windcon/experiments/annotation_free/configs/scroll_PHerc0332.json SCORE='bash $POD/windcon/experiments/annotation_free/score/score332_all.sh {dir}' bash $POD/windcon/experiments/annotation_free/annotation_free_fit.sh $POD/data/PHerc0332 $POD/out/whole_s1 https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr 2 9.596 690 8395
+2026-11-22 04:48:23 annotation_free_fit: wrote $POD/out/whole_s1/configs/team_s1_Va.json
+2026-11-22 04:48:23 annotation_free_fit: wrote $POD/out/whole_s1/configs/team_s1_Vb.json
+2026-11-22 04:48:23 annotation_free_fit: wrote $POD/out/whole_s1/configs/rays_team_s1_Va.json
+2026-11-22 04:48:23 annotation_free_fit: wrote $POD/out/whole_s1/configs/rays_team_s1_Vb.json
+2026-11-22 04:48:23 annotation_free_fit: step 1: team_s1 (team) on $POD/data/PHerc0332
+2026-11-22 04:48:23 team_s1: team_s1_Va: fresh start
+exit=0 elapsed=3393s peak_gpu_MiB=13767
+2026-11-22 05:44:56 team_s1: team_s1 starts from $POD/out/whole_s1/runs/team_s1_Va/checkpoint_fitted.ckpt
+2026-11-22 05:44:56 team_s1: team_s1: resuming from autosave_0.ckpt
+exit=0 elapsed=7673s peak_gpu_MiB=12629
+2026-11-22 07:52:49 team_s1: scoring: bash $POD/windcon/experiments/annotation_free/score/score332_all.sh $POD/out/whole_s1/runs/team_s1
+2026-11-22 07:53:49 team_s1: scored ($POD/out/whole_s1/runs/team_s1/score.log)
+2026-11-22 07:53:49 team_s1: finished: exit=0 elapsed=7673s peak_gpu_MiB=12629
+2026-11-22 07:53:49 annotation_free_fit: step 2: the store $POD/out/whole_s1/store_team_s1 from $POD/out/whole_s1/runs/team_s1
+2026-11-22 07:53:49 store_from_fit: $POD/out/whole_s1/runs/team_s1: finished 2026-11-22 07:53:49
+2026-11-22 07:53:49 store_from_fit: seed dataset $POD/data/PHerc0332 (from $POD/out/whole_s1/runs/team_s1/fit.log): $POD/out/whole_s1/store_team_s1/seed_dataset links spiral-scroll.json, umbilicus.json, tracks, lasagna_inputs
+2026-11-22 07:53:49 store_from_fit: fetching the scan rows of z 690-8395 into the cache (24 threads)
+done: 0 chunks asked in 0 s, 0 exist (0.0 GiB if stored raw), 0 missing in the scan
+2026-11-22 07:53:50 store_from_fit: the card: 24055 MiB free
+2026-11-22 07:53:50 store_from_fit: rays_for_scroll.sh steps 1-4: $POD/out/whole_s1/store_team_s1/seed_dataset $POD/out/whole_s1/runs/team_s1 $POD/out/whole_s1/store_team_s1 https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr 2 9.596
+2026-11-22 07:53:50 store_from_fit: rays: step 1.0004 voxels, z 690-8395
+[seed] inverse-transforming 106,920 surface points (17 windings)
+[seed] winding 1: 161 rays
+[seed] winding 9: 964 rays
+[seed] winding 17: 1687 rays
+[seed] winding 25: 2501 rays
+[seed] winding 33: 3230 rays
+[seed] winding 41: 3953 rays
+[seed] winding 49: 4746 rays
+[seed] winding 57: 5479 rays
+[seed] winding 65: 6287 rays
+[seed] winding 73: 7014 rays
+[seed] winding 81: 7741 rays
+[seed] winding 89: 8570 rays
+[seed] winding 97: 9315 rays
+[seed] winding 105: 10125 rays
+[seed] winding 113: 10854 rays
+[seed] winding 121: 11664 rays
+[seed] winding 129: 12393 rays
+106,684 slabs, 9 ray(s) each, batch 1
+07:54:44 512/106,684 slabs  10.35 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.09 s)  4,348 rays, 35,178 crossings in this part  GPU peak 3,799 MiB
+07:55:35 1,024/106,684 slabs  9.98 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.10 s)  4,608 rays, 38,789 crossings in this part  GPU peak 4,005 MiB
+07:56:24 1,536/106,684 slabs  10.51 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.09 s)  4,165 rays, 49,094 crossings in this part  GPU peak 4,005 MiB
+07:57:15 2,048/106,684 slabs  10.02 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 59,303 crossings in this part  GPU peak 4,005 MiB
+07:58:07 2,560/106,684 slabs  9.86 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.10 s)  4,608 rays, 57,605 crossings in this part  GPU peak 4,005 MiB
+07:58:55 3,072/106,684 slabs  10.68 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.09 s)  3,862 rays, 47,682 crossings in this part  GPU peak 4,005 MiB
+07:59:45 3,584/106,684 slabs  10.21 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.10 s)  4,608 rays, 67,561 crossings in this part  GPU peak 4,005 MiB
+08:00:36 4,096/106,684 slabs  9.97 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 67,432 crossings in this part  GPU peak 4,005 MiB
+08:01:28 4,608/106,684 slabs  9.93 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.10 s)  4,608 rays, 64,820 crossings in this part  GPU peak 4,005 MiB
+08:02:20 5,120/106,684 slabs  9.82 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 61,041 crossings in this part  GPU peak 4,005 MiB
+08:03:06 5,632/106,684 slabs  11.12 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.09 s)  3,598 rays, 49,763 crossings in this part  GPU peak 4,014 MiB
+08:03:56 6,144/106,684 slabs  10.15 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 76,555 crossings in this part  GPU peak 4,082 MiB
+08:04:46 6,656/106,684 slabs  10.22 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.10 s)  4,608 rays, 78,438 crossings in this part  GPU peak 4,088 MiB
+08:05:38 7,168/106,684 slabs  9.97 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 72,344 crossings in this part  GPU peak 4,099 MiB
+08:06:29 7,680/106,684 slabs  9.92 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 71,282 crossings in this part  GPU peak 4,101 MiB
+08:07:21 8,192/106,684 slabs  9.95 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 67,101 crossings in this part  GPU peak 4,208 MiB
+08:08:04 8,704/106,684 slabs  11.89 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.08 s)  3,180 rays, 40,349 crossings in this part  GPU peak 4,208 MiB
+08:08:55 9,216/106,684 slabs  10.00 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,600 rays, 88,828 crossings in this part  GPU peak 4,208 MiB
+08:09:46 9,728/106,684 slabs  10.01 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 92,698 crossings in this part  GPU peak 4,208 MiB
+08:10:38 10,240/106,684 slabs  10.00 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.10 s)  4,608 rays, 90,178 crossings in this part  GPU peak 4,208 MiB
+08:11:29 10,752/106,684 slabs  9.87 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 84,120 crossings in this part  GPU peak 4,318 MiB
+08:12:21 11,264/106,684 slabs  9.90 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 79,572 crossings in this part  GPU peak 4,318 MiB
+08:13:12 11,776/106,684 slabs  9.97 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.10 s)  4,608 rays, 75,207 crossings in this part  GPU peak 4,318 MiB
+08:14:06 12,288/106,684 slabs  9.64 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.10 s)  4,597 rays, 70,180 crossings in this part  GPU peak 4,318 MiB
+08:14:50 12,800/106,684 slabs  11.62 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.08 s)  2,612 rays, 34,665 crossings in this part  GPU peak 4,318 MiB
+08:16:34 13,312/106,684 slabs  4.92 slabs/s  (scan 0.43 s per slab over 8 threads, model 0.20 s)  4,608 rays, 98,388 crossings in this part  GPU peak 4,318 MiB
+08:18:29 13,824/106,684 slabs  4.44 slabs/s  (scan 0.48 s per slab over 8 threads, model 0.22 s)  4,608 rays, 101,216 crossings in this part  GPU peak 4,318 MiB
+08:20:25 14,336/106,684 slabs  4.41 slabs/s  (scan 0.49 s per slab over 8 threads, model 0.22 s)  4,608 rays, 102,180 crossings in this part  GPU peak 4,318 MiB
+08:22:22 14,848/106,684 slabs  4.37 slabs/s  (scan 0.49 s per slab over 8 threads, model 0.23 s)  4,608 rays, 92,994 crossings in this part  GPU peak 4,318 MiB
+08:24:20 15,360/106,684 slabs  4.34 slabs/s  (scan 0.50 s per slab over 8 threads, model 0.23 s)  4,608 rays, 89,014 crossings in this part  GPU peak 4,318 MiB
+08:26:20 15,872/106,684 slabs  4.29 slabs/s  (scan 0.52 s per slab over 8 threads, model 0.23 s)  4,608 rays, 82,498 crossings in this part  GPU peak 4,318 MiB
+08:28:39 16,384/106,684 slabs  3.68 slabs/s  (scan 0.60 s per slab over 8 threads, model 0.27 s)  4,608 rays, 82,066 crossings in this part  GPU peak 4,318 MiB
+08:31:03 16,896/106,684 slabs  3.56 slabs/s  (scan 0.66 s per slab over 8 threads, model 0.27 s)  4,608 rays, 69,957 crossings in this part  GPU peak 4,318 MiB
+08:33:11 17,408/106,684 slabs  3.99 slabs/s  (scan 0.78 s per slab over 8 threads, model 0.23 s)  2,332 rays, 32,181 crossings in this part  GPU peak 4,458 MiB
+08:35:52 17,920/106,684 slabs  3.18 slabs/s  (scan 0.73 s per slab over 8 threads, model 0.31 s)  3,981 rays, 64,657 crossings in this part  GPU peak 4,458 MiB
+08:38:30 18,432/106,684 slabs  3.24 slabs/s  (scan 0.69 s per slab over 8 threads, model 0.30 s)  4,605 rays, 94,513 crossings in this part  GPU peak 4,458 MiB
+08:41:09 18,944/106,684 slabs  3.22 slabs/s  (scan 0.69 s per slab over 8 threads, model 0.31 s)  4,606 rays, 93,121 crossings in this part  GPU peak 4,458 MiB
+08:43:27 19,456/106,684 slabs  3.71 slabs/s  (scan 0.58 s per slab over 8 threads, model 0.26 s)  4,608 rays, 86,815 crossings in this part  GPU peak 4,458 MiB
+08:45:31 19,968/106,684 slabs  4.13 slabs/s  (scan 0.53 s per slab over 8 threads, model 0.24 s)  4,608 rays, 84,414 crossings in this part  GPU peak 4,458 MiB
+08:47:44 20,480/106,684 slabs  3.84 slabs/s  (scan 0.58 s per slab over 8 threads, model 0.26 s)  4,608 rays, 80,470 crossings in this part  GPU peak 4,458 MiB
+08:50:02 20,992/106,684 slabs  3.73 slabs/s  (scan 0.60 s per slab over 8 threads, model 0.27 s)  4,607 rays, 78,658 crossings in this part  GPU peak 4,458 MiB
+08:52:17 21,504/106,684 slabs  3.77 slabs/s  (scan 0.59 s per slab over 8 threads, model 0.26 s)  4,514 rays, 71,986 crossings in this part  GPU peak 4,458 MiB
+08:54:32 22,016/106,684 slabs  3.79 slabs/s  (scan 0.60 s per slab over 8 threads, model 0.26 s)  4,586 rays, 72,325 crossings in this part  GPU peak 4,458 MiB
+08:56:50 22,528/106,684 slabs  3.72 slabs/s  (scan 0.62 s per slab over 8 threads, model 0.26 s)  4,455 rays, 55,892 crossings in this part  GPU peak 4,682 MiB
+08:58:08 23,040/106,684 slabs  6.61 slabs/s  (scan 0.54 s per slab over 8 threads, model 0.13 s)  1,287 rays, 11,939 crossings in this part  GPU peak 4,682 MiB
+09:00:13 23,552/106,684 slabs  4.09 slabs/s  (scan 0.55 s per slab over 8 threads, model 0.24 s)  3,484 rays, 27,942 crossings in this part  GPU peak 4,682 MiB
+09:02:26 24,064/106,684 slabs  3.86 slabs/s  (scan 0.54 s per slab over 8 threads, model 0.26 s)  4,548 rays, 38,245 crossings in this part  GPU peak 4,682 MiB
+09:04:36 24,576/106,684 slabs  3.92 slabs/s  (scan 0.52 s per slab over 8 threads, model 0.25 s)  4,566 rays, 37,943 crossings in this part  GPU peak 4,682 MiB
+09:06:47 25,088/106,684 slabs  3.91 slabs/s  (scan 0.52 s per slab over 8 threads, model 0.25 s)  4,582 rays, 36,545 crossings in this part  GPU peak 4,682 MiB
+09:08:57 25,600/106,684 slabs  3.95 slabs/s  (scan 0.52 s per slab over 8 threads, model 0.25 s)  4,554 rays, 33,890 crossings in this part  GPU peak 4,682 MiB
+09:11:10 26,112/106,684 slabs  3.86 slabs/s  (scan 0.56 s per slab over 8 threads, model 0.25 s)  4,568 rays, 33,978 crossings in this part  GPU peak 4,682 MiB
+09:13:23 26,624/106,684 slabs  3.84 slabs/s  (scan 0.57 s per slab over 8 threads, model 0.26 s)  4,586 rays, 35,012 crossings in this part  GPU peak 4,682 MiB
+09:15:37 27,136/106,684 slabs  3.81 slabs/s  (scan 0.57 s per slab over 8 threads, model 0.26 s)  4,316 rays, 31,150 crossings in this part  GPU peak 4,682 MiB
+09:17:50 27,648/106,684 slabs  3.88 slabs/s  (scan 0.57 s per slab over 8 threads, model 0.25 s)  4,066 rays, 31,276 crossings in this part  GPU peak 4,682 MiB
+09:20:01 28,160/106,684 slabs  3.90 slabs/s  (scan 0.60 s per slab over 8 threads, model 0.25 s)  3,805 rays, 30,060 crossings in this part  GPU peak 4,682 MiB
+09:21:58 28,672/106,684 slabs  4.35 slabs/s  (scan 0.50 s per slab over 8 threads, model 0.23 s)  4,091 rays, 26,226 crossings in this part  GPU peak 4,682 MiB
+09:22:58 29,184/106,684 slabs  8.52 slabs/s  (scan 0.35 s per slab over 8 threads, model 0.11 s)  1,394 rays, 9,538 crossings in this part  GPU peak 4,682 MiB
+09:23:57 29,696/106,684 slabs  8.68 slabs/s  (scan 0.34 s per slab over 8 threads, model 0.11 s)  518 rays, 1,452 crossings in this part  GPU peak 4,682 MiB
+09:25:30 30,208/106,684 slabs  5.56 slabs/s  (scan 0.43 s per slab over 8 threads, model 0.18 s)  522 rays, 1,704 crossings in this part  GPU peak 4,682 MiB
+09:27:05 30,720/106,684 slabs  5.34 slabs/s  (scan 0.44 s per slab over 8 threads, model 0.19 s)  194 rays, 496 crossings in this part  GPU peak 4,682 MiB
+09:28:28 31,232/106,684 slabs  6.16 slabs/s  (scan 0.40 s per slab over 8 threads, model 0.16 s)  455 rays, 1,355 crossings in this part  GPU peak 4,682 MiB
+09:30:00 31,744/106,684 slabs  5.59 slabs/s  (scan 0.41 s per slab over 8 threads, model 0.18 s)  254 rays, 720 crossings in this part  GPU peak 4,682 MiB
+09:31:46 32,256/106,684 slabs  4.82 slabs/s  (scan 0.44 s per slab over 8 threads, model 0.21 s)  614 rays, 1,763 crossings in this part  GPU peak 4,682 MiB
+09:33:42 32,768/106,684 slabs  4.43 slabs/s  (scan 0.50 s per slab over 8 threads, model 0.22 s)  678 rays, 2,176 crossings in this part  GPU peak 4,682 MiB
+09:35:29 33,280/106,684 slabs  4.78 slabs/s  (scan 0.44 s per slab over 8 threads, model 0.21 s)  541 rays, 1,433 crossings in this part  GPU peak 4,782 MiB
+09:37:20 33,792/106,684 slabs  4.63 slabs/s  (scan 0.45 s per slab over 8 threads, model 0.21 s)  507 rays, 1,245 crossings in this part  GPU peak 4,782 MiB
+09:39:00 34,304/106,684 slabs  5.08 slabs/s  (scan 0.42 s per slab over 8 threads, model 0.20 s)  339 rays, 820 crossings in this part  GPU peak 4,782 MiB
+09:40:40 34,816/106,684 slabs  5.13 slabs/s  (scan 0.44 s per slab over 8 threads, model 0.19 s)  449 rays, 1,257 crossings in this part  GPU peak 4,782 MiB
+09:42:28 35,328/106,684 slabs  4.76 slabs/s  (scan 0.46 s per slab over 8 threads, model 0.21 s)  631 rays, 2,337 crossings in this part  GPU peak 4,869 MiB
+09:44:10 35,840/106,684 slabs  5.02 slabs/s  (scan 0.43 s per slab over 8 threads, model 0.20 s)  610 rays, 1,912 crossings in this part  GPU peak 4,869 MiB
+09:44:34 36,352/106,684 slabs  20.96 slabs/s  (scan 0.25 s per slab over 8 threads, model 0.03 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:44:59 36,864/106,684 slabs  20.53 slabs/s  (scan 0.25 s per slab over 8 threads, model 0.03 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:45:23 37,376/106,684 slabs  21.06 slabs/s  (scan 0.26 s per slab over 8 threads, model 0.03 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:45:47 37,888/106,684 slabs  22.08 slabs/s  (scan 0.26 s per slab over 8 threads, model 0.02 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:46:20 38,400/106,684 slabs  15.37 slabs/s  (scan 0.29 s per slab over 8 threads, model 0.05 s)  1 rays, 2 crossings in this part  GPU peak 4,869 MiB
+09:46:49 38,912/106,684 slabs  17.43 slabs/s  (scan 0.26 s per slab over 8 threads, model 0.04 s)  2 rays, 4 crossings in this part  GPU peak 4,869 MiB
+09:47:19 39,424/106,684 slabs  17.08 slabs/s  (scan 0.26 s per slab over 8 threads, model 0.04 s)  13 rays, 26 crossings in this part  GPU peak 4,869 MiB
+09:47:59 39,936/106,684 slabs  12.73 slabs/s  (scan 0.28 s per slab over 8 threads, model 0.07 s)  27 rays, 58 crossings in this part  GPU peak 4,869 MiB
+09:48:37 40,448/106,684 slabs  13.75 slabs/s  (scan 0.27 s per slab over 8 threads, model 0.06 s)  27 rays, 54 crossings in this part  GPU peak 4,869 MiB
+09:49:14 40,960/106,684 slabs  13.85 slabs/s  (scan 0.29 s per slab over 8 threads, model 0.06 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:49:44 41,472/106,684 slabs  16.86 slabs/s  (scan 0.27 s per slab over 8 threads, model 0.04 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:50:06 41,984/106,684 slabs  22.88 slabs/s  (scan 0.25 s per slab over 8 threads, model 0.02 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:50:33 42,496/106,684 slabs  19.01 slabs/s  (scan 0.26 s per slab over 8 threads, model 0.03 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:51:16 43,008/106,684 slabs  11.91 slabs/s  (scan 0.30 s per slab over 8 threads, model 0.07 s)  26 rays, 82 crossings in this part  GPU peak 4,869 MiB
+09:52:00 43,520/106,684 slabs  11.70 slabs/s  (scan 0.30 s per slab over 8 threads, model 0.07 s)  26 rays, 95 crossings in this part  GPU peak 4,869 MiB
+09:52:14 44,032/106,684 slabs  36.51 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:52:28 44,544/106,684 slabs  36.48 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:52:43 45,056/106,684 slabs  35.02 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:52:57 45,568/106,684 slabs  36.14 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:53:12 46,080/106,684 slabs  32.84 slabs/s  (scan 0.23 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:53:29 46,592/106,684 slabs  31.34 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:53:44 47,104/106,684 slabs  32.98 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:54:01 47,616/106,684 slabs  29.88 slabs/s  (scan 0.23 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:54:20 48,128/106,684 slabs  27.55 slabs/s  (scan 0.24 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:54:37 48,640/106,684 slabs  30.55 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:54:50 49,152/106,684 slabs  37.99 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:55:04 49,664/106,684 slabs  36.08 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:55:19 50,176/106,684 slabs  34.52 slabs/s  (scan 0.23 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:55:34 50,688/106,684 slabs  35.03 slabs/s  (scan 0.23 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:55:48 51,200/106,684 slabs  35.41 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:56:06 51,712/106,684 slabs  29.67 slabs/s  (scan 0.23 s per slab over 8 threads, model 0.01 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:56:20 52,224/106,684 slabs  35.58 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:56:33 52,736/106,684 slabs  38.14 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:56:48 53,248/106,684 slabs  36.23 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:57:01 53,760/106,684 slabs  38.13 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:57:15 54,272/106,684 slabs  37.24 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:57:29 54,784/106,684 slabs  37.23 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:57:42 55,296/106,684 slabs  38.77 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:57:56 55,808/106,684 slabs  36.60 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:58:09 56,320/106,684 slabs  37.45 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:58:23 56,832/106,684 slabs  37.13 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:58:37 57,344/106,684 slabs  37.69 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:58:51 57,856/106,684 slabs  36.87 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:59:05 58,368/106,684 slabs  36.36 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:59:19 58,880/106,684 slabs  36.71 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:59:33 59,392/106,684 slabs  36.59 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+09:59:46 59,904/106,684 slabs  37.36 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:00:00 60,416/106,684 slabs  36.97 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:00:14 60,928/106,684 slabs  36.75 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:00:28 61,440/106,684 slabs  36.72 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:00:42 61,952/106,684 slabs  37.77 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:00:55 62,464/106,684 slabs  38.95 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:01:08 62,976/106,684 slabs  38.75 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:01:22 63,488/106,684 slabs  37.78 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:01:36 64,000/106,684 slabs  36.40 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:01:49 64,512/106,684 slabs  37.39 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:02:03 65,024/106,684 slabs  37.76 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:02:16 65,536/106,684 slabs  38.14 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:02:30 66,048/106,684 slabs  38.41 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:02:43 66,560/106,684 slabs  38.43 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:02:56 67,072/106,684 slabs  38.36 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:03:10 67,584/106,684 slabs  38.16 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:03:23 68,096/106,684 slabs  38.45 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:03:37 68,608/106,684 slabs  37.16 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:03:50 69,120/106,684 slabs  37.80 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:04:04 69,632/106,684 slabs  38.73 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:04:18 70,144/106,684 slabs  36.09 slabs/s  (scan 0.22 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:04:31 70,656/106,684 slabs  38.68 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:04:44 71,168/106,684 slabs  39.21 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:04:57 71,680/106,684 slabs  40.56 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:05:10 72,192/106,684 slabs  39.02 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:05:23 72,704/106,684 slabs  39.78 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:05:35 73,216/106,684 slabs  40.90 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:05:48 73,728/106,684 slabs  40.21 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:06:01 74,240/106,684 slabs  38.40 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:06:14 74,752/106,684 slabs  39.39 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:06:28 75,264/106,684 slabs  37.80 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:06:41 75,776/106,684 slabs  39.49 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:06:54 76,288/106,684 slabs  38.84 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:07:07 76,800/106,684 slabs  40.08 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:07:20 77,312/106,684 slabs  39.63 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:07:32 77,824/106,684 slabs  40.42 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:07:46 78,336/106,684 slabs  38.18 slabs/s  (scan 0.21 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:07:59 78,848/106,684 slabs  39.19 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:08:11 79,360/106,684 slabs  40.38 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:08:24 79,872/106,684 slabs  40.08 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:08:37 80,384/106,684 slabs  38.99 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:08:50 80,896/106,684 slabs  39.85 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:09:03 81,408/106,684 slabs  40.01 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:09:16 81,920/106,684 slabs  40.18 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:09:28 82,432/106,684 slabs  40.33 slabs/s  (scan 0.20 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:09:41 82,944/106,684 slabs  42.08 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:09:52 83,456/106,684 slabs  44.32 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:10:04 83,968/106,684 slabs  42.76 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:10:16 84,480/106,684 slabs  43.41 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:10:28 84,992/106,684 slabs  42.03 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:10:40 85,504/106,684 slabs  43.12 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:10:52 86,016/106,684 slabs  42.35 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:11:04 86,528/106,684 slabs  41.49 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:11:17 87,040/106,684 slabs  42.38 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:11:29 87,552/106,684 slabs  42.66 slabs/s  (scan 0.19 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:11:40 88,064/106,684 slabs  44.85 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:11:52 88,576/106,684 slabs  43.85 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:12:03 89,088/106,684 slabs  44.39 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:12:15 89,600/106,684 slabs  42.73 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:12:27 90,112/106,684 slabs  44.27 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:12:38 90,624/106,684 slabs  45.13 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:12:50 91,136/106,684 slabs  43.37 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:01 91,648/106,684 slabs  44.82 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:13 92,160/106,684 slabs  43.53 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:25 92,672/106,684 slabs  44.46 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:36 93,184/106,684 slabs  44.82 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:48 93,696/106,684 slabs  44.19 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:13:59 94,208/106,684 slabs  44.52 slabs/s  (scan 0.18 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:14:10 94,720/106,684 slabs  48.40 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:14:20 95,232/106,684 slabs  47.58 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:14:31 95,744/106,684 slabs  48.68 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:14:42 96,256/106,684 slabs  46.89 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:14:53 96,768/106,684 slabs  47.35 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:03 97,280/106,684 slabs  49.07 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:14 97,792/106,684 slabs  47.29 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:25 98,304/106,684 slabs  46.27 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:35 98,816/106,684 slabs  49.32 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:46 99,328/106,684 slabs  46.88 slabs/s  (scan 0.17 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:15:56 99,840/106,684 slabs  50.51 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:06 100,352/106,684 slabs  53.44 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:16 100,864/106,684 slabs  51.47 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:26 101,376/106,684 slabs  52.51 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:36 101,888/106,684 slabs  51.21 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:46 102,400/106,684 slabs  51.47 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:16:55 102,912/106,684 slabs  52.30 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:05 103,424/106,684 slabs  51.44 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:16 103,936/106,684 slabs  50.41 slabs/s  (scan 0.16 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:26 104,448/106,684 slabs  51.47 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:35 104,960/106,684 slabs  52.87 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:45 105,472/106,684 slabs  51.97 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:17:55 105,984/106,684 slabs  52.45 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:18:04 106,496/106,684 slabs  53.53 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+10:18:08 106,684/106,684 slabs  51.72 slabs/s  (scan 0.15 s per slab over 8 threads, model 0.00 s)  0 rays, 0 crossings in this part  GPU peak 4,869 MiB
+$POD/out/whole_s1/store_team_s1/store: 249,953 rays, 3,555,865 crossings
+$POD/out/whole_s1/store_team_s1/outer_shell: 394 slices x 720 angles, 94.8% of the nodes set, radius median 1108 (5th-95th percentile 896-1384) voxels
+2026-11-22 10:18:34 store_from_fit: dataset $POD/out/whole_s1/store_team_s1/dataset, overrides $POD/out/whole_s1/store_team_s1/rays.json (weight 36)
+2026-11-22 10:18:34 store_from_fit: done: $POD/out/whole_s1/store_team_s1/store (249,953 rays, 3,555,865 crossings, 106,684 slabs), dataset $POD/out/whole_s1/store_team_s1/dataset
+2026-11-22 10:18:34 annotation_free_fit: step 3: rays_team_s1 on $POD/out/whole_s1/store_team_s1/dataset
+2026-11-22 10:18:34 rays_team_s1: rays_team_s1_Va: fresh start
+exit=0 elapsed=6864s peak_gpu_MiB=23628
+2026-11-22 12:12:58 rays_team_s1: rays_team_s1 starts from $POD/out/whole_s1/runs/rays_team_s1_Va/checkpoint_fitted.ckpt
+2026-11-22 12:12:58 rays_team_s1: rays_team_s1: resuming from autosave_0.ckpt

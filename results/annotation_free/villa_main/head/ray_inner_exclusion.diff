@@ -1,0 +1,270 @@
+diff --git a/spiral-fitting/README.md b/spiral-fitting/README.md
+index d45dcdae6..62e208c5a 100644
+--- a/spiral-fitting/README.md
++++ b/spiral-fitting/README.md
+@@ -1765,6 +1765,14 @@ and optimisation then does no inference-store filesystem I/O. The default
+ (`sample_count_winding_model_density_pairs`). The independent Lasagna normal
+ and native minimum-spacing losses remain available alongside it.
+ 
++`winding_model_inner_exclusion_radius` (fit voxels; 0, the default, is off)
++drops at load every crossing closer than that to the umbilicus at the
++crossing's own z, and every ray left with fewer than two crossings, as
++`track_inner_exclusion_radius` drops tracks. A store with a ray that would
++keep crossings on both sides of the core is refused. The radius is part of
++the checkpoint's winding-inference fingerprint, so a fit resumes only with the
++radius it started with.
++
+ The compact store is created by the Vesuvius winding-model
+ `export_spiral_supervision.py` tool; see its `NATIVE_PHASE_CACHE.md` for the
+ exact export command and format.
+diff --git a/spiral-fitting/config.py b/spiral-fitting/config.py
+index c2a95fd6b..88c1d78e2 100644
+--- a/spiral-fitting/config.py
++++ b/spiral-fitting/config.py
+@@ -315,6 +315,7 @@ NEW_FIT_KEYS = frozenset(
+     | _INPUT_GATE_KEYS
+     | _PREPARED_INPUT_FIELDS
+     | {"optimizer_random_seed", "track_inner_exclusion_radius",
++       "winding_model_inner_exclusion_radius",
+        "pcl_vertical_fiber_min_auto_certainty",
+        "pcl_vertical_fiber_min_z_fraction", "spiral_outward_sense"}
+ )
+@@ -624,6 +625,10 @@ class Config:
+         self.dense_spacing_mode = "winding_model"
+         self.winding_model_relative_pair_delta = [3, 15]
+         self.winding_model_huber_delta = 0.5
++        # Winding-inference crossings closer than this to the umbilicus axis
++        # are dropped at load, with the rays left with fewer than two; 0
++        # keeps every crossing.
++        self.winding_model_inner_exclusion_radius = 0.0
+         self.loss_weight_min_spacing = 2.0
+         self.loss_weight_dense_spacing_density = 12.0
+         self.loss_weight_patch_radius = 8.0
+diff --git a/spiral-fitting/descriptions.json b/spiral-fitting/descriptions.json
+index 9decc98df..599c1f7d4 100644
+--- a/spiral-fitting/descriptions.json
++++ b/spiral-fitting/descriptions.json
+@@ -202,6 +202,7 @@
+     "dense_spacing_mode": "Source of dense winding-spacing supervision. grad_mag: integrate the gradient-magnitude winding density across one winding step and push the count toward 1. winding_model: use the precomputed winding-inference store (relative winding between sampled point pairs plus a density term) inside the outer shell; requires the winding-inference store and an outer shell.",
+     "winding_model_relative_pair_delta": "Range [min, max] of separations, counted in sheet crossings along a winding-inference ray, between the two crossings in each pair sampled for the winding-model relative spacing loss. Requires 1 <= min <= max.",
+     "winding_model_huber_delta": "Huber threshold, in windings, for both winding-model spacing losses: residuals between fitted and inferred winding differences below it are penalised quadratically, larger ones only linearly, limiting the pull of outlier crossings.",
++    "winding_model_inner_exclusion_radius": "Winding-inference crossings closer than this distance, in fit voxels, to the umbilicus axis are dropped at load, and so are the rays left with fewer than two crossings, so a crushed or filled core does not supervise the innermost windings. A store with a ray that would keep crossings on both sides of the core is refused. 0 keeps every crossing.",
+     "loss_weight_min_spacing": "Weight of the minimum-spacing barrier, which stops windings collapsing together by penalising sampled gaps between adjacent fitted windings narrower than dense_min_spacing_d_min_wv. It works in any dense spacing mode and needs no input data. 0 disables it.",
+     "loss_weight_dense_spacing_density": "Weight of the winding-model density loss (dense_spacing_mode = winding_model only). For adjacent sheet crossings along neural winding-inference rays, it makes the fitted winding difference match the inferred one, controlling local winding spacing. 0 disables it.",
+     "loss_weight_patch_radius": "Weight of the patch radius loss, which keeps each verified patch on a single winding by penalising spread of its sampled points' unwrapped spiral radius around the patch mean (beyond a small margin). It does not choose which winding. 0 disables it.",
+diff --git a/spiral-fitting/fit_spiral.py b/spiral-fitting/fit_spiral.py
+index f304c6c04..ee91a6abd 100644
+--- a/spiral-fitting/fit_spiral.py
++++ b/spiral-fitting/fit_spiral.py
+@@ -2141,16 +2141,27 @@ class FitContext:
+                     'FIT_SPIRAL_VERIFY_WINDING_INFERENCE', '1') != '0',
+                 z_range=(self.z_begin, self.z_end),
+                 z_to_umbilicus_yx=self.umbilicus_z_to_yx(),
++                inner_exclusion_radius=self.config[
++                    'winding_model_inner_exclusion_radius'],
+             )
+             print(
+                 'loaded winding inference: '
+-                f"{self.winding_inference.fingerprint['num_rays']:,} rays "
++                f"{len(self.winding_inference.length):,} rays "
+                 f"({self.winding_inference.num_z_eligible_rays:,} intersect "
+                 f"z-range [{self.z_begin}, {self.z_end})), "
+-                f"{self.winding_inference.fingerprint['num_crossings']:,} "
++                f"{len(self.winding_inference.crossing_t):,} "
+                 'crossings, '
+                 f"{self.winding_inference.num_inward_rays:,} inward rays "
+                 'flipped')
++            if self.config['winding_model_inner_exclusion_radius'] > 0:
++                print(
++                    'winding inference inner exclusion: dropped '
++                    f"{self.winding_inference.num_core_crossings_dropped:,} "
++                    'crossings within '
++                    f"{self.config['winding_model_inner_exclusion_radius']:g} "
++                    'voxels of the umbilicus and '
++                    f"{self.winding_inference.num_core_rays_dropped:,} rays "
++                    'left with fewer than two')
+ 
+         self._density_inactive_warned = set()
+ 
+diff --git a/spiral-fitting/tests/test_winding_supervision.py b/spiral-fitting/tests/test_winding_supervision.py
+index c1fd9d593..021f882c5 100644
+--- a/spiral-fitting/tests/test_winding_supervision.py
++++ b/spiral-fitting/tests/test_winding_supervision.py
+@@ -301,3 +301,71 @@ def test_without_an_umbilicus_rays_keep_their_exported_orientation(tmp_path):
+ 
+     torch.testing.assert_close(store.orientation, torch.tensor([1.0, 1.0]))
+     assert store.num_inward_rays == 0
++
++
++# --- inner exclusion: crossings near the umbilicus stay out of the fit ----
++
++def _core_store(tmp_path, **kwargs):
++    # Umbilicus on the z axis, rays along +y. Ray 0 crosses sheets at radii
++    # 100, 110, 120 and 130, ray 1 at 100, 110 and 120, ray 2 at 200, 210
++    # and 220.
++    _write_store(
++        tmp_path,
++        origins=[[0.0, 100.0, 0.0], [0.0, 100.0, 0.0], [0.0, 200.0, 0.0]],
++        steps=[[0.0, 1.0, 0.0]] * 3,
++        crossing_t=[0.0, 10.0, 20.0, 30.0, 0.0, 10.0, 20.0, 0.0, 10.0, 20.0],
++        crossing_level=[0, 1, 2, 3, 0, 1, 2, 0, 1, 2],
++        offsets=[0, 4, 7, 10],
++    )
++    return WindingInferenceStore(
++        tmp_path, "cpu", z_to_umbilicus_yx=_umbilicus_on_z_axis, **kwargs)
++
++
++def test_crossings_inside_the_inner_exclusion_radius_are_dropped(tmp_path):
++    store = _core_store(tmp_path, inner_exclusion_radius=115.0)
++
++    # Ray 0 keeps its two outer crossings, ray 1 keeps one and goes with
++    # it, ray 2 keeps all three.
++    torch.testing.assert_close(store.offset, torch.tensor([0, 2, 5]))
++    torch.testing.assert_close(
++        store.crossing_t, torch.tensor([20.0, 30.0, 0.0, 10.0, 20.0]))
++    torch.testing.assert_close(
++        store.crossing_level, torch.tensor([2, 3, 0, 1, 2], dtype=torch.int32))
++    torch.testing.assert_close(store.origin[:, 1], torch.tensor([100.0, 200.0]))
++    assert store.num_core_crossings_dropped == 5
++    assert store.num_core_rays_dropped == 1
++    # The kept crossings keep their levels, so a pair keeps its target.
++    pair = store._materialize(
++        torch.tensor([0]), torch.tensor([0]), torch.tensor([1]))
++    torch.testing.assert_close(pair["target"], torch.tensor([1.0]))
++    # A checkpoint fitted to these crossings resumes only on them.
++    assert store.fingerprint["inner_exclusion_radius"] == 115.0
++
++
++def test_without_an_inner_exclusion_radius_every_crossing_stays(tmp_path):
++    store = _core_store(tmp_path)
++
++    assert len(store.length) == 3 and len(store.crossing_t) == 10
++    assert store.num_core_crossings_dropped == 0
++    # Checkpoints of fits without the radius keep matching.
++    assert "inner_exclusion_radius" not in store.fingerprint
++
++
++def test_inner_exclusion_refuses_a_ray_through_the_core(tmp_path):
++    # From y=-150 through the umbilicus to y=150: the crossings at radius
++    # 150 on both sides would stay around the dropped one at radius 50.
++    _write_store(
++        tmp_path,
++        origins=[[0.0, -150.0, 0.0]],
++        steps=[[0.0, 1.0, 0.0]],
++        crossing_t=[0.0, 100.0, 300.0],
++        crossing_level=[0, 1, 2],
++        offsets=[0, 3],
++    )
++
++    with pytest.raises(ValueError, match="both sides"):
++        WindingInferenceStore(
++            tmp_path, "cpu", z_to_umbilicus_yx=_umbilicus_on_z_axis,
++            inner_exclusion_radius=100.0)
++    with pytest.raises(ValueError, match="umbilicus"):
++        WindingInferenceStore(tmp_path, "cpu", inner_exclusion_radius=100.0)
+diff --git a/spiral-fitting/winding_supervision.py b/spiral-fitting/winding_supervision.py
+index 759e77f82..a4e301e7b 100644
+--- a/spiral-fitting/winding_supervision.py
++++ b/spiral-fitting/winding_supervision.py
+@@ -86,15 +86,50 @@ def ray_orientation(origin, step, crossing_t, offset, z_to_umbilicus_yx):
+     return sign
+ 
+ 
++def inner_exclusion(origin, step, crossing_t, offset, z_to_umbilicus_yx,
++                    radius):
++    """Masks of the crossings and rays kept outside the scroll's core.
++
++    A crossing nearer than ``radius`` to the umbilicus at its own z is
++    dropped, and a ray left with fewer than two crossings goes with it. The
++    kept crossings keep their levels, so every pair drawn from them keeps
++    its target. A ray that would keep crossings on both sides of dropped
++    ones is refused: pairs across the gap would carry the winding count
++    through the core. Returns ``(crossing_keep, ray_keep)``.
++    """
++    origin = np.asarray(origin, dtype=np.float64)
++    step = np.asarray(step, dtype=np.float64)
++    crossing_t = np.asarray(crossing_t, dtype=np.float64)
++    offset = np.asarray(offset, dtype=np.int64)
++    ray = np.repeat(np.arange(len(origin)), np.diff(offset))
++    points = origin[ray] + crossing_t[:, None] * step[ray]
++    centre = np.asarray(z_to_umbilicus_yx(points[:, 0]), dtype=np.float64)
++    outside = np.linalg.norm(points[:, 1:] - centre, axis=-1) >= radius
++    # A run of kept crossings starts where the crossing before it on the
++    # same ray was dropped, or at the ray's first crossing.
++    run_start = outside.copy()
++    run_start[1:] &= ~(outside[:-1] & (ray[1:] == ray[:-1]))
++    split = int((np.bincount(ray[run_start], minlength=len(origin)) > 1).sum())
++    if split:
++        raise ValueError(
++            f"{split:,} winding-inference rays keep crossings on both sides "
++            f"of the {radius:g}-voxel core; lower "
++            "winding_model_inner_exclusion_radius")
++    ray_keep = np.bincount(ray[outside], minlength=len(origin)) >= 2
++    return outside & ray_keep[ray], ray_keep
++
++
+ class WindingInferenceStore:
+     """Flat ragged crossing rays copied once to the fitting device.
+ 
+     With ``z_to_umbilicus_yx`` each ray is oriented once at load (see
+     ray_orientation), so pair targets are signed outward winding differences.
++    With ``inner_exclusion_radius`` above 0 as well, the crossings nearer
++    than it to the umbilicus are dropped first (see inner_exclusion).
+     """
+ 
+     def __init__(self, path, device, *, verify=True, z_range=None,
+-                 z_to_umbilicus_yx=None):
++                 z_to_umbilicus_yx=None, inner_exclusion_radius=0.0):
+         self.path = str(Path(path).resolve())
+         root = Path(self.path)
+         manifest_path = root / "manifest.json"
+@@ -163,6 +198,25 @@ class WindingInferenceStore:
+         if int(offset_np[-1]) != len(t_np) or len(t_np) != len(level_np):
+             raise ValueError("winding-inference crossing arrays disagree")
+ 
++        radius = float(inner_exclusion_radius)
++        self.num_core_crossings_dropped = 0
++        self.num_core_rays_dropped = 0
++        if radius > 0:
++            if z_to_umbilicus_yx is None:
++                raise ValueError(
++                    "winding-inference inner exclusion needs the umbilicus")
++            crossing_keep, ray_keep = inner_exclusion(
++                origin_np, step_np, t_np, offset_np, z_to_umbilicus_yx, radius)
++            # A dropped ray keeps no crossing, so the kept crossings before
++            # each kept ray's first one are its new offset.
++            kept_before = np.concatenate([[0], np.cumsum(crossing_keep)])
++            offset_np = kept_before[np.append(
++                offset_np[:-1][ray_keep], len(t_np))].astype(np.int64)
++            origin_np, step_np = origin_np[ray_keep], step_np[ray_keep]
++            t_np, level_np = t_np[crossing_keep], level_np[crossing_keep]
++            self.num_core_crossings_dropped = int((~crossing_keep).sum())
++            self.num_core_rays_dropped = int((~ray_keep).sum())
++
+         if z_to_umbilicus_yx is not None:
+             orientation_np = ray_orientation(
+                 origin_np, step_np, t_np, offset_np, z_to_umbilicus_yx)
+@@ -209,6 +263,9 @@ class WindingInferenceStore:
+             "num_rays": int(manifest["num_rays"]),
+             "num_crossings": int(manifest["num_crossings"]),
+         }
++        if radius > 0:
++            # A checkpoint resumes only on the crossings it was fitted to.
++            self.fingerprint["inner_exclusion_radius"] = radius
+ 
+     @property
+     def device(self):
+@@ -283,9 +340,11 @@ class WindingInferenceStore:
+ 
+ 
+ def load_winding_inference_store(path, device, *, verify=True, z_range=None,
+-                                 z_to_umbilicus_yx=None):
++                                 z_to_umbilicus_yx=None,
++                                 inner_exclusion_radius=0.0):
+     return WindingInferenceStore(path, device, verify=verify, z_range=z_range,
+-                                 z_to_umbilicus_yx=z_to_umbilicus_yx)
++                                 z_to_umbilicus_yx=z_to_umbilicus_yx,
++                                 inner_exclusion_radius=inner_exclusion_radius)
+ 
+ 
+ def _component_residual(

@@ -1,0 +1,84 @@
+{
+ "tool": {
+  "path": "$POD/windcon/experiments/spiral_fit/filter_tracks_core.py",
+  "md5": "94641c79b12ac26c1fc2b2cc5dd908d6"
+ },
+ "villa": "$POD/villa/spiral-fitting",
+ "rule": "drop a track when its first and last point (z, y, x) both lie at hypot(y - cy, x - cx) < radius, (cy, cx) the umbilicus at that point's z (villa main c8f3ba4 tracks.py:723-739, fit_spiral.py:1520-1525)",
+ "radius": 400.0,
+ "source": {
+  "dataset": "$POD/data/PHerc0332",
+  "dbm": "$POD/data/PHerc0332/tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+  "dbm_kind": "dbm.sqlite3",
+  "relative_dbm": "tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+  "signature": [
+   [
+    "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+    1391063040,
+    1795322641315634861
+   ]
+  ],
+  "dbm_md5": "b5923274a9c03816a169857a245aa25b"
+ },
+ "umbilicus": {
+  "path": "$POD/data/PHerc0332/umbilicus.json",
+  "md5": "2a664b3907aba143d17a6424464d54ad",
+  "coordinate_scale": 1.0
+ },
+ "links": {
+  "lasagna_inputs": "$POD/data/PHerc0332/lasagna_inputs",
+  "umbilicus.json": "$POD/data/PHerc0332/umbilicus.json"
+ },
+ "counts": {
+  "keys": 1389,
+  "keys_changed": 1074,
+  "empty_entries": 0,
+  "tracks_read": 1372687,
+  "points_read": 112601327,
+  "tracks_dropped": 125134,
+  "points_dropped": 10121944,
+  "value_bytes_read": 1388704094,
+  "value_bytes_written": 1267215677,
+  "tracks_kept": 1247553,
+  "points_kept": 102479383
+ },
+ "estimated_bytes": {
+  "dbm": 1269368254,
+  "vctracks": 1280902853,
+  "total": 2550271107
+ },
+ "write_seconds": 10.2,
+ "verified": {
+  "keys": 1389,
+  "bytes_equal": 315,
+  "entries_equal": 727905,
+  "entries_emptied": 125134
+ },
+ "crossings": null,
+ "new_dbm": {
+  "relative": "tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+  "signature": [
+   [
+    "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+    1269444608,
+    1795363341406947397
+   ]
+  ],
+  "md5": "0d5ea5db598ad4f8306c7cbc14330063"
+ },
+ "store_files": {
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm": 1269444608,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm-shm": 32768,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm-wal": 0,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/arclengths.f64": 9980424,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/coordinates.i32": 1229752596,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/family_codes.i8": 1247553,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/header.bin": 64,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/metadata.json": 222,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/offsets.i64": 9980432,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/source_ids.u64": 9980424,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/tortuosities.f64": 9980424,
+  "PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/z_bounds.i32": 9980424
+ },
+ "seconds": 41.8
+}

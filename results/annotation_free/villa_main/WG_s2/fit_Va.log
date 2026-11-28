@@ -1,0 +1,1438 @@
+$POD/main332/villa/spiral-fitting/.venv/lib/python3.14/site-packages/pyro/ops/stats.py:527: SyntaxWarning: "\g" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\g"? A raw string is also an option.
+  we have :math:`ES^{*}(P,Q) \ge ES^{*}(Q,Q)` with equality holding if and only if :math:`P=Q`, i.e.
+scaled per-step counts by 0.811 for the 7705-slice z-range [690, 8395) (reference 9500 slices):
+  sample_count_patches_per_step=292
+  sample_count_patches_per_step_for_dt=195
+  sample_count_relative_winding_pcls=39
+  sample_count_absolute_winding_pcls=39
+  sample_count_unattached_pcls_per_step=68
+  sample_count_tracks_per_step=38931
+  sample_count_dense_normal_points=48663
+  sample_count_fiber_direction_points=48663
+  sample_count_winding_model_relative_pairs=103815
+  sample_count_winding_model_density_pairs=103815
+  sample_count_regularisation_points=3650
+  sample_count_shell_samples=19932
+PROGRESS Checking CUDA availability — elapsed 0s
+PROGRESS Loading umbilicus — elapsed 0s
+PROGRESS Loading fiber direction samples — elapsed 0s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 0s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 2m 24s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 2m 54s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 3m 24s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 3m 54s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 4m 24s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 4m 55s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 5m 25s
+reading pinned commit 1508184
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 5m 57s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 6m 27s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 6m 57s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 7m 27s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 7m 59s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 8m 30s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 9m 00s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 9m 30s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 10m 00s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 10m 30s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 11m 00s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 11m 30s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 12m 00s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 12m 31s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 13m 06s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 13m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 14m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 14m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 15m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 15m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 16m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 16m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 17m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 17m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 18m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 18m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 19m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 19m 37s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 20m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 20m 37s
+track crossings: 6567822 read from the cache $POD/main332/runs/main/cache/track_crossings/v2/1de92e30ecb4ac4bbfc498ae6153663b7bc5742c0ca40f494daeb323b894b26a.vcobj
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 21m 07s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 21m 39s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 22m 13s
+object-store inputs frozen: digest 7d33983439af4a97
+ loaded 134598 patches from the object store
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 22m 44s
+PROGRESS Reading object-store inputs — m6seam22_run.vcobj — elapsed 23m 14s
+object store $POD/main332/runs/main/m6seam22_run.vcobj (0e4a7a39-6585-4b99-a4df-8db7e6d5d149, generation ed699f4a-2373-4389-a3b8-7ccf48f936ee)
+fit volume 20251211183505 (inferred); units: reference-volume voxels (ZYX)
+surfaces: 135491 selected (all active); 135491 at scale 0.25
+point collections: 0 selected (0 UUID(s))
+fibers: 0 selected (0 UUID(s))
+tracks: 1372687 selected (all active); 1372687 at scale 0.25
+outer shell: 'whole_outer_shell_from_mask' (7ece0336-f558-5b3a-b532-7e8ffcfe3c71)
+relationships consumed (pending and approved): none
+WARNING: no patch_overlap relationships are consumed although the selection has objects for them
+constraints: fiber branches 0, patch overlaps unused (input_use_patch_overlaps off) 0, patches 134598, patches dropped by erosion 11, patches excluded 880, patches without valid quads 2, track crossings 6567822, tracks 1372216, tracks outside the z window 471
+views: 0 cross-patch (none), 0 strips (none)
+fiber links: 0 in 0 component(s); 0 merged cross-patch fiber component(s)
+patch overlaps: 0 edge(s) as 0 pair view(s)
+pcls: 0 cross-patch, 0 unattached
+  cross-patch sampling groups: 
+  unattached sampling groups: 
+PROGRESS Building outer-shell lookup — elapsed 0s
+shell polar table: 8026 z bins x 720 theta bins, 233628/5778720 occupied (4.0%)
+PROGRESS Building track crossing graph — 6,567,822 crossings — elapsed 0s
+built TrackGraph: 1372687 tracks, 6567822 crossings in 1.2s
+PROGRESS Filtering tracks to outer shell — 1,372,216 tracks — elapsed 0s
+$POD/main332/villa/spiral-fitting/geom_utils.py:113: UserWarning: torch.searchsorted(): boundary tensor is non-contiguous, this will lower the performance due to extra data copy when converting non-contiguous tensor to contiguous, please use contiguous boundary tensor if possible. This message will only appear once per program. (Triggered internally at /pytorch/aten/src/ATen/native/BucketizationUtils.h:38.)
+  indices = torch.searchsorted(xp.squeeze(-1), x) - 1
+outer-shell track filter (entirely outside tracks excluded): kept 1371759 / 1372216 tracks; excluded 457
+inner-radius track filter (both endpoints within 230 of the umbilicus): kept 1329533 / 1371759 tracks; excluded 42226
+loaded 1329533 tracks within z-roi [690, 8395)
+PROGRESS Preparing patch sampling — 0/134,598 patches (0.0%) — elapsed 0s
+PROGRESS Preparing patch sampling — 48,921/134,598 patches (36.3%) — elapsed 5s — ETA 9s
+PROGRESS Preparing patch sampling — 98,089/134,598 patches (72.9%) — elapsed 10s — ETA 4s
+PROGRESS Preparing patch sampling — 134,598/134,598 patches (100.0%) — elapsed 40s — ETA 0s
+fitting 134598 patches
+patch atlas: 2111.2 MB
+compact patch topology: 85,516,586 quads, 0.35 GiB host (peak RSS 27.54 GiB)
+PROGRESS Building trusted-geometry index — 95,557,903 points — elapsed 0s
+PROGRESS Building trusted-geometry index — 95,557,903 points — elapsed 30s
+PROGRESS Building trusted-geometry index — 95,557,903 points — elapsed 1m 00s
+PROGRESS Building trusted-geometry index — 95,557,903 points — elapsed 1m 30s
+object-store input manifest: $POD/main332/arms/WG_s2/Va/object_store_inputs.json
+loading lasagna resident pools of sha256-201c45c6e54a2ffd77b58fcf541322e4fc5cb031313326dc8d5254d19e5f2521, group 4
+PROGRESS Loading normal volumes onto GPU — elapsed 0s
+lasagna normals: resident pool 16,883/16,883 bricks of (32, 32, 32) x2 channel(s) (1.03 GiB) loaded in 0.3s from normals_g4
+PROGRESS Loading winding-inference supervision — store — elapsed 0s
+loaded winding inference: 246,052 rays (246,052 intersect z-range [690, 8395)), 3,434,861 crossings, 0 inward rays flipped
+PROGRESS Building verified-patch GPU atlas — 134,598 patches — elapsed 0s
+PROGRESS Constructing spiral model — elapsed 0s
+no outer-shell losses; using configured shell_outer_winding_idx = 130 for the dense and regularisation losses
+PROGRESS Creating optimizer — elapsed 0s
+flow gradient smoothing (bspline_cylindrical): along-sheet 32 voxels = HR 1.00 cells (radius 3), LR 0.17 cells (identity); across rings 0 voxels = HR 0.00 cells (identity), LR 0.00 cells (identity)
+NOTE: flow gradient smoothing with per-cell Adam moments and without optimizer_flow_lazy_moments: the smoothed tails reach cells whose Adam second moment has decayed, so their first step is far larger than the tail warrants
+PROGRESS Synchronizing model across GPU workers — elapsed 0s
+PROGRESS Preparing tracks for optimization — 1,329,533 tracks — elapsed 0s
+removing tracks near patches
+PROGRESS Excluding track points near patches — 0/109,631,005 points (0.0%) — elapsed 0s
+PROGRESS Excluding track points near patches — 40,000,000/109,631,005 points (36.5%) — elapsed 5s — ETA 9s
+PROGRESS Excluding track points near patches — 80,000,000/109,631,005 points (73.0%) — elapsed 10s — ETA 4s
+kept 23943 / 1329533 tracks
+track crossings: remapped TrackGraph after point exclusion (23604 directed crossings)
+track radius loss: 23943/1329533 tracks survive exclusion (radius 16.0); 362128 points retained
+track crossing index: 10050/23943 tracks connected, 23604 directed crossings, 0.5 MiB
+track length bins: short <= 65.6 (7982), medium <= 425.9 (7980), long (7981); effective weights [0.0, 0.15, 0.85]
+WARNING: non-liftable patch 0287850d-9ccb-46ae-8f3c-d8baeca7180d has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 10d37586-5aa0-40b9-ada8-e703f2e5f3d7 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 1190a7d8-0117-4ed3-8c0e-b2db6d4f26ef has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 1ea37e46-0901-4ffc-90fa-c4a204d149be has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 2efe33ed-8eb2-49cb-b295-595baf095ba6 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 38a01539-65e1-4a04-b8cc-12ef8ebca65a has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 3a5f2d26-4a6d-43fc-b0ce-d08aeeaf2cfa has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 3dad892c-a905-40ed-9e84-04e218f89378 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 5a431fb3-5c32-43f2-a46f-4b5000260928 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 5f2176e4-8431-4b03-b627-fff9b4257796 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 698e1d45-e1a6-475f-9f27-98ff2399e800 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 6c40a9ba-d0c2-47d6-9b18-31a56cf313f9 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 70f4f146-d341-42e7-9070-be83c274e3a6 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 84f606cb-a7ab-48da-b23e-5a1074cb9e78 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 88654d1e-3d1f-43aa-a882-36a5df52a467 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 8989055d-86bc-4b60-b544-252dd1ea4c26 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 918a4c67-c1cd-4cd0-a0d5-3544244d97bd has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 95c566d9-9e91-4d84-b6a9-f28ff486a98a has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch afafa66f-8374-4281-92ec-b16c6a80e86a has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch b1d5b6a0-b3e4-4764-9583-827968a1c5ab has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch b30e20cc-e722-4d99-9770-b0bcf448ea1d has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch ba895af1-f5bd-4cf3-9188-37b7f3accbf2 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch bad1949b-5ac9-490c-8a4a-cecc76908d6b has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch cdfca022-e6a7-4084-aef7-64187faa31de has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch d5b40f4f-496e-4b34-8646-85ef7b17b8d6 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch d84f58f7-4c37-44dd-9815-5cc7aa865275 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch e6f7a342-edc8-4a85-a623-e77a13583654 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch e8d6797c-5ef8-48bb-97d4-15c0b990a17a has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch f0dbb412-2cd0-4431-8b77-884d0e0e32df has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch f88aea58-3c17-4cab-adb3-b5383f5ba7c2 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch fa798893-9825-446a-b9cb-b67fe9d89966 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 31 patch(es) from 959 inconsistent edge(s)
+theta topology ready (14.5s, peak RSS 29.44 GiB)
+trainable parameters: 32,398,151 (129.6 MB) - gradient volume all-reduced every step in distributed mode
+PROGRESS Optimizing — 0/10,000 iterations (0.0%) — elapsed 0s
+$POD/main332/villa/spiral-fitting/geom_utils.py:113: UserWarning: torch.searchsorted(): boundary tensor is non-contiguous, this will lower the performance due to extra data copy when converting non-contiguous tensor to contiguous, please use contiguous boundary tensor if possible. This message will only appear once per program. (Triggered internally at /pytorch/aten/src/ATen/native/BucketizationUtils.h:38.)
+  indices = torch.searchsorted(xp.squeeze(-1), x) - 1
+track point spacing: 77424 cached points, observed 2.00-60.00 voxels (limits 20-60; 30469 mandatory-anchor exceptions; native)
+step 0: loss = 552.3, umbilicus = 6.2, patch_radius = 333.9, patch_dt = 0.0, sym_dirichlet = 1.0, dense_normals = 18.3, dense_spacing_winding_model_relative = 27.6, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 165.5, track_dt = 0.0
+PROGRESS Optimizing — 21/10,000 iterations (0.2%) — 4.2 it/s — elapsed 5s — ETA 39m 41s
+PROGRESS Optimizing — 44/10,000 iterations (0.4%) — 4.4 it/s — elapsed 10s — ETA 37m 52s
+PROGRESS Optimizing — 67/10,000 iterations (0.7%) — 4.4 it/s — elapsed 15s — ETA 37m 21s
+PROGRESS Optimizing — 90/10,000 iterations (0.9%) — 4.4 it/s — elapsed 20s — ETA 37m 14s
+WARNING: non-liftable patch 4a8e9711-d356-45df-a9a1-2b10f61cb370 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 4b7a8565-46c0-48bb-9c24-594695e24e30 has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch 67b26f59-7d59-4663-99ff-f7c4a9ce394a has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch a493a004-987a-4baa-8cb8-78671f526e5e has theta cycle inconsistencies; excluding it from this fit
+WARNING: non-liftable patch bfbeb0ea-d7ca-4863-b3ce-93835cacae97 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 5 patch(es) from 90 inconsistent edge(s)
+PROGRESS Optimizing — 101/10,000 iterations (1.0%) — 2.7 it/s — elapsed 37s — ETA 1h 00m
+PROGRESS Optimizing — 124/10,000 iterations (1.2%) — 2.9 it/s — elapsed 42s — ETA 56m 12s
+PROGRESS Optimizing — 146/10,000 iterations (1.5%) — 3.1 it/s — elapsed 47s — ETA 53m 18s
+PROGRESS Optimizing — 168/10,000 iterations (1.7%) — 3.2 it/s — elapsed 52s — ETA 51m 11s
+PROGRESS Optimizing — 190/10,000 iterations (1.9%) — 3.3 it/s — elapsed 58s — ETA 49m 33s
+step 200: loss = 159.4, umbilicus = 3.7, patch_radius = 100.5, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 10.5, dense_spacing_winding_model_relative = 16.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 27.0, track_dt = 0.0
+PROGRESS Optimizing — 202/10,000 iterations (2.0%) — 3.1 it/s — elapsed 1m 05s — ETA 52m 48s
+PROGRESS Optimizing — 224/10,000 iterations (2.2%) — 3.2 it/s — elapsed 1m 10s — ETA 51m 13s
+PROGRESS Optimizing — 246/10,000 iterations (2.5%) — 3.3 it/s — elapsed 1m 16s — ETA 49m 54s
+PROGRESS Optimizing — 268/10,000 iterations (2.7%) — 3.3 it/s — elapsed 1m 21s — ETA 48m 48s
+PROGRESS Optimizing — 290/10,000 iterations (2.9%) — 3.4 it/s — elapsed 1m 26s — ETA 47m 53s
+PROGRESS Optimizing — 302/10,000 iterations (3.0%) — 3.2 it/s — elapsed 1m 34s — ETA 50m 04s
+PROGRESS Optimizing — 324/10,000 iterations (3.2%) — 3.3 it/s — elapsed 1m 39s — ETA 49m 07s
+PROGRESS Optimizing — 346/10,000 iterations (3.5%) — 3.3 it/s — elapsed 1m 44s — ETA 48m 16s
+PROGRESS Optimizing — 368/10,000 iterations (3.7%) — 3.4 it/s — elapsed 1m 49s — ETA 47m 31s
+PROGRESS Optimizing — 390/10,000 iterations (3.9%) — 3.4 it/s — elapsed 1m 54s — ETA 46m 53s
+step 400: loss = 115.7, umbilicus = 2.6, patch_radius = 69.3, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 8.7, dense_spacing_winding_model_relative = 12.3, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 21.2, track_dt = 0.0
+PROGRESS Optimizing — 402/10,000 iterations (4.0%) — 3.3 it/s — elapsed 2m 02s — ETA 48m 36s
+PROGRESS Optimizing — 424/10,000 iterations (4.2%) — 3.3 it/s — elapsed 2m 07s — ETA 47m 56s
+PROGRESS Optimizing — 446/10,000 iterations (4.5%) — 3.4 it/s — elapsed 2m 13s — ETA 47m 19s
+PROGRESS Optimizing — 467/10,000 iterations (4.7%) — 3.4 it/s — elapsed 2m 18s — ETA 46m 49s
+PROGRESS Optimizing — 488/10,000 iterations (4.9%) — 3.4 it/s — elapsed 2m 23s — ETA 46m 21s
+WARNING: non-liftable patch 13b9d773-f529-4c3b-b96c-cc3fe9e0e287 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 26 inconsistent edge(s)
+PROGRESS Optimizing — 502/10,000 iterations (5.0%) — 3.1 it/s — elapsed 2m 43s — ETA 51m 28s
+PROGRESS Optimizing — 523/10,000 iterations (5.2%) — 3.1 it/s — elapsed 2m 48s — ETA 50m 49s
+PROGRESS Optimizing — 544/10,000 iterations (5.4%) — 3.1 it/s — elapsed 2m 53s — ETA 50m 12s
+PROGRESS Optimizing — 565/10,000 iterations (5.7%) — 3.2 it/s — elapsed 2m 58s — ETA 49m 38s
+PROGRESS Optimizing — 586/10,000 iterations (5.9%) — 3.2 it/s — elapsed 3m 03s — ETA 49m 07s
+step 600: loss = 96.2, umbilicus = 1.9, patch_radius = 57.1, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 8.1, dense_spacing_winding_model_relative = 10.4, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 17.2, track_dt = 0.0
+WARNING: non-liftable patch e0c12d19-323c-4b3a-bd1a-0faeb95cee38 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 55 inconsistent edge(s)
+PROGRESS Optimizing — 603/10,000 iterations (6.0%) — 2.9 it/s — elapsed 3m 25s — ETA 53m 09s
+PROGRESS Optimizing — 624/10,000 iterations (6.2%) — 3.0 it/s — elapsed 3m 30s — ETA 52m 30s
+PROGRESS Optimizing — 645/10,000 iterations (6.5%) — 3.0 it/s — elapsed 3m 35s — ETA 51m 54s
+PROGRESS Optimizing — 666/10,000 iterations (6.7%) — 3.0 it/s — elapsed 3m 40s — ETA 51m 20s
+PROGRESS Optimizing — 687/10,000 iterations (6.9%) — 3.1 it/s — elapsed 3m 45s — ETA 50m 47s
+WARNING: non-liftable patch 8834a873-560b-4ce1-82de-ebe2dd629d88 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 5 inconsistent edge(s)
+PROGRESS Optimizing — 704/10,000 iterations (7.0%) — 2.9 it/s — elapsed 4m 06s — ETA 54m 07s
+PROGRESS Optimizing — 725/10,000 iterations (7.2%) — 2.9 it/s — elapsed 4m 11s — ETA 53m 31s
+PROGRESS Optimizing — 746/10,000 iterations (7.5%) — 2.9 it/s — elapsed 4m 16s — ETA 52m 57s
+PROGRESS Optimizing — 767/10,000 iterations (7.7%) — 2.9 it/s — elapsed 4m 21s — ETA 52m 24s
+PROGRESS Optimizing — 788/10,000 iterations (7.9%) — 3.0 it/s — elapsed 4m 26s — ETA 51m 52s
+step 800: loss = 85.8, umbilicus = 1.6, patch_radius = 53.4, patch_dt = 0.0, sym_dirichlet = 1.7, dense_normals = 7.2, dense_spacing_winding_model_relative = 9.1, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 12.9, track_dt = 0.0
+WARNING: non-liftable patch ddf0e14d-c8e8-429f-a81f-d696e3664156 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 7 inconsistent edge(s)
+PROGRESS Optimizing — 805/10,000 iterations (8.1%) — 2.8 it/s — elapsed 4m 47s — ETA 54m 42s
+PROGRESS Optimizing — 826/10,000 iterations (8.3%) — 2.8 it/s — elapsed 4m 52s — ETA 54m 08s
+PROGRESS Optimizing — 847/10,000 iterations (8.5%) — 2.8 it/s — elapsed 4m 58s — ETA 53m 35s
+PROGRESS Optimizing — 868/10,000 iterations (8.7%) — 2.9 it/s — elapsed 5m 03s — ETA 53m 03s
+PROGRESS Optimizing — 889/10,000 iterations (8.9%) — 2.9 it/s — elapsed 5m 08s — ETA 52m 33s
+PROGRESS Optimizing — 906/10,000 iterations (9.1%) — 2.9 it/s — elapsed 5m 17s — ETA 53m 05s
+PROGRESS Optimizing — 927/10,000 iterations (9.3%) — 2.9 it/s — elapsed 5m 22s — ETA 52m 36s
+PROGRESS Optimizing — 948/10,000 iterations (9.5%) — 2.9 it/s — elapsed 5m 27s — ETA 52m 07s
+PROGRESS Optimizing — 969/10,000 iterations (9.7%) — 2.9 it/s — elapsed 5m 32s — ETA 51m 39s
+PROGRESS Optimizing — 990/10,000 iterations (9.9%) — 2.9 it/s — elapsed 5m 38s — ETA 51m 12s
+PROGRESS Optimizing — 1,000/10,000 iterations (10.0%) — 2.7 it/s — elapsed 6m 08s — ETA 55m 09s
+PROGRESS Optimizing — 1,001/10,000 iterations (10.0%) — 2.7 it/s — elapsed 6m 15s — ETA 56m 12s
+step 1000: loss = 74.7, umbilicus = 1.1, patch_radius = 44.7, patch_dt = 0.0, sym_dirichlet = 1.7, dense_normals = 7.1, dense_spacing_winding_model_relative = 8.2, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 11.9, track_dt = 0.0
+PROGRESS Optimizing — 1,006/10,000 iterations (10.1%) — 2.6 it/s — elapsed 6m 22s — ETA 56m 54s
+PROGRESS Optimizing — 1,028/10,000 iterations (10.3%) — 2.7 it/s — elapsed 6m 27s — ETA 56m 18s
+PROGRESS Optimizing — 1,049/10,000 iterations (10.5%) — 2.7 it/s — elapsed 6m 32s — ETA 55m 46s
+PROGRESS Optimizing — 1,070/10,000 iterations (10.7%) — 2.7 it/s — elapsed 6m 37s — ETA 55m 14s
+PROGRESS Optimizing — 1,091/10,000 iterations (10.9%) — 2.7 it/s — elapsed 6m 42s — ETA 54m 44s
+WARNING: non-liftable patch 7efab1d7-cf66-4443-8eec-086b9220ae15 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 4 inconsistent edge(s)
+PROGRESS Optimizing — 1,106/10,000 iterations (11.1%) — 2.6 it/s — elapsed 7m 01s — ETA 56m 28s
+PROGRESS Optimizing — 1,128/10,000 iterations (11.3%) — 2.6 it/s — elapsed 7m 06s — ETA 55m 54s
+PROGRESS Optimizing — 1,150/10,000 iterations (11.5%) — 2.7 it/s — elapsed 7m 12s — ETA 55m 21s
+PROGRESS Optimizing — 1,172/10,000 iterations (11.7%) — 2.7 it/s — elapsed 7m 17s — ETA 54m 49s
+PROGRESS Optimizing — 1,194/10,000 iterations (11.9%) — 2.7 it/s — elapsed 7m 22s — ETA 54m 19s
+step 1200: loss = 75.8, umbilicus = 0.9, patch_radius = 48.0, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 7.1, dense_spacing_winding_model_relative = 7.5, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 10.7, track_dt = 0.0
+PROGRESS Optimizing — 1,207/10,000 iterations (12.1%) — 2.7 it/s — elapsed 7m 30s — ETA 54m 36s
+PROGRESS Optimizing — 1,229/10,000 iterations (12.3%) — 2.7 it/s — elapsed 7m 35s — ETA 54m 06s
+PROGRESS Optimizing — 1,251/10,000 iterations (12.5%) — 2.7 it/s — elapsed 7m 40s — ETA 53m 37s
+PROGRESS Optimizing — 1,273/10,000 iterations (12.7%) — 2.7 it/s — elapsed 7m 45s — ETA 53m 09s
+PROGRESS Optimizing — 1,295/10,000 iterations (12.9%) — 2.8 it/s — elapsed 7m 50s — ETA 52m 41s
+WARNING: non-liftable patch d05d9508-b4a9-40ed-9a09-847cd1294a1c has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 27 inconsistent edge(s)
+PROGRESS Optimizing — 1,307/10,000 iterations (13.1%) — 2.7 it/s — elapsed 8m 07s — ETA 53m 57s
+PROGRESS Optimizing — 1,329/10,000 iterations (13.3%) — 2.7 it/s — elapsed 8m 12s — ETA 53m 29s
+PROGRESS Optimizing — 1,351/10,000 iterations (13.5%) — 2.7 it/s — elapsed 8m 17s — ETA 53m 01s
+PROGRESS Optimizing — 1,373/10,000 iterations (13.7%) — 2.7 it/s — elapsed 8m 22s — ETA 52m 35s
+PROGRESS Optimizing — 1,395/10,000 iterations (13.9%) — 2.8 it/s — elapsed 8m 27s — ETA 52m 09s
+step 1400: loss = 67.2, umbilicus = 0.7, patch_radius = 42.0, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 6.6, dense_spacing_winding_model_relative = 7.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 9.3, track_dt = 0.0
+WARNING: non-liftable patch 829e8435-4a32-4c24-9059-baf7f0262672 has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 2 inconsistent edge(s)
+PROGRESS Optimizing — 1,408/10,000 iterations (14.1%) — 2.7 it/s — elapsed 8m 44s — ETA 53m 16s
+PROGRESS Optimizing — 1,430/10,000 iterations (14.3%) — 2.7 it/s — elapsed 8m 49s — ETA 52m 50s
+PROGRESS Optimizing — 1,452/10,000 iterations (14.5%) — 2.7 it/s — elapsed 8m 54s — ETA 52m 24s
+PROGRESS Optimizing — 1,474/10,000 iterations (14.7%) — 2.7 it/s — elapsed 8m 59s — ETA 51m 59s
+PROGRESS Optimizing — 1,496/10,000 iterations (15.0%) — 2.7 it/s — elapsed 9m 04s — ETA 51m 34s
+PROGRESS Optimizing — 1,509/10,000 iterations (15.1%) — 2.7 it/s — elapsed 9m 12s — ETA 51m 47s
+PROGRESS Optimizing — 1,531/10,000 iterations (15.3%) — 2.7 it/s — elapsed 9m 17s — ETA 51m 22s
+PROGRESS Optimizing — 1,553/10,000 iterations (15.5%) — 2.8 it/s — elapsed 9m 22s — ETA 50m 59s
+PROGRESS Optimizing — 1,575/10,000 iterations (15.8%) — 2.8 it/s — elapsed 9m 27s — ETA 50m 36s
+PROGRESS Optimizing — 1,597/10,000 iterations (16.0%) — 2.8 it/s — elapsed 9m 33s — ETA 50m 13s
+step 1600: loss = 65.8, umbilicus = 0.6, patch_radius = 41.6, patch_dt = 0.0, sym_dirichlet = 1.6, dense_normals = 6.4, dense_spacing_winding_model_relative = 6.6, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 9.1, track_dt = 0.0
+PROGRESS Optimizing — 1,609/10,000 iterations (16.1%) — 2.8 it/s — elapsed 9m 40s — ETA 50m 26s
+PROGRESS Optimizing — 1,631/10,000 iterations (16.3%) — 2.8 it/s — elapsed 9m 45s — ETA 50m 04s
+PROGRESS Optimizing — 1,653/10,000 iterations (16.5%) — 2.8 it/s — elapsed 9m 51s — ETA 49m 42s
+PROGRESS Optimizing — 1,675/10,000 iterations (16.8%) — 2.8 it/s — elapsed 9m 56s — ETA 49m 21s
+PROGRESS Optimizing — 1,696/10,000 iterations (17.0%) — 2.8 it/s — elapsed 10m 01s — ETA 49m 02s
+PROGRESS Optimizing — 1,709/10,000 iterations (17.1%) — 2.8 it/s — elapsed 10m 10s — ETA 49m 18s
+PROGRESS Optimizing — 1,730/10,000 iterations (17.3%) — 2.8 it/s — elapsed 10m 15s — ETA 48m 58s
+PROGRESS Optimizing — 1,751/10,000 iterations (17.5%) — 2.8 it/s — elapsed 10m 20s — ETA 48m 40s
+PROGRESS Optimizing — 1,772/10,000 iterations (17.7%) — 2.8 it/s — elapsed 10m 25s — ETA 48m 21s
+PROGRESS Optimizing — 1,793/10,000 iterations (17.9%) — 2.8 it/s — elapsed 10m 30s — ETA 48m 03s
+step 1800: loss = 60.0, umbilicus = 0.4, patch_radius = 37.2, patch_dt = 0.0, sym_dirichlet = 1.5, dense_normals = 6.5, dense_spacing_winding_model_relative = 6.3, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 8.0, track_dt = 0.0
+PROGRESS Optimizing — 1,809/10,000 iterations (18.1%) — 2.8 it/s — elapsed 10m 39s — ETA 48m 15s
+PROGRESS Optimizing — 1,830/10,000 iterations (18.3%) — 2.8 it/s — elapsed 10m 44s — ETA 47m 57s
+PROGRESS Optimizing — 1,851/10,000 iterations (18.5%) — 2.8 it/s — elapsed 10m 49s — ETA 47m 39s
+PROGRESS Optimizing — 1,872/10,000 iterations (18.7%) — 2.9 it/s — elapsed 10m 55s — ETA 47m 22s
+PROGRESS Optimizing — 1,893/10,000 iterations (18.9%) — 2.9 it/s — elapsed 11m 00s — ETA 47m 05s
+PROGRESS Optimizing — 1,909/10,000 iterations (19.1%) — 2.9 it/s — elapsed 11m 09s — ETA 47m 17s
+PROGRESS Optimizing — 1,930/10,000 iterations (19.3%) — 2.9 it/s — elapsed 11m 14s — ETA 47m 00s
+PROGRESS Optimizing — 1,950/10,000 iterations (19.5%) — 2.9 it/s — elapsed 11m 19s — ETA 46m 45s
+PROGRESS Optimizing — 1,971/10,000 iterations (19.7%) — 2.9 it/s — elapsed 11m 25s — ETA 46m 29s
+PROGRESS Optimizing — 1,992/10,000 iterations (19.9%) — 2.9 it/s — elapsed 11m 30s — ETA 46m 13s
+PROGRESS Optimizing — 2,000/10,000 iterations (20.0%) — 2.8 it/s — elapsed 12m 00s — ETA 48m 01s
+PROGRESS Optimizing — 2,001/10,000 iterations (20.0%) — 2.7 it/s — elapsed 12m 08s — ETA 48m 31s
+step 2000: loss = 61.7, umbilicus = 0.4, patch_radius = 39.6, patch_dt = 0.0, sym_dirichlet = 1.5, dense_normals = 6.2, dense_spacing_winding_model_relative = 6.1, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.8, track_dt = 0.0
+PROGRESS Optimizing — 2,009/10,000 iterations (20.1%) — 2.7 it/s — elapsed 12m 16s — ETA 48m 46s
+PROGRESS Optimizing — 2,027/10,000 iterations (20.3%) — 2.7 it/s — elapsed 12m 21s — ETA 48m 33s
+PROGRESS Optimizing — 2,045/10,000 iterations (20.4%) — 2.7 it/s — elapsed 12m 26s — ETA 48m 21s
+PROGRESS Optimizing — 2,063/10,000 iterations (20.6%) — 2.7 it/s — elapsed 12m 31s — ETA 48m 08s
+PROGRESS Optimizing — 2,081/10,000 iterations (20.8%) — 2.8 it/s — elapsed 12m 36s — ETA 47m 56s
+PROGRESS Optimizing — 2,099/10,000 iterations (21.0%) — 2.8 it/s — elapsed 12m 41s — ETA 47m 44s
+PROGRESS Optimizing — 2,109/10,000 iterations (21.1%) — 2.7 it/s — elapsed 12m 49s — ETA 47m 56s
+PROGRESS Optimizing — 2,127/10,000 iterations (21.3%) — 2.7 it/s — elapsed 12m 54s — ETA 47m 43s
+PROGRESS Optimizing — 2,145/10,000 iterations (21.4%) — 2.8 it/s — elapsed 12m 59s — ETA 47m 32s
+PROGRESS Optimizing — 2,163/10,000 iterations (21.6%) — 2.8 it/s — elapsed 13m 04s — ETA 47m 20s
+PROGRESS Optimizing — 2,181/10,000 iterations (21.8%) — 2.8 it/s — elapsed 13m 09s — ETA 47m 08s
+PROGRESS Optimizing — 2,199/10,000 iterations (22.0%) — 2.8 it/s — elapsed 13m 14s — ETA 46m 57s
+step 2200: loss = 107.9, umbilicus = 0.3, patch_radius = 38.6, patch_dt = 30.0, sym_dirichlet = 1.7, dense_normals = 6.6, dense_spacing_winding_model_relative = 6.3, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 10.3, track_dt = 14.2
+PROGRESS Optimizing — 2,209/10,000 iterations (22.1%) — 2.8 it/s — elapsed 13m 22s — ETA 47m 07s
+PROGRESS Optimizing — 2,227/10,000 iterations (22.3%) — 2.8 it/s — elapsed 13m 27s — ETA 46m 55s
+PROGRESS Optimizing — 2,245/10,000 iterations (22.4%) — 2.8 it/s — elapsed 13m 32s — ETA 46m 44s
+PROGRESS Optimizing — 2,263/10,000 iterations (22.6%) — 2.8 it/s — elapsed 13m 37s — ETA 46m 32s
+PROGRESS Optimizing — 2,281/10,000 iterations (22.8%) — 2.8 it/s — elapsed 13m 42s — ETA 46m 21s
+PROGRESS Optimizing — 2,299/10,000 iterations (23.0%) — 2.8 it/s — elapsed 13m 47s — ETA 46m 10s
+PROGRESS Optimizing — 2,309/10,000 iterations (23.1%) — 2.8 it/s — elapsed 13m 54s — ETA 46m 20s
+PROGRESS Optimizing — 2,327/10,000 iterations (23.3%) — 2.8 it/s — elapsed 14m 00s — ETA 46m 08s
+PROGRESS Optimizing — 2,345/10,000 iterations (23.4%) — 2.8 it/s — elapsed 14m 05s — ETA 45m 57s
+PROGRESS Optimizing — 2,363/10,000 iterations (23.6%) — 2.8 it/s — elapsed 14m 10s — ETA 45m 46s
+PROGRESS Optimizing — 2,381/10,000 iterations (23.8%) — 2.8 it/s — elapsed 14m 15s — ETA 45m 35s
+PROGRESS Optimizing — 2,399/10,000 iterations (24.0%) — 2.8 it/s — elapsed 14m 20s — ETA 45m 24s
+step 2400: loss = 105.5, umbilicus = 0.3, patch_radius = 40.2, patch_dt = 30.8, sym_dirichlet = 1.7, dense_normals = 6.5, dense_spacing_winding_model_relative = 6.2, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 9.0, track_dt = 10.9
+PROGRESS Optimizing — 2,409/10,000 iterations (24.1%) — 2.8 it/s — elapsed 14m 27s — ETA 45m 33s
+PROGRESS Optimizing — 2,427/10,000 iterations (24.3%) — 2.8 it/s — elapsed 14m 33s — ETA 45m 23s
+PROGRESS Optimizing — 2,445/10,000 iterations (24.4%) — 2.8 it/s — elapsed 14m 38s — ETA 45m 12s
+PROGRESS Optimizing — 2,463/10,000 iterations (24.6%) — 2.8 it/s — elapsed 14m 43s — ETA 45m 01s
+PROGRESS Optimizing — 2,481/10,000 iterations (24.8%) — 2.8 it/s — elapsed 14m 48s — ETA 44m 51s
+PROGRESS Optimizing — 2,499/10,000 iterations (25.0%) — 2.8 it/s — elapsed 14m 53s — ETA 44m 40s
+PROGRESS Optimizing — 2,509/10,000 iterations (25.1%) — 2.8 it/s — elapsed 15m 01s — ETA 44m 50s
+PROGRESS Optimizing — 2,527/10,000 iterations (25.3%) — 2.8 it/s — elapsed 15m 06s — ETA 44m 39s
+PROGRESS Optimizing — 2,545/10,000 iterations (25.4%) — 2.8 it/s — elapsed 15m 11s — ETA 44m 29s
+PROGRESS Optimizing — 2,563/10,000 iterations (25.6%) — 2.8 it/s — elapsed 15m 16s — ETA 44m 18s
+PROGRESS Optimizing — 2,581/10,000 iterations (25.8%) — 2.8 it/s — elapsed 15m 21s — ETA 44m 08s
+PROGRESS Optimizing — 2,599/10,000 iterations (26.0%) — 2.8 it/s — elapsed 15m 26s — ETA 43m 58s
+step 2600: loss = 103.8, umbilicus = 0.3, patch_radius = 40.4, patch_dt = 31.1, sym_dirichlet = 1.8, dense_normals = 6.4, dense_spacing_winding_model_relative = 6.1, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 8.5, track_dt = 9.0
+PROGRESS Optimizing — 2,609/10,000 iterations (26.1%) — 2.8 it/s — elapsed 15m 34s — ETA 44m 06s
+PROGRESS Optimizing — 2,627/10,000 iterations (26.3%) — 2.8 it/s — elapsed 15m 39s — ETA 43m 55s
+PROGRESS Optimizing — 2,645/10,000 iterations (26.4%) — 2.8 it/s — elapsed 15m 44s — ETA 43m 45s
+PROGRESS Optimizing — 2,663/10,000 iterations (26.6%) — 2.8 it/s — elapsed 15m 49s — ETA 43m 35s
+PROGRESS Optimizing — 2,681/10,000 iterations (26.8%) — 2.8 it/s — elapsed 15m 54s — ETA 43m 25s
+PROGRESS Optimizing — 2,699/10,000 iterations (27.0%) — 2.8 it/s — elapsed 15m 59s — ETA 43m 15s
+PROGRESS Optimizing — 2,709/10,000 iterations (27.1%) — 2.8 it/s — elapsed 16m 07s — ETA 43m 22s
+PROGRESS Optimizing — 2,727/10,000 iterations (27.3%) — 2.8 it/s — elapsed 16m 12s — ETA 43m 12s
+PROGRESS Optimizing — 2,745/10,000 iterations (27.4%) — 2.8 it/s — elapsed 16m 17s — ETA 43m 02s
+PROGRESS Optimizing — 2,763/10,000 iterations (27.6%) — 2.8 it/s — elapsed 16m 22s — ETA 42m 52s
+PROGRESS Optimizing — 2,781/10,000 iterations (27.8%) — 2.8 it/s — elapsed 16m 27s — ETA 42m 42s
+PROGRESS Optimizing — 2,799/10,000 iterations (28.0%) — 2.8 it/s — elapsed 16m 32s — ETA 42m 33s
+step 2800: loss = 99.4, umbilicus = 0.3, patch_radius = 37.1, patch_dt = 30.3, sym_dirichlet = 1.8, dense_normals = 6.3, dense_spacing_winding_model_relative = 6.1, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 8.5, track_dt = 9.0
+PROGRESS Optimizing — 2,809/10,000 iterations (28.1%) — 2.8 it/s — elapsed 16m 40s — ETA 42m 39s
+PROGRESS Optimizing — 2,827/10,000 iterations (28.3%) — 2.8 it/s — elapsed 16m 45s — ETA 42m 30s
+PROGRESS Optimizing — 2,845/10,000 iterations (28.4%) — 2.8 it/s — elapsed 16m 50s — ETA 42m 20s
+PROGRESS Optimizing — 2,863/10,000 iterations (28.6%) — 2.8 it/s — elapsed 16m 55s — ETA 42m 10s
+PROGRESS Optimizing — 2,881/10,000 iterations (28.8%) — 2.8 it/s — elapsed 17m 00s — ETA 42m 01s
+PROGRESS Optimizing — 2,899/10,000 iterations (29.0%) — 2.8 it/s — elapsed 17m 05s — ETA 41m 51s
+PROGRESS Optimizing — 2,909/10,000 iterations (29.1%) — 2.8 it/s — elapsed 17m 13s — ETA 41m 58s
+PROGRESS Optimizing — 2,927/10,000 iterations (29.3%) — 2.8 it/s — elapsed 17m 18s — ETA 41m 48s
+PROGRESS Optimizing — 2,945/10,000 iterations (29.4%) — 2.8 it/s — elapsed 17m 23s — ETA 41m 39s
+PROGRESS Optimizing — 2,963/10,000 iterations (29.6%) — 2.8 it/s — elapsed 17m 28s — ETA 41m 29s
+PROGRESS Optimizing — 2,981/10,000 iterations (29.8%) — 2.8 it/s — elapsed 17m 33s — ETA 41m 20s
+PROGRESS Optimizing — 2,999/10,000 iterations (30.0%) — 2.8 it/s — elapsed 17m 38s — ETA 41m 11s
+PROGRESS Optimizing — 3,001/10,000 iterations (30.0%) — 2.8 it/s — elapsed 18m 09s — ETA 42m 20s
+step 3000: loss = 96.6, umbilicus = 0.2, patch_radius = 37.4, patch_dt = 28.9, sym_dirichlet = 1.7, dense_normals = 6.4, dense_spacing_winding_model_relative = 6.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 8.1, track_dt = 7.7
+PROGRESS Optimizing — 3,009/10,000 iterations (30.1%) — 2.7 it/s — elapsed 18m 16s — ETA 42m 27s
+PROGRESS Optimizing — 3,027/10,000 iterations (30.3%) — 2.7 it/s — elapsed 18m 21s — ETA 42m 17s
+PROGRESS Optimizing — 3,045/10,000 iterations (30.4%) — 2.8 it/s — elapsed 18m 26s — ETA 42m 07s
+PROGRESS Optimizing — 3,063/10,000 iterations (30.6%) — 2.8 it/s — elapsed 18m 31s — ETA 41m 57s
+PROGRESS Optimizing — 3,081/10,000 iterations (30.8%) — 2.8 it/s — elapsed 18m 37s — ETA 41m 47s
+PROGRESS Optimizing — 3,099/10,000 iterations (31.0%) — 2.8 it/s — elapsed 18m 42s — ETA 41m 38s
+PROGRESS Optimizing — 3,109/10,000 iterations (31.1%) — 2.8 it/s — elapsed 18m 49s — ETA 41m 43s
+PROGRESS Optimizing — 3,127/10,000 iterations (31.3%) — 2.8 it/s — elapsed 18m 54s — ETA 41m 33s
+PROGRESS Optimizing — 3,145/10,000 iterations (31.4%) — 2.8 it/s — elapsed 19m 00s — ETA 41m 24s
+PROGRESS Optimizing — 3,163/10,000 iterations (31.6%) — 2.8 it/s — elapsed 19m 05s — ETA 41m 15s
+PROGRESS Optimizing — 3,181/10,000 iterations (31.8%) — 2.8 it/s — elapsed 19m 10s — ETA 41m 05s
+PROGRESS Optimizing — 3,199/10,000 iterations (32.0%) — 2.8 it/s — elapsed 19m 15s — ETA 40m 56s
+step 3200: loss = 90.5, umbilicus = 0.2, patch_radius = 34.2, patch_dt = 27.3, sym_dirichlet = 1.9, dense_normals = 6.2, dense_spacing_winding_model_relative = 6.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.3, track_dt = 7.4
+PROGRESS Optimizing — 3,209/10,000 iterations (32.1%) — 2.8 it/s — elapsed 19m 24s — ETA 41m 03s
+PROGRESS Optimizing — 3,227/10,000 iterations (32.3%) — 2.8 it/s — elapsed 19m 29s — ETA 40m 53s
+PROGRESS Optimizing — 3,245/10,000 iterations (32.5%) — 2.8 it/s — elapsed 19m 34s — ETA 40m 44s
+PROGRESS Optimizing — 3,263/10,000 iterations (32.6%) — 2.8 it/s — elapsed 19m 39s — ETA 40m 35s
+PROGRESS Optimizing — 3,281/10,000 iterations (32.8%) — 2.8 it/s — elapsed 19m 45s — ETA 40m 26s
+PROGRESS Optimizing — 3,299/10,000 iterations (33.0%) — 2.8 it/s — elapsed 19m 50s — ETA 40m 17s
+PROGRESS Optimizing — 3,309/10,000 iterations (33.1%) — 2.8 it/s — elapsed 19m 58s — ETA 40m 23s
+PROGRESS Optimizing — 3,327/10,000 iterations (33.3%) — 2.8 it/s — elapsed 20m 04s — ETA 40m 14s
+PROGRESS Optimizing — 3,345/10,000 iterations (33.5%) — 2.8 it/s — elapsed 20m 09s — ETA 40m 05s
+PROGRESS Optimizing — 3,363/10,000 iterations (33.6%) — 2.8 it/s — elapsed 20m 14s — ETA 39m 56s
+PROGRESS Optimizing — 3,381/10,000 iterations (33.8%) — 2.8 it/s — elapsed 20m 19s — ETA 39m 47s
+PROGRESS Optimizing — 3,399/10,000 iterations (34.0%) — 2.8 it/s — elapsed 20m 25s — ETA 39m 38s
+step 3400: loss = 91.9, umbilicus = 0.2, patch_radius = 34.8, patch_dt = 28.2, sym_dirichlet = 1.8, dense_normals = 6.0, dense_spacing_winding_model_relative = 6.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 8.1, track_dt = 6.8
+PROGRESS Optimizing — 3,409/10,000 iterations (34.1%) — 2.8 it/s — elapsed 20m 33s — ETA 39m 44s
+PROGRESS Optimizing — 3,427/10,000 iterations (34.3%) — 2.8 it/s — elapsed 20m 38s — ETA 39m 34s
+PROGRESS Optimizing — 3,445/10,000 iterations (34.5%) — 2.8 it/s — elapsed 20m 43s — ETA 39m 25s
+PROGRESS Optimizing — 3,463/10,000 iterations (34.6%) — 2.8 it/s — elapsed 20m 48s — ETA 39m 16s
+PROGRESS Optimizing — 3,481/10,000 iterations (34.8%) — 2.8 it/s — elapsed 20m 53s — ETA 39m 07s
+PROGRESS Optimizing — 3,499/10,000 iterations (35.0%) — 2.8 it/s — elapsed 20m 58s — ETA 38m 58s
+PROGRESS Optimizing — 3,509/10,000 iterations (35.1%) — 2.8 it/s — elapsed 21m 06s — ETA 39m 02s
+PROGRESS Optimizing — 3,527/10,000 iterations (35.3%) — 2.8 it/s — elapsed 21m 11s — ETA 38m 53s
+PROGRESS Optimizing — 3,544/10,000 iterations (35.4%) — 2.8 it/s — elapsed 21m 16s — ETA 38m 45s
+PROGRESS Optimizing — 3,561/10,000 iterations (35.6%) — 2.8 it/s — elapsed 21m 22s — ETA 38m 37s
+PROGRESS Optimizing — 3,578/10,000 iterations (35.8%) — 2.8 it/s — elapsed 21m 27s — ETA 38m 29s
+PROGRESS Optimizing — 3,596/10,000 iterations (36.0%) — 2.8 it/s — elapsed 21m 32s — ETA 38m 21s
+step 3600: loss = 91.3, umbilicus = 0.2, patch_radius = 35.4, patch_dt = 27.8, sym_dirichlet = 2.1, dense_normals = 5.9, dense_spacing_winding_model_relative = 6.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.5, track_dt = 6.5
+PROGRESS Optimizing — 3,609/10,000 iterations (36.1%) — 2.8 it/s — elapsed 21m 41s — ETA 38m 25s
+PROGRESS Optimizing — 3,626/10,000 iterations (36.3%) — 2.8 it/s — elapsed 21m 47s — ETA 38m 17s
+PROGRESS Optimizing — 3,643/10,000 iterations (36.4%) — 2.8 it/s — elapsed 21m 52s — ETA 38m 09s
+PROGRESS Optimizing — 3,661/10,000 iterations (36.6%) — 2.8 it/s — elapsed 21m 57s — ETA 38m 00s
+PROGRESS Optimizing — 3,678/10,000 iterations (36.8%) — 2.8 it/s — elapsed 22m 02s — ETA 37m 53s
+PROGRESS Optimizing — 3,695/10,000 iterations (37.0%) — 2.8 it/s — elapsed 22m 07s — ETA 37m 45s
+PROGRESS Optimizing — 3,709/10,000 iterations (37.1%) — 2.8 it/s — elapsed 22m 16s — ETA 37m 46s
+PROGRESS Optimizing — 3,727/10,000 iterations (37.3%) — 2.8 it/s — elapsed 22m 21s — ETA 37m 37s
+PROGRESS Optimizing — 3,745/10,000 iterations (37.5%) — 2.8 it/s — elapsed 22m 26s — ETA 37m 29s
+PROGRESS Optimizing — 3,763/10,000 iterations (37.6%) — 2.8 it/s — elapsed 22m 31s — ETA 37m 20s
+PROGRESS Optimizing — 3,781/10,000 iterations (37.8%) — 2.8 it/s — elapsed 22m 36s — ETA 37m 11s
+PROGRESS Optimizing — 3,799/10,000 iterations (38.0%) — 2.8 it/s — elapsed 22m 42s — ETA 37m 03s
+step 3800: loss = 90.2, umbilicus = 0.2, patch_radius = 35.0, patch_dt = 27.2, sym_dirichlet = 1.9, dense_normals = 6.2, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.6, track_dt = 6.1
+PROGRESS Optimizing — 3,809/10,000 iterations (38.1%) — 2.8 it/s — elapsed 22m 49s — ETA 37m 06s
+PROGRESS Optimizing — 3,827/10,000 iterations (38.3%) — 2.8 it/s — elapsed 22m 54s — ETA 36m 57s
+PROGRESS Optimizing — 3,845/10,000 iterations (38.5%) — 2.8 it/s — elapsed 22m 59s — ETA 36m 48s
+PROGRESS Optimizing — 3,863/10,000 iterations (38.6%) — 2.8 it/s — elapsed 23m 05s — ETA 36m 40s
+PROGRESS Optimizing — 3,881/10,000 iterations (38.8%) — 2.8 it/s — elapsed 23m 10s — ETA 36m 31s
+PROGRESS Optimizing — 3,899/10,000 iterations (39.0%) — 2.8 it/s — elapsed 23m 15s — ETA 36m 23s
+PROGRESS Optimizing — 3,909/10,000 iterations (39.1%) — 2.8 it/s — elapsed 23m 23s — ETA 36m 25s
+PROGRESS Optimizing — 3,927/10,000 iterations (39.3%) — 2.8 it/s — elapsed 23m 28s — ETA 36m 17s
+PROGRESS Optimizing — 3,945/10,000 iterations (39.5%) — 2.8 it/s — elapsed 23m 33s — ETA 36m 09s
+PROGRESS Optimizing — 3,963/10,000 iterations (39.6%) — 2.8 it/s — elapsed 23m 38s — ETA 36m 00s
+PROGRESS Optimizing — 3,981/10,000 iterations (39.8%) — 2.8 it/s — elapsed 23m 43s — ETA 35m 52s
+PROGRESS Optimizing — 3,999/10,000 iterations (40.0%) — 2.8 it/s — elapsed 23m 48s — ETA 35m 43s
+PROGRESS Optimizing — 4,000/10,000 iterations (40.0%) — 2.7 it/s — elapsed 24m 19s — ETA 36m 28s
+step 4000: loss = 90.9, umbilicus = 0.2, patch_radius = 35.4, patch_dt = 27.6, sym_dirichlet = 1.9, dense_normals = 5.9, dense_spacing_winding_model_relative = 6.0, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.7, track_dt = 6.1
+PROGRESS Optimizing — 4,009/10,000 iterations (40.1%) — 2.7 it/s — elapsed 24m 26s — ETA 36m 31s
+PROGRESS Optimizing — 4,027/10,000 iterations (40.3%) — 2.7 it/s — elapsed 24m 31s — ETA 36m 22s
+PROGRESS Optimizing — 4,045/10,000 iterations (40.5%) — 2.7 it/s — elapsed 24m 36s — ETA 36m 13s
+PROGRESS Optimizing — 4,063/10,000 iterations (40.6%) — 2.7 it/s — elapsed 24m 41s — ETA 36m 05s
+PROGRESS Optimizing — 4,081/10,000 iterations (40.8%) — 2.7 it/s — elapsed 24m 47s — ETA 35m 56s
+PROGRESS Optimizing — 4,099/10,000 iterations (41.0%) — 2.7 it/s — elapsed 24m 52s — ETA 35m 47s
+PROGRESS Optimizing — 4,109/10,000 iterations (41.1%) — 2.7 it/s — elapsed 24m 59s — ETA 35m 49s
+PROGRESS Optimizing — 4,127/10,000 iterations (41.3%) — 2.7 it/s — elapsed 25m 04s — ETA 35m 41s
+PROGRESS Optimizing — 4,145/10,000 iterations (41.5%) — 2.7 it/s — elapsed 25m 10s — ETA 35m 32s
+PROGRESS Optimizing — 4,163/10,000 iterations (41.6%) — 2.7 it/s — elapsed 25m 15s — ETA 35m 24s
+PROGRESS Optimizing — 4,181/10,000 iterations (41.8%) — 2.8 it/s — elapsed 25m 20s — ETA 35m 15s
+PROGRESS Optimizing — 4,199/10,000 iterations (42.0%) — 2.8 it/s — elapsed 25m 25s — ETA 35m 07s
+step 4200: loss = 91.4, umbilicus = 0.2, patch_radius = 35.7, patch_dt = 29.4, sym_dirichlet = 2.3, dense_normals = 5.9, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.6, track_dt = 5.5
+PROGRESS Optimizing — 4,209/10,000 iterations (42.1%) — 2.7 it/s — elapsed 25m 34s — ETA 35m 10s
+PROGRESS Optimizing — 4,227/10,000 iterations (42.3%) — 2.7 it/s — elapsed 25m 39s — ETA 35m 01s
+PROGRESS Optimizing — 4,245/10,000 iterations (42.5%) — 2.7 it/s — elapsed 25m 44s — ETA 34m 53s
+PROGRESS Optimizing — 4,263/10,000 iterations (42.6%) — 2.8 it/s — elapsed 25m 49s — ETA 34m 44s
+PROGRESS Optimizing — 4,281/10,000 iterations (42.8%) — 2.8 it/s — elapsed 25m 54s — ETA 34m 36s
+PROGRESS Optimizing — 4,298/10,000 iterations (43.0%) — 2.8 it/s — elapsed 25m 59s — ETA 34m 28s
+PROGRESS Optimizing — 4,309/10,000 iterations (43.1%) — 2.7 it/s — elapsed 26m 07s — ETA 34m 30s
+PROGRESS Optimizing — 4,327/10,000 iterations (43.3%) — 2.8 it/s — elapsed 26m 12s — ETA 34m 21s
+PROGRESS Optimizing — 4,345/10,000 iterations (43.5%) — 2.8 it/s — elapsed 26m 17s — ETA 34m 13s
+PROGRESS Optimizing — 4,363/10,000 iterations (43.6%) — 2.8 it/s — elapsed 26m 22s — ETA 34m 04s
+PROGRESS Optimizing — 4,381/10,000 iterations (43.8%) — 2.8 it/s — elapsed 26m 28s — ETA 33m 56s
+PROGRESS Optimizing — 4,399/10,000 iterations (44.0%) — 2.8 it/s — elapsed 26m 33s — ETA 33m 48s
+step 4400: loss = 85.8, umbilicus = 0.2, patch_radius = 32.9, patch_dt = 26.7, sym_dirichlet = 1.8, dense_normals = 5.9, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.0, track_dt = 5.3
+PROGRESS Optimizing — 4,409/10,000 iterations (44.1%) — 2.8 it/s — elapsed 26m 40s — ETA 33m 49s
+PROGRESS Optimizing — 4,427/10,000 iterations (44.3%) — 2.8 it/s — elapsed 26m 46s — ETA 33m 41s
+PROGRESS Optimizing — 4,445/10,000 iterations (44.5%) — 2.8 it/s — elapsed 26m 51s — ETA 33m 33s
+PROGRESS Optimizing — 4,463/10,000 iterations (44.6%) — 2.8 it/s — elapsed 26m 56s — ETA 33m 25s
+PROGRESS Optimizing — 4,481/10,000 iterations (44.8%) — 2.8 it/s — elapsed 27m 01s — ETA 33m 16s
+PROGRESS Optimizing — 4,499/10,000 iterations (45.0%) — 2.8 it/s — elapsed 27m 06s — ETA 33m 08s
+PROGRESS Optimizing — 4,509/10,000 iterations (45.1%) — 2.8 it/s — elapsed 27m 14s — ETA 33m 09s
+PROGRESS Optimizing — 4,527/10,000 iterations (45.3%) — 2.8 it/s — elapsed 27m 19s — ETA 33m 01s
+PROGRESS Optimizing — 4,544/10,000 iterations (45.4%) — 2.8 it/s — elapsed 27m 24s — ETA 32m 54s
+PROGRESS Optimizing — 4,558/10,000 iterations (45.6%) — 2.8 it/s — elapsed 27m 29s — ETA 32m 49s
+PROGRESS Optimizing — 4,576/10,000 iterations (45.8%) — 2.8 it/s — elapsed 27m 34s — ETA 32m 41s
+PROGRESS Optimizing — 4,590/10,000 iterations (45.9%) — 2.8 it/s — elapsed 27m 40s — ETA 32m 36s
+step 4600: loss = 85.2, umbilicus = 0.2, patch_radius = 32.9, patch_dt = 26.9, sym_dirichlet = 2.1, dense_normals = 5.8, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.4, track_dt = 5.2
+PROGRESS Optimizing — 4,604/10,000 iterations (46.0%) — 2.8 it/s — elapsed 27m 45s — ETA 32m 31s
+PROGRESS Optimizing — 4,609/10,000 iterations (46.1%) — 2.8 it/s — elapsed 27m 54s — ETA 32m 38s
+PROGRESS Optimizing — 4,618/10,000 iterations (46.2%) — 2.7 it/s — elapsed 27m 59s — ETA 32m 37s
+PROGRESS Optimizing — 4,627/10,000 iterations (46.3%) — 2.7 it/s — elapsed 28m 05s — ETA 32m 37s
+PROGRESS Optimizing — 4,636/10,000 iterations (46.4%) — 2.7 it/s — elapsed 28m 11s — ETA 32m 36s
+PROGRESS Optimizing — 4,645/10,000 iterations (46.5%) — 2.7 it/s — elapsed 28m 16s — ETA 32m 36s
+PROGRESS Optimizing — 4,654/10,000 iterations (46.5%) — 2.7 it/s — elapsed 28m 22s — ETA 32m 35s
+PROGRESS Optimizing — 4,663/10,000 iterations (46.6%) — 2.7 it/s — elapsed 28m 27s — ETA 32m 34s
+PROGRESS Optimizing — 4,676/10,000 iterations (46.8%) — 2.7 it/s — elapsed 28m 33s — ETA 32m 30s
+PROGRESS Optimizing — 4,693/10,000 iterations (46.9%) — 2.7 it/s — elapsed 28m 38s — ETA 32m 22s
+PROGRESS Optimizing — 4,707/10,000 iterations (47.1%) — 2.7 it/s — elapsed 28m 43s — ETA 32m 17s
+PROGRESS Optimizing — 4,709/10,000 iterations (47.1%) — 2.7 it/s — elapsed 28m 49s — ETA 32m 23s
+PROGRESS Optimizing — 4,717/10,000 iterations (47.2%) — 2.7 it/s — elapsed 28m 54s — ETA 32m 22s
+PROGRESS Optimizing — 4,726/10,000 iterations (47.3%) — 2.7 it/s — elapsed 29m 00s — ETA 32m 21s
+PROGRESS Optimizing — 4,735/10,000 iterations (47.4%) — 2.7 it/s — elapsed 29m 05s — ETA 32m 21s
+PROGRESS Optimizing — 4,744/10,000 iterations (47.4%) — 2.7 it/s — elapsed 29m 11s — ETA 32m 20s
+PROGRESS Optimizing — 4,753/10,000 iterations (47.5%) — 2.7 it/s — elapsed 29m 16s — ETA 32m 19s
+PROGRESS Optimizing — 4,762/10,000 iterations (47.6%) — 2.7 it/s — elapsed 29m 22s — ETA 32m 18s
+PROGRESS Optimizing — 4,771/10,000 iterations (47.7%) — 2.7 it/s — elapsed 29m 28s — ETA 32m 17s
+PROGRESS Optimizing — 4,780/10,000 iterations (47.8%) — 2.7 it/s — elapsed 29m 33s — ETA 32m 16s
+PROGRESS Optimizing — 4,797/10,000 iterations (48.0%) — 2.7 it/s — elapsed 29m 38s — ETA 32m 09s
+step 4800: loss = 88.0, umbilicus = 0.2, patch_radius = 34.9, patch_dt = 26.8, sym_dirichlet = 2.1, dense_normals = 5.9, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.1, track_dt = 5.2
+PROGRESS Optimizing — 4,809/10,000 iterations (48.1%) — 2.7 it/s — elapsed 29m 49s — ETA 32m 11s
+PROGRESS Optimizing — 4,818/10,000 iterations (48.2%) — 2.7 it/s — elapsed 29m 55s — ETA 32m 11s
+PROGRESS Optimizing — 4,827/10,000 iterations (48.3%) — 2.7 it/s — elapsed 30m 01s — ETA 32m 10s
+PROGRESS Optimizing — 4,836/10,000 iterations (48.4%) — 2.7 it/s — elapsed 30m 06s — ETA 32m 09s
+PROGRESS Optimizing — 4,845/10,000 iterations (48.5%) — 2.7 it/s — elapsed 30m 12s — ETA 32m 08s
+PROGRESS Optimizing — 4,854/10,000 iterations (48.5%) — 2.7 it/s — elapsed 30m 17s — ETA 32m 07s
+PROGRESS Optimizing — 4,863/10,000 iterations (48.6%) — 2.7 it/s — elapsed 30m 23s — ETA 32m 06s
+PROGRESS Optimizing — 4,871/10,000 iterations (48.7%) — 2.7 it/s — elapsed 30m 28s — ETA 32m 05s
+PROGRESS Optimizing — 4,880/10,000 iterations (48.8%) — 2.7 it/s — elapsed 30m 33s — ETA 32m 04s
+PROGRESS Optimizing — 4,889/10,000 iterations (48.9%) — 2.7 it/s — elapsed 30m 39s — ETA 32m 03s
+PROGRESS Optimizing — 4,900/10,000 iterations (49.0%) — 2.7 it/s — elapsed 30m 44s — ETA 32m 00s
+PROGRESS Optimizing — 4,909/10,000 iterations (49.1%) — 2.6 it/s — elapsed 30m 54s — ETA 32m 03s
+PROGRESS Optimizing — 4,917/10,000 iterations (49.2%) — 2.6 it/s — elapsed 30m 59s — ETA 32m 02s
+PROGRESS Optimizing — 4,926/10,000 iterations (49.3%) — 2.6 it/s — elapsed 31m 05s — ETA 32m 01s
+PROGRESS Optimizing — 4,935/10,000 iterations (49.4%) — 2.6 it/s — elapsed 31m 10s — ETA 32m 00s
+PROGRESS Optimizing — 4,944/10,000 iterations (49.4%) — 2.6 it/s — elapsed 31m 16s — ETA 31m 58s
+PROGRESS Optimizing — 4,953/10,000 iterations (49.5%) — 2.6 it/s — elapsed 31m 21s — ETA 31m 57s
+PROGRESS Optimizing — 4,962/10,000 iterations (49.6%) — 2.6 it/s — elapsed 31m 27s — ETA 31m 56s
+PROGRESS Optimizing — 4,970/10,000 iterations (49.7%) — 2.6 it/s — elapsed 31m 32s — ETA 31m 55s
+PROGRESS Optimizing — 4,979/10,000 iterations (49.8%) — 2.6 it/s — elapsed 31m 37s — ETA 31m 53s
+PROGRESS Optimizing — 4,996/10,000 iterations (50.0%) — 2.6 it/s — elapsed 31m 42s — ETA 31m 45s
+PROGRESS Optimizing — 5,000/10,000 iterations (50.0%) — 2.6 it/s — elapsed 32m 13s — ETA 32m 13s
+PROGRESS Optimizing — 5,001/10,000 iterations (50.0%) — 2.6 it/s — elapsed 32m 29s — ETA 32m 29s
+step 5000: loss = 85.4, umbilicus = 0.1, patch_radius = 33.0, patch_dt = 26.0, sym_dirichlet = 2.2, dense_normals = 5.9, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.5, track_dt = 4.9
+PROGRESS Optimizing — 5,009/10,000 iterations (50.1%) — 2.6 it/s — elapsed 32m 39s — ETA 32m 32s
+PROGRESS Optimizing — 5,022/10,000 iterations (50.2%) — 2.6 it/s — elapsed 32m 44s — ETA 32m 27s
+PROGRESS Optimizing — 5,031/10,000 iterations (50.3%) — 2.6 it/s — elapsed 32m 50s — ETA 32m 26s
+PROGRESS Optimizing — 5,040/10,000 iterations (50.4%) — 2.6 it/s — elapsed 32m 55s — ETA 32m 24s
+PROGRESS Optimizing — 5,049/10,000 iterations (50.5%) — 2.5 it/s — elapsed 33m 01s — ETA 32m 23s
+PROGRESS Optimizing — 5,058/10,000 iterations (50.6%) — 2.5 it/s — elapsed 33m 07s — ETA 32m 21s
+PROGRESS Optimizing — 5,067/10,000 iterations (50.7%) — 2.5 it/s — elapsed 33m 12s — ETA 32m 20s
+PROGRESS Optimizing — 5,076/10,000 iterations (50.8%) — 2.5 it/s — elapsed 33m 18s — ETA 32m 18s
+PROGRESS Optimizing — 5,085/10,000 iterations (50.9%) — 2.5 it/s — elapsed 33m 23s — ETA 32m 16s
+PROGRESS Optimizing — 5,093/10,000 iterations (50.9%) — 2.5 it/s — elapsed 33m 28s — ETA 32m 15s
+PROGRESS Optimizing — 5,102/10,000 iterations (51.0%) — 2.5 it/s — elapsed 33m 34s — ETA 32m 13s
+PROGRESS Optimizing — 5,109/10,000 iterations (51.1%) — 2.5 it/s — elapsed 33m 44s — ETA 32m 17s
+PROGRESS Optimizing — 5,123/10,000 iterations (51.2%) — 2.5 it/s — elapsed 33m 49s — ETA 32m 11s
+PROGRESS Optimizing — 5,140/10,000 iterations (51.4%) — 2.5 it/s — elapsed 33m 54s — ETA 32m 03s
+PROGRESS Optimizing — 5,149/10,000 iterations (51.5%) — 2.5 it/s — elapsed 34m 00s — ETA 32m 02s
+PROGRESS Optimizing — 5,157/10,000 iterations (51.6%) — 2.5 it/s — elapsed 34m 05s — ETA 32m 00s
+PROGRESS Optimizing — 5,166/10,000 iterations (51.7%) — 2.5 it/s — elapsed 34m 10s — ETA 31m 58s
+PROGRESS Optimizing — 5,175/10,000 iterations (51.8%) — 2.5 it/s — elapsed 34m 16s — ETA 31m 57s
+PROGRESS Optimizing — 5,184/10,000 iterations (51.8%) — 2.5 it/s — elapsed 34m 21s — ETA 31m 55s
+PROGRESS Optimizing — 5,193/10,000 iterations (51.9%) — 2.5 it/s — elapsed 34m 27s — ETA 31m 53s
+PROGRESS Optimizing — 5,201/10,000 iterations (52.0%) — 2.5 it/s — elapsed 34m 32s — ETA 31m 52s
+step 5200: loss = 82.9, umbilicus = 0.1, patch_radius = 32.0, patch_dt = 26.4, sym_dirichlet = 1.9, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.3, track_dt = 4.6
+PROGRESS Optimizing — 5,209/10,000 iterations (52.1%) — 2.5 it/s — elapsed 34m 44s — ETA 31m 57s
+PROGRESS Optimizing — 5,226/10,000 iterations (52.3%) — 2.5 it/s — elapsed 34m 50s — ETA 31m 49s
+PROGRESS Optimizing — 5,235/10,000 iterations (52.4%) — 2.5 it/s — elapsed 34m 56s — ETA 31m 47s
+PROGRESS Optimizing — 5,244/10,000 iterations (52.4%) — 2.5 it/s — elapsed 35m 01s — ETA 31m 46s
+PROGRESS Optimizing — 5,253/10,000 iterations (52.5%) — 2.5 it/s — elapsed 35m 07s — ETA 31m 44s
+PROGRESS Optimizing — 5,262/10,000 iterations (52.6%) — 2.5 it/s — elapsed 35m 12s — ETA 31m 42s
+PROGRESS Optimizing — 5,271/10,000 iterations (52.7%) — 2.5 it/s — elapsed 35m 18s — ETA 31m 40s
+PROGRESS Optimizing — 5,279/10,000 iterations (52.8%) — 2.5 it/s — elapsed 35m 23s — ETA 31m 38s
+PROGRESS Optimizing — 5,288/10,000 iterations (52.9%) — 2.5 it/s — elapsed 35m 28s — ETA 31m 37s
+PROGRESS Optimizing — 5,297/10,000 iterations (53.0%) — 2.5 it/s — elapsed 35m 34s — ETA 31m 35s
+PROGRESS Optimizing — 5,306/10,000 iterations (53.1%) — 2.5 it/s — elapsed 35m 40s — ETA 31m 33s
+PROGRESS Optimizing — 5,309/10,000 iterations (53.1%) — 2.5 it/s — elapsed 35m 47s — ETA 31m 37s
+PROGRESS Optimizing — 5,325/10,000 iterations (53.2%) — 2.5 it/s — elapsed 35m 52s — ETA 31m 30s
+PROGRESS Optimizing — 5,341/10,000 iterations (53.4%) — 2.5 it/s — elapsed 35m 58s — ETA 31m 22s
+PROGRESS Optimizing — 5,350/10,000 iterations (53.5%) — 2.5 it/s — elapsed 36m 03s — ETA 31m 20s
+PROGRESS Optimizing — 5,359/10,000 iterations (53.6%) — 2.5 it/s — elapsed 36m 09s — ETA 31m 18s
+PROGRESS Optimizing — 5,368/10,000 iterations (53.7%) — 2.5 it/s — elapsed 36m 14s — ETA 31m 16s
+PROGRESS Optimizing — 5,377/10,000 iterations (53.8%) — 2.5 it/s — elapsed 36m 20s — ETA 31m 14s
+PROGRESS Optimizing — 5,386/10,000 iterations (53.9%) — 2.5 it/s — elapsed 36m 26s — ETA 31m 12s
+PROGRESS Optimizing — 5,395/10,000 iterations (54.0%) — 2.5 it/s — elapsed 36m 31s — ETA 31m 10s
+step 5400: loss = 80.5, umbilicus = 0.1, patch_radius = 29.6, patch_dt = 26.1, sym_dirichlet = 2.0, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.5, track_dt = 4.7
+PROGRESS Optimizing — 5,404/10,000 iterations (54.0%) — 2.5 it/s — elapsed 36m 37s — ETA 31m 08s
+PROGRESS Optimizing — 5,409/10,000 iterations (54.1%) — 2.5 it/s — elapsed 36m 46s — ETA 31m 12s
+PROGRESS Optimizing — 5,425/10,000 iterations (54.2%) — 2.5 it/s — elapsed 36m 51s — ETA 31m 05s
+PROGRESS Optimizing — 5,434/10,000 iterations (54.3%) — 2.5 it/s — elapsed 36m 57s — ETA 31m 03s
+PROGRESS Optimizing — 5,443/10,000 iterations (54.4%) — 2.4 it/s — elapsed 37m 03s — ETA 31m 01s
+PROGRESS Optimizing — 5,452/10,000 iterations (54.5%) — 2.4 it/s — elapsed 37m 08s — ETA 30m 59s
+PROGRESS Optimizing — 5,461/10,000 iterations (54.6%) — 2.4 it/s — elapsed 37m 14s — ETA 30m 57s
+PROGRESS Optimizing — 5,470/10,000 iterations (54.7%) — 2.4 it/s — elapsed 37m 19s — ETA 30m 55s
+PROGRESS Optimizing — 5,479/10,000 iterations (54.8%) — 2.4 it/s — elapsed 37m 25s — ETA 30m 52s
+PROGRESS Optimizing — 5,487/10,000 iterations (54.9%) — 2.4 it/s — elapsed 37m 30s — ETA 30m 51s
+PROGRESS Optimizing — 5,496/10,000 iterations (55.0%) — 2.4 it/s — elapsed 37m 36s — ETA 30m 48s
+PROGRESS Optimizing — 5,507/10,000 iterations (55.1%) — 2.4 it/s — elapsed 37m 41s — ETA 30m 44s
+PROGRESS Optimizing — 5,509/10,000 iterations (55.1%) — 2.4 it/s — elapsed 37m 46s — ETA 30m 47s
+PROGRESS Optimizing — 5,527/10,000 iterations (55.3%) — 2.4 it/s — elapsed 37m 51s — ETA 30m 38s
+PROGRESS Optimizing — 5,545/10,000 iterations (55.5%) — 2.4 it/s — elapsed 37m 56s — ETA 30m 29s
+PROGRESS Optimizing — 5,563/10,000 iterations (55.6%) — 2.4 it/s — elapsed 38m 02s — ETA 30m 20s
+PROGRESS Optimizing — 5,581/10,000 iterations (55.8%) — 2.4 it/s — elapsed 38m 07s — ETA 30m 11s
+PROGRESS Optimizing — 5,597/10,000 iterations (56.0%) — 2.4 it/s — elapsed 38m 12s — ETA 30m 03s
+step 5600: loss = 84.8, umbilicus = 0.1, patch_radius = 32.9, patch_dt = 26.3, sym_dirichlet = 2.1, dense_normals = 5.8, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.2, track_dt = 4.6
+PROGRESS Optimizing — 5,608/10,000 iterations (56.1%) — 2.4 it/s — elapsed 38m 17s — ETA 29m 59s
+PROGRESS Optimizing — 5,609/10,000 iterations (56.1%) — 2.4 it/s — elapsed 38m 22s — ETA 30m 02s
+PROGRESS Optimizing — 5,623/10,000 iterations (56.2%) — 2.4 it/s — elapsed 38m 28s — ETA 29m 56s
+PROGRESS Optimizing — 5,636/10,000 iterations (56.4%) — 2.4 it/s — elapsed 38m 33s — ETA 29m 51s
+PROGRESS Optimizing — 5,645/10,000 iterations (56.5%) — 2.4 it/s — elapsed 38m 39s — ETA 29m 49s
+PROGRESS Optimizing — 5,653/10,000 iterations (56.5%) — 2.4 it/s — elapsed 38m 44s — ETA 29m 47s
+PROGRESS Optimizing — 5,661/10,000 iterations (56.6%) — 2.4 it/s — elapsed 38m 49s — ETA 29m 45s
+PROGRESS Optimizing — 5,669/10,000 iterations (56.7%) — 2.4 it/s — elapsed 38m 54s — ETA 29m 43s
+PROGRESS Optimizing — 5,677/10,000 iterations (56.8%) — 2.4 it/s — elapsed 38m 59s — ETA 29m 41s
+PROGRESS Optimizing — 5,686/10,000 iterations (56.9%) — 2.4 it/s — elapsed 39m 04s — ETA 29m 39s
+PROGRESS Optimizing — 5,694/10,000 iterations (56.9%) — 2.4 it/s — elapsed 39m 09s — ETA 29m 37s
+PROGRESS Optimizing — 5,702/10,000 iterations (57.0%) — 2.4 it/s — elapsed 39m 14s — ETA 29m 35s
+PROGRESS Optimizing — 5,709/10,000 iterations (57.1%) — 2.4 it/s — elapsed 39m 24s — ETA 29m 37s
+PROGRESS Optimizing — 5,727/10,000 iterations (57.3%) — 2.4 it/s — elapsed 39m 30s — ETA 29m 28s
+PROGRESS Optimizing — 5,741/10,000 iterations (57.4%) — 2.4 it/s — elapsed 39m 35s — ETA 29m 22s
+PROGRESS Optimizing — 5,752/10,000 iterations (57.5%) — 2.4 it/s — elapsed 39m 40s — ETA 29m 18s
+PROGRESS Optimizing — 5,761/10,000 iterations (57.6%) — 2.4 it/s — elapsed 39m 46s — ETA 29m 16s
+PROGRESS Optimizing — 5,769/10,000 iterations (57.7%) — 2.4 it/s — elapsed 39m 51s — ETA 29m 13s
+PROGRESS Optimizing — 5,778/10,000 iterations (57.8%) — 2.4 it/s — elapsed 39m 56s — ETA 29m 11s
+PROGRESS Optimizing — 5,787/10,000 iterations (57.9%) — 2.4 it/s — elapsed 40m 02s — ETA 29m 09s
+PROGRESS Optimizing — 5,795/10,000 iterations (58.0%) — 2.4 it/s — elapsed 40m 07s — ETA 29m 07s
+step 5800: loss = 84.6, umbilicus = 0.1, patch_radius = 31.1, patch_dt = 28.0, sym_dirichlet = 2.1, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.9, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 7.1, track_dt = 4.7
+PROGRESS Optimizing — 5,803/10,000 iterations (58.0%) — 2.4 it/s — elapsed 40m 12s — ETA 29m 05s
+PROGRESS Optimizing — 5,809/10,000 iterations (58.1%) — 2.4 it/s — elapsed 40m 22s — ETA 29m 07s
+PROGRESS Optimizing — 5,819/10,000 iterations (58.2%) — 2.4 it/s — elapsed 40m 27s — ETA 29m 04s
+PROGRESS Optimizing — 5,836/10,000 iterations (58.4%) — 2.4 it/s — elapsed 40m 32s — ETA 28m 55s
+PROGRESS Optimizing — 5,850/10,000 iterations (58.5%) — 2.4 it/s — elapsed 40m 37s — ETA 28m 49s
+PROGRESS Optimizing — 5,864/10,000 iterations (58.6%) — 2.4 it/s — elapsed 40m 43s — ETA 28m 43s
+PROGRESS Optimizing — 5,872/10,000 iterations (58.7%) — 2.4 it/s — elapsed 40m 48s — ETA 28m 41s
+PROGRESS Optimizing — 5,880/10,000 iterations (58.8%) — 2.4 it/s — elapsed 40m 53s — ETA 28m 38s
+PROGRESS Optimizing — 5,889/10,000 iterations (58.9%) — 2.4 it/s — elapsed 40m 58s — ETA 28m 36s
+PROGRESS Optimizing — 5,898/10,000 iterations (59.0%) — 2.4 it/s — elapsed 41m 04s — ETA 28m 34s
+PROGRESS Optimizing — 5,906/10,000 iterations (59.1%) — 2.4 it/s — elapsed 41m 09s — ETA 28m 31s
+PROGRESS Optimizing — 5,909/10,000 iterations (59.1%) — 2.4 it/s — elapsed 41m 17s — ETA 28m 35s
+PROGRESS Optimizing — 5,918/10,000 iterations (59.2%) — 2.4 it/s — elapsed 41m 22s — ETA 28m 32s
+PROGRESS Optimizing — 5,926/10,000 iterations (59.3%) — 2.4 it/s — elapsed 41m 27s — ETA 28m 30s
+PROGRESS Optimizing — 5,937/10,000 iterations (59.4%) — 2.4 it/s — elapsed 41m 32s — ETA 28m 26s
+PROGRESS Optimizing — 5,950/10,000 iterations (59.5%) — 2.4 it/s — elapsed 41m 38s — ETA 28m 20s
+PROGRESS Optimizing — 5,958/10,000 iterations (59.6%) — 2.4 it/s — elapsed 41m 43s — ETA 28m 18s
+PROGRESS Optimizing — 5,966/10,000 iterations (59.7%) — 2.4 it/s — elapsed 41m 48s — ETA 28m 16s
+PROGRESS Optimizing — 5,974/10,000 iterations (59.7%) — 2.4 it/s — elapsed 41m 53s — ETA 28m 14s
+PROGRESS Optimizing — 5,982/10,000 iterations (59.8%) — 2.4 it/s — elapsed 41m 58s — ETA 28m 11s
+PROGRESS Optimizing — 5,990/10,000 iterations (59.9%) — 2.4 it/s — elapsed 42m 03s — ETA 28m 09s
+PROGRESS Optimizing — 5,998/10,000 iterations (60.0%) — 2.4 it/s — elapsed 42m 08s — ETA 28m 07s
+PROGRESS Optimizing — 6,000/10,000 iterations (60.0%) — 2.3 it/s — elapsed 42m 39s — ETA 28m 26s
+step 6000: loss = 82.6, umbilicus = 0.1, patch_radius = 32.2, patch_dt = 26.7, sym_dirichlet = 2.2, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.4, track_dt = 4.5
+PROGRESS Optimizing — 6,007/10,000 iterations (60.1%) — 2.3 it/s — elapsed 42m 44s — ETA 28m 24s
+PROGRESS Optimizing — 6,009/10,000 iterations (60.1%) — 2.3 it/s — elapsed 42m 51s — ETA 28m 28s
+PROGRESS Optimizing — 6,025/10,000 iterations (60.2%) — 2.3 it/s — elapsed 42m 57s — ETA 28m 20s
+PROGRESS Optimizing — 6,033/10,000 iterations (60.3%) — 2.3 it/s — elapsed 43m 02s — ETA 28m 18s
+PROGRESS Optimizing — 6,041/10,000 iterations (60.4%) — 2.3 it/s — elapsed 43m 07s — ETA 28m 15s
+PROGRESS Optimizing — 6,049/10,000 iterations (60.5%) — 2.3 it/s — elapsed 43m 12s — ETA 28m 13s
+PROGRESS Optimizing — 6,057/10,000 iterations (60.6%) — 2.3 it/s — elapsed 43m 17s — ETA 28m 10s
+PROGRESS Optimizing — 6,065/10,000 iterations (60.6%) — 2.3 it/s — elapsed 43m 22s — ETA 28m 08s
+PROGRESS Optimizing — 6,074/10,000 iterations (60.7%) — 2.3 it/s — elapsed 43m 28s — ETA 28m 05s
+PROGRESS Optimizing — 6,083/10,000 iterations (60.8%) — 2.3 it/s — elapsed 43m 33s — ETA 28m 03s
+PROGRESS Optimizing — 6,092/10,000 iterations (60.9%) — 2.3 it/s — elapsed 43m 39s — ETA 28m 00s
+PROGRESS Optimizing — 6,100/10,000 iterations (61.0%) — 2.3 it/s — elapsed 43m 44s — ETA 27m 57s
+PROGRESS Optimizing — 6,109/10,000 iterations (61.1%) — 2.3 it/s — elapsed 43m 55s — ETA 27m 58s
+PROGRESS Optimizing — 6,123/10,000 iterations (61.2%) — 2.3 it/s — elapsed 44m 00s — ETA 27m 52s
+PROGRESS Optimizing — 6,139/10,000 iterations (61.4%) — 2.3 it/s — elapsed 44m 05s — ETA 27m 44s
+PROGRESS Optimizing — 6,147/10,000 iterations (61.5%) — 2.3 it/s — elapsed 44m 10s — ETA 27m 41s
+PROGRESS Optimizing — 6,155/10,000 iterations (61.5%) — 2.3 it/s — elapsed 44m 15s — ETA 27m 39s
+PROGRESS Optimizing — 6,164/10,000 iterations (61.6%) — 2.3 it/s — elapsed 44m 21s — ETA 27m 36s
+PROGRESS Optimizing — 6,172/10,000 iterations (61.7%) — 2.3 it/s — elapsed 44m 26s — ETA 27m 34s
+PROGRESS Optimizing — 6,180/10,000 iterations (61.8%) — 2.3 it/s — elapsed 44m 31s — ETA 27m 31s
+PROGRESS Optimizing — 6,188/10,000 iterations (61.9%) — 2.3 it/s — elapsed 44m 36s — ETA 27m 29s
+PROGRESS Optimizing — 6,196/10,000 iterations (62.0%) — 2.3 it/s — elapsed 44m 41s — ETA 27m 26s
+step 6200: loss = 80.3, umbilicus = 0.1, patch_radius = 30.4, patch_dt = 26.3, sym_dirichlet = 2.2, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.8, track_dt = 4.1
+PROGRESS Optimizing — 6,204/10,000 iterations (62.0%) — 2.3 it/s — elapsed 44m 46s — ETA 27m 24s
+PROGRESS Optimizing — 6,209/10,000 iterations (62.1%) — 2.3 it/s — elapsed 44m 55s — ETA 27m 26s
+PROGRESS Optimizing — 6,224/10,000 iterations (62.2%) — 2.3 it/s — elapsed 45m 00s — ETA 27m 18s
+PROGRESS Optimizing — 6,232/10,000 iterations (62.3%) — 2.3 it/s — elapsed 45m 05s — ETA 27m 16s
+PROGRESS Optimizing — 6,240/10,000 iterations (62.4%) — 2.3 it/s — elapsed 45m 10s — ETA 27m 13s
+PROGRESS Optimizing — 6,248/10,000 iterations (62.5%) — 2.3 it/s — elapsed 45m 16s — ETA 27m 11s
+PROGRESS Optimizing — 6,256/10,000 iterations (62.6%) — 2.3 it/s — elapsed 45m 21s — ETA 27m 08s
+PROGRESS Optimizing — 6,264/10,000 iterations (62.6%) — 2.3 it/s — elapsed 45m 26s — ETA 27m 06s
+PROGRESS Optimizing — 6,272/10,000 iterations (62.7%) — 2.3 it/s — elapsed 45m 31s — ETA 27m 03s
+PROGRESS Optimizing — 6,281/10,000 iterations (62.8%) — 2.3 it/s — elapsed 45m 36s — ETA 27m 00s
+PROGRESS Optimizing — 6,290/10,000 iterations (62.9%) — 2.3 it/s — elapsed 45m 42s — ETA 26m 57s
+PROGRESS Optimizing — 6,299/10,000 iterations (63.0%) — 2.3 it/s — elapsed 45m 47s — ETA 26m 54s
+PROGRESS Optimizing — 6,308/10,000 iterations (63.1%) — 2.3 it/s — elapsed 45m 53s — ETA 26m 51s
+PROGRESS Optimizing — 6,309/10,000 iterations (63.1%) — 2.3 it/s — elapsed 45m 59s — ETA 26m 54s
+PROGRESS Optimizing — 6,317/10,000 iterations (63.2%) — 2.3 it/s — elapsed 46m 04s — ETA 26m 51s
+PROGRESS Optimizing — 6,325/10,000 iterations (63.2%) — 2.3 it/s — elapsed 46m 09s — ETA 26m 49s
+PROGRESS Optimizing — 6,333/10,000 iterations (63.3%) — 2.3 it/s — elapsed 46m 14s — ETA 26m 46s
+PROGRESS Optimizing — 6,341/10,000 iterations (63.4%) — 2.3 it/s — elapsed 46m 19s — ETA 26m 44s
+PROGRESS Optimizing — 6,349/10,000 iterations (63.5%) — 2.3 it/s — elapsed 46m 24s — ETA 26m 41s
+PROGRESS Optimizing — 6,358/10,000 iterations (63.6%) — 2.3 it/s — elapsed 46m 30s — ETA 26m 38s
+PROGRESS Optimizing — 6,366/10,000 iterations (63.7%) — 2.3 it/s — elapsed 46m 35s — ETA 26m 35s
+PROGRESS Optimizing — 6,374/10,000 iterations (63.7%) — 2.3 it/s — elapsed 46m 40s — ETA 26m 33s
+PROGRESS Optimizing — 6,382/10,000 iterations (63.8%) — 2.3 it/s — elapsed 46m 45s — ETA 26m 30s
+PROGRESS Optimizing — 6,391/10,000 iterations (63.9%) — 2.3 it/s — elapsed 46m 50s — ETA 26m 27s
+step 6400: loss = 82.3, umbilicus = 0.1, patch_radius = 31.9, patch_dt = 26.9, sym_dirichlet = 2.1, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.0, track_dt = 3.9
+PROGRESS Optimizing — 6,407/10,000 iterations (64.1%) — 2.3 it/s — elapsed 46m 56s — ETA 26m 19s
+PROGRESS Optimizing — 6,409/10,000 iterations (64.1%) — 2.3 it/s — elapsed 47m 04s — ETA 26m 22s
+PROGRESS Optimizing — 6,417/10,000 iterations (64.2%) — 2.3 it/s — elapsed 47m 09s — ETA 26m 19s
+PROGRESS Optimizing — 6,425/10,000 iterations (64.2%) — 2.3 it/s — elapsed 47m 14s — ETA 26m 17s
+PROGRESS Optimizing — 6,433/10,000 iterations (64.3%) — 2.3 it/s — elapsed 47m 19s — ETA 26m 14s
+PROGRESS Optimizing — 6,441/10,000 iterations (64.4%) — 2.3 it/s — elapsed 47m 24s — ETA 26m 11s
+PROGRESS Optimizing — 6,449/10,000 iterations (64.5%) — 2.3 it/s — elapsed 47m 29s — ETA 26m 09s
+PROGRESS Optimizing — 6,457/10,000 iterations (64.6%) — 2.3 it/s — elapsed 47m 34s — ETA 26m 06s
+PROGRESS Optimizing — 6,470/10,000 iterations (64.7%) — 2.3 it/s — elapsed 47m 39s — ETA 26m 00s
+PROGRESS Optimizing — 6,487/10,000 iterations (64.9%) — 2.3 it/s — elapsed 47m 44s — ETA 25m 51s
+PROGRESS Optimizing — 6,504/10,000 iterations (65.0%) — 2.3 it/s — elapsed 47m 50s — ETA 25m 42s
+PROGRESS Optimizing — 6,509/10,000 iterations (65.1%) — 2.3 it/s — elapsed 47m 58s — ETA 25m 43s
+PROGRESS Optimizing — 6,526/10,000 iterations (65.3%) — 2.3 it/s — elapsed 48m 03s — ETA 25m 35s
+PROGRESS Optimizing — 6,543/10,000 iterations (65.4%) — 2.3 it/s — elapsed 48m 08s — ETA 25m 26s
+PROGRESS Optimizing — 6,560/10,000 iterations (65.6%) — 2.3 it/s — elapsed 48m 13s — ETA 25m 17s
+PROGRESS Optimizing — 6,577/10,000 iterations (65.8%) — 2.3 it/s — elapsed 48m 18s — ETA 25m 08s
+PROGRESS Optimizing — 6,594/10,000 iterations (65.9%) — 2.3 it/s — elapsed 48m 23s — ETA 25m 00s
+step 6600: loss = 76.5, umbilicus = 0.1, patch_radius = 28.4, patch_dt = 23.4, sym_dirichlet = 2.4, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.8, track_dt = 4.0
+PROGRESS Optimizing — 6,603/10,000 iterations (66.0%) — 2.3 it/s — elapsed 48m 29s — ETA 24m 56s
+PROGRESS Optimizing — 6,609/10,000 iterations (66.1%) — 2.3 it/s — elapsed 48m 39s — ETA 24m 58s
+PROGRESS Optimizing — 6,617/10,000 iterations (66.2%) — 2.3 it/s — elapsed 48m 44s — ETA 24m 55s
+PROGRESS Optimizing — 6,625/10,000 iterations (66.2%) — 2.3 it/s — elapsed 48m 49s — ETA 24m 52s
+PROGRESS Optimizing — 6,633/10,000 iterations (66.3%) — 2.3 it/s — elapsed 48m 54s — ETA 24m 49s
+PROGRESS Optimizing — 6,641/10,000 iterations (66.4%) — 2.3 it/s — elapsed 48m 59s — ETA 24m 47s
+PROGRESS Optimizing — 6,649/10,000 iterations (66.5%) — 2.3 it/s — elapsed 49m 04s — ETA 24m 44s
+PROGRESS Optimizing — 6,657/10,000 iterations (66.6%) — 2.3 it/s — elapsed 49m 10s — ETA 24m 41s
+PROGRESS Optimizing — 6,665/10,000 iterations (66.7%) — 2.3 it/s — elapsed 49m 15s — ETA 24m 38s
+PROGRESS Optimizing — 6,673/10,000 iterations (66.7%) — 2.3 it/s — elapsed 49m 20s — ETA 24m 36s
+PROGRESS Optimizing — 6,681/10,000 iterations (66.8%) — 2.3 it/s — elapsed 49m 25s — ETA 24m 33s
+PROGRESS Optimizing — 6,689/10,000 iterations (66.9%) — 2.3 it/s — elapsed 49m 30s — ETA 24m 30s
+PROGRESS Optimizing — 6,697/10,000 iterations (67.0%) — 2.3 it/s — elapsed 49m 35s — ETA 24m 27s
+PROGRESS Optimizing — 6,705/10,000 iterations (67.0%) — 2.2 it/s — elapsed 49m 40s — ETA 24m 24s
+PROGRESS Optimizing — 6,709/10,000 iterations (67.1%) — 2.2 it/s — elapsed 49m 49s — ETA 24m 26s
+PROGRESS Optimizing — 6,717/10,000 iterations (67.2%) — 2.2 it/s — elapsed 49m 54s — ETA 24m 24s
+PROGRESS Optimizing — 6,725/10,000 iterations (67.2%) — 2.2 it/s — elapsed 49m 59s — ETA 24m 21s
+PROGRESS Optimizing — 6,733/10,000 iterations (67.3%) — 2.2 it/s — elapsed 50m 05s — ETA 24m 18s
+PROGRESS Optimizing — 6,741/10,000 iterations (67.4%) — 2.2 it/s — elapsed 50m 10s — ETA 24m 15s
+PROGRESS Optimizing — 6,749/10,000 iterations (67.5%) — 2.2 it/s — elapsed 50m 15s — ETA 24m 12s
+PROGRESS Optimizing — 6,757/10,000 iterations (67.6%) — 2.2 it/s — elapsed 50m 20s — ETA 24m 09s
+PROGRESS Optimizing — 6,765/10,000 iterations (67.7%) — 2.2 it/s — elapsed 50m 25s — ETA 24m 07s
+PROGRESS Optimizing — 6,773/10,000 iterations (67.7%) — 2.2 it/s — elapsed 50m 30s — ETA 24m 04s
+PROGRESS Optimizing — 6,781/10,000 iterations (67.8%) — 2.2 it/s — elapsed 50m 35s — ETA 24m 01s
+PROGRESS Optimizing — 6,789/10,000 iterations (67.9%) — 2.2 it/s — elapsed 50m 40s — ETA 23m 58s
+PROGRESS Optimizing — 6,797/10,000 iterations (68.0%) — 2.2 it/s — elapsed 50m 46s — ETA 23m 55s
+step 6800: loss = 77.0, umbilicus = 0.1, patch_radius = 30.0, patch_dt = 24.7, sym_dirichlet = 2.2, dense_normals = 5.5, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.1, track_dt = 3.7
+PROGRESS Optimizing — 6,805/10,000 iterations (68.0%) — 2.2 it/s — elapsed 50m 51s — ETA 23m 52s
+PROGRESS Optimizing — 6,809/10,000 iterations (68.1%) — 2.2 it/s — elapsed 50m 59s — ETA 23m 53s
+PROGRESS Optimizing — 6,817/10,000 iterations (68.2%) — 2.2 it/s — elapsed 51m 04s — ETA 23m 50s
+PROGRESS Optimizing — 6,825/10,000 iterations (68.2%) — 2.2 it/s — elapsed 51m 09s — ETA 23m 48s
+PROGRESS Optimizing — 6,833/10,000 iterations (68.3%) — 2.2 it/s — elapsed 51m 14s — ETA 23m 45s
+PROGRESS Optimizing — 6,841/10,000 iterations (68.4%) — 2.2 it/s — elapsed 51m 19s — ETA 23m 42s
+PROGRESS Optimizing — 6,849/10,000 iterations (68.5%) — 2.2 it/s — elapsed 51m 24s — ETA 23m 39s
+PROGRESS Optimizing — 6,858/10,000 iterations (68.6%) — 2.2 it/s — elapsed 51m 29s — ETA 23m 35s
+PROGRESS Optimizing — 6,866/10,000 iterations (68.7%) — 2.2 it/s — elapsed 51m 34s — ETA 23m 32s
+PROGRESS Optimizing — 6,874/10,000 iterations (68.7%) — 2.2 it/s — elapsed 51m 39s — ETA 23m 30s
+PROGRESS Optimizing — 6,882/10,000 iterations (68.8%) — 2.2 it/s — elapsed 51m 45s — ETA 23m 27s
+PROGRESS Optimizing — 6,890/10,000 iterations (68.9%) — 2.2 it/s — elapsed 51m 50s — ETA 23m 24s
+PROGRESS Optimizing — 6,898/10,000 iterations (69.0%) — 2.2 it/s — elapsed 51m 55s — ETA 23m 21s
+PROGRESS Optimizing — 6,907/10,000 iterations (69.1%) — 2.2 it/s — elapsed 52m 00s — ETA 23m 17s
+PROGRESS Optimizing — 6,909/10,000 iterations (69.1%) — 2.2 it/s — elapsed 52m 06s — ETA 23m 19s
+PROGRESS Optimizing — 6,917/10,000 iterations (69.2%) — 2.2 it/s — elapsed 52m 11s — ETA 23m 16s
+PROGRESS Optimizing — 6,925/10,000 iterations (69.2%) — 2.2 it/s — elapsed 52m 16s — ETA 23m 13s
+PROGRESS Optimizing — 6,933/10,000 iterations (69.3%) — 2.2 it/s — elapsed 52m 21s — ETA 23m 10s
+PROGRESS Optimizing — 6,941/10,000 iterations (69.4%) — 2.2 it/s — elapsed 52m 26s — ETA 23m 07s
+PROGRESS Optimizing — 6,949/10,000 iterations (69.5%) — 2.2 it/s — elapsed 52m 32s — ETA 23m 04s
+PROGRESS Optimizing — 6,957/10,000 iterations (69.6%) — 2.2 it/s — elapsed 52m 37s — ETA 23m 01s
+PROGRESS Optimizing — 6,965/10,000 iterations (69.7%) — 2.2 it/s — elapsed 52m 42s — ETA 22m 58s
+PROGRESS Optimizing — 6,973/10,000 iterations (69.7%) — 2.2 it/s — elapsed 52m 47s — ETA 22m 55s
+PROGRESS Optimizing — 6,981/10,000 iterations (69.8%) — 2.2 it/s — elapsed 52m 52s — ETA 22m 52s
+PROGRESS Optimizing — 6,989/10,000 iterations (69.9%) — 2.2 it/s — elapsed 52m 57s — ETA 22m 49s
+PROGRESS Optimizing — 6,997/10,000 iterations (70.0%) — 2.2 it/s — elapsed 53m 02s — ETA 22m 46s
+PROGRESS Optimizing — 7,000/10,000 iterations (70.0%) — 2.2 it/s — elapsed 53m 32s — ETA 22m 57s
+step 7000: loss = 82.9, umbilicus = 0.1, patch_radius = 32.9, patch_dt = 27.5, sym_dirichlet = 2.2, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 4.8, track_dt = 3.9
+PROGRESS Optimizing — 7,005/10,000 iterations (70.0%) — 2.2 it/s — elapsed 53m 37s — ETA 22m 56s
+PROGRESS Optimizing — 7,009/10,000 iterations (70.1%) — 2.2 it/s — elapsed 53m 46s — ETA 22m 57s
+PROGRESS Optimizing — 7,017/10,000 iterations (70.2%) — 2.2 it/s — elapsed 53m 51s — ETA 22m 54s
+PROGRESS Optimizing — 7,025/10,000 iterations (70.2%) — 2.2 it/s — elapsed 53m 56s — ETA 22m 51s
+PROGRESS Optimizing — 7,033/10,000 iterations (70.3%) — 2.2 it/s — elapsed 54m 01s — ETA 22m 47s
+PROGRESS Optimizing — 7,046/10,000 iterations (70.5%) — 2.2 it/s — elapsed 54m 07s — ETA 22m 41s
+PROGRESS Optimizing — 7,063/10,000 iterations (70.6%) — 2.2 it/s — elapsed 54m 12s — ETA 22m 32s
+PROGRESS Optimizing — 7,077/10,000 iterations (70.8%) — 2.2 it/s — elapsed 54m 17s — ETA 22m 25s
+PROGRESS Optimizing — 7,092/10,000 iterations (70.9%) — 2.2 it/s — elapsed 54m 22s — ETA 22m 18s
+PROGRESS Optimizing — 7,101/10,000 iterations (71.0%) — 2.2 it/s — elapsed 54m 28s — ETA 22m 14s
+PROGRESS Optimizing — 7,109/10,000 iterations (71.1%) — 2.2 it/s — elapsed 54m 40s — ETA 22m 14s
+PROGRESS Optimizing — 7,117/10,000 iterations (71.2%) — 2.2 it/s — elapsed 54m 45s — ETA 22m 11s
+PROGRESS Optimizing — 7,125/10,000 iterations (71.2%) — 2.2 it/s — elapsed 54m 50s — ETA 22m 08s
+PROGRESS Optimizing — 7,133/10,000 iterations (71.3%) — 2.2 it/s — elapsed 54m 55s — ETA 22m 04s
+PROGRESS Optimizing — 7,141/10,000 iterations (71.4%) — 2.2 it/s — elapsed 55m 00s — ETA 22m 01s
+PROGRESS Optimizing — 7,149/10,000 iterations (71.5%) — 2.2 it/s — elapsed 55m 05s — ETA 21m 58s
+PROGRESS Optimizing — 7,157/10,000 iterations (71.6%) — 2.2 it/s — elapsed 55m 10s — ETA 21m 55s
+PROGRESS Optimizing — 7,165/10,000 iterations (71.7%) — 2.2 it/s — elapsed 55m 15s — ETA 21m 52s
+PROGRESS Optimizing — 7,174/10,000 iterations (71.7%) — 2.2 it/s — elapsed 55m 21s — ETA 21m 48s
+PROGRESS Optimizing — 7,190/10,000 iterations (71.9%) — 2.2 it/s — elapsed 55m 26s — ETA 21m 40s
+PROGRESS Optimizing — 7,198/10,000 iterations (72.0%) — 2.2 it/s — elapsed 55m 31s — ETA 21m 37s
+step 7200: loss = 79.1, umbilicus = 0.1, patch_radius = 30.7, patch_dt = 26.2, sym_dirichlet = 2.1, dense_normals = 5.7, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 4.9, track_dt = 3.7
+PROGRESS Optimizing — 7,206/10,000 iterations (72.1%) — 2.2 it/s — elapsed 55m 36s — ETA 21m 33s
+PROGRESS Optimizing — 7,209/10,000 iterations (72.1%) — 2.2 it/s — elapsed 55m 44s — ETA 21m 35s
+PROGRESS Optimizing — 7,217/10,000 iterations (72.2%) — 2.2 it/s — elapsed 55m 49s — ETA 21m 31s
+PROGRESS Optimizing — 7,225/10,000 iterations (72.2%) — 2.2 it/s — elapsed 55m 54s — ETA 21m 28s
+PROGRESS Optimizing — 7,233/10,000 iterations (72.3%) — 2.2 it/s — elapsed 55m 59s — ETA 21m 25s
+PROGRESS Optimizing — 7,241/10,000 iterations (72.4%) — 2.2 it/s — elapsed 56m 04s — ETA 21m 22s
+PROGRESS Optimizing — 7,250/10,000 iterations (72.5%) — 2.2 it/s — elapsed 56m 10s — ETA 21m 18s
+PROGRESS Optimizing — 7,258/10,000 iterations (72.6%) — 2.2 it/s — elapsed 56m 15s — ETA 21m 15s
+PROGRESS Optimizing — 7,266/10,000 iterations (72.7%) — 2.1 it/s — elapsed 56m 20s — ETA 21m 12s
+PROGRESS Optimizing — 7,274/10,000 iterations (72.7%) — 2.1 it/s — elapsed 56m 25s — ETA 21m 09s
+PROGRESS Optimizing — 7,289/10,000 iterations (72.9%) — 2.2 it/s — elapsed 56m 30s — ETA 21m 01s
+PROGRESS Optimizing — 7,298/10,000 iterations (73.0%) — 2.1 it/s — elapsed 56m 35s — ETA 20m 57s
+PROGRESS Optimizing — 7,306/10,000 iterations (73.1%) — 2.1 it/s — elapsed 56m 40s — ETA 20m 54s
+PROGRESS Optimizing — 7,309/10,000 iterations (73.1%) — 2.1 it/s — elapsed 56m 48s — ETA 20m 55s
+PROGRESS Optimizing — 7,317/10,000 iterations (73.2%) — 2.1 it/s — elapsed 56m 53s — ETA 20m 52s
+PROGRESS Optimizing — 7,325/10,000 iterations (73.2%) — 2.1 it/s — elapsed 56m 58s — ETA 20m 48s
+PROGRESS Optimizing — 7,333/10,000 iterations (73.3%) — 2.1 it/s — elapsed 57m 03s — ETA 20m 45s
+PROGRESS Optimizing — 7,341/10,000 iterations (73.4%) — 2.1 it/s — elapsed 57m 08s — ETA 20m 42s
+PROGRESS Optimizing — 7,349/10,000 iterations (73.5%) — 2.1 it/s — elapsed 57m 14s — ETA 20m 39s
+PROGRESS Optimizing — 7,357/10,000 iterations (73.6%) — 2.1 it/s — elapsed 57m 19s — ETA 20m 35s
+PROGRESS Optimizing — 7,365/10,000 iterations (73.7%) — 2.1 it/s — elapsed 57m 24s — ETA 20m 32s
+PROGRESS Optimizing — 7,373/10,000 iterations (73.7%) — 2.1 it/s — elapsed 57m 29s — ETA 20m 29s
+PROGRESS Optimizing — 7,386/10,000 iterations (73.9%) — 2.1 it/s — elapsed 57m 34s — ETA 20m 22s
+PROGRESS Optimizing — 7,398/10,000 iterations (74.0%) — 2.1 it/s — elapsed 57m 39s — ETA 20m 17s
+step 7400: loss = 78.6, umbilicus = 0.1, patch_radius = 30.2, patch_dt = 26.6, sym_dirichlet = 2.3, dense_normals = 5.5, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 4.6, track_dt = 3.5
+PROGRESS Optimizing — 7,406/10,000 iterations (74.1%) — 2.1 it/s — elapsed 57m 44s — ETA 20m 13s
+PROGRESS Optimizing — 7,409/10,000 iterations (74.1%) — 2.1 it/s — elapsed 57m 53s — ETA 20m 14s
+PROGRESS Optimizing — 7,417/10,000 iterations (74.2%) — 2.1 it/s — elapsed 57m 58s — ETA 20m 11s
+PROGRESS Optimizing — 7,434/10,000 iterations (74.3%) — 2.1 it/s — elapsed 58m 03s — ETA 20m 02s
+PROGRESS Optimizing — 7,452/10,000 iterations (74.5%) — 2.1 it/s — elapsed 58m 08s — ETA 19m 53s
+PROGRESS Optimizing — 7,470/10,000 iterations (74.7%) — 2.1 it/s — elapsed 58m 13s — ETA 19m 43s
+PROGRESS Optimizing — 7,488/10,000 iterations (74.9%) — 2.1 it/s — elapsed 58m 18s — ETA 19m 34s
+PROGRESS Optimizing — 7,506/10,000 iterations (75.1%) — 2.1 it/s — elapsed 58m 23s — ETA 19m 24s
+PROGRESS Optimizing — 7,509/10,000 iterations (75.1%) — 2.1 it/s — elapsed 58m 29s — ETA 19m 24s
+PROGRESS Optimizing — 7,527/10,000 iterations (75.3%) — 2.1 it/s — elapsed 58m 34s — ETA 19m 15s
+PROGRESS Optimizing — 7,545/10,000 iterations (75.5%) — 2.1 it/s — elapsed 58m 39s — ETA 19m 05s
+PROGRESS Optimizing — 7,563/10,000 iterations (75.6%) — 2.1 it/s — elapsed 58m 45s — ETA 18m 56s
+PROGRESS Optimizing — 7,581/10,000 iterations (75.8%) — 2.1 it/s — elapsed 58m 50s — ETA 18m 46s
+PROGRESS Optimizing — 7,599/10,000 iterations (76.0%) — 2.1 it/s — elapsed 58m 55s — ETA 18m 37s
+step 7600: loss = 77.9, umbilicus = 0.1, patch_radius = 29.0, patch_dt = 26.1, sym_dirichlet = 2.3, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.5, track_dt = 3.5
+PROGRESS Optimizing — 7,609/10,000 iterations (76.1%) — 2.1 it/s — elapsed 59m 03s — ETA 18m 33s
+PROGRESS Optimizing — 7,627/10,000 iterations (76.3%) — 2.1 it/s — elapsed 59m 08s — ETA 18m 24s
+PROGRESS Optimizing — 7,645/10,000 iterations (76.5%) — 2.2 it/s — elapsed 59m 13s — ETA 18m 14s
+PROGRESS Optimizing — 7,663/10,000 iterations (76.6%) — 2.2 it/s — elapsed 59m 18s — ETA 18m 05s
+PROGRESS Optimizing — 7,681/10,000 iterations (76.8%) — 2.2 it/s — elapsed 59m 23s — ETA 17m 56s
+PROGRESS Optimizing — 7,699/10,000 iterations (77.0%) — 2.2 it/s — elapsed 59m 28s — ETA 17m 46s
+PROGRESS Optimizing — 7,709/10,000 iterations (77.1%) — 2.2 it/s — elapsed 59m 37s — ETA 17m 43s
+PROGRESS Optimizing — 7,727/10,000 iterations (77.3%) — 2.2 it/s — elapsed 59m 42s — ETA 17m 34s
+PROGRESS Optimizing — 7,745/10,000 iterations (77.5%) — 2.2 it/s — elapsed 59m 47s — ETA 17m 24s
+PROGRESS Optimizing — 7,763/10,000 iterations (77.6%) — 2.2 it/s — elapsed 59m 52s — ETA 17m 15s
+PROGRESS Optimizing — 7,781/10,000 iterations (77.8%) — 2.2 it/s — elapsed 59m 57s — ETA 17m 06s
+PROGRESS Optimizing — 7,799/10,000 iterations (78.0%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 57s
+step 7800: loss = 76.7, umbilicus = 0.1, patch_radius = 28.6, patch_dt = 24.8, sym_dirichlet = 2.2, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.1, track_dt = 3.4
+PROGRESS Optimizing — 7,809/10,000 iterations (78.1%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 53s
+PROGRESS Optimizing — 7,827/10,000 iterations (78.3%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 44s
+PROGRESS Optimizing — 7,845/10,000 iterations (78.5%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 34s
+PROGRESS Optimizing — 7,863/10,000 iterations (78.6%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 25s
+PROGRESS Optimizing — 7,881/10,000 iterations (78.8%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 16s
+PROGRESS Optimizing — 7,899/10,000 iterations (79.0%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 07s
+PROGRESS Optimizing — 7,909/10,000 iterations (79.1%) — 2.2 it/s — elapsed 1h 00m — ETA 16m 03s
+PROGRESS Optimizing — 7,927/10,000 iterations (79.3%) — 2.2 it/s — elapsed 1h 00m — ETA 15m 54s
+PROGRESS Optimizing — 7,945/10,000 iterations (79.5%) — 2.2 it/s — elapsed 1h 00m — ETA 15m 45s
+PROGRESS Optimizing — 7,963/10,000 iterations (79.6%) — 2.2 it/s — elapsed 1h 00m — ETA 15m 36s
+PROGRESS Optimizing — 7,981/10,000 iterations (79.8%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 27s
+PROGRESS Optimizing — 7,999/10,000 iterations (80.0%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 18s
+PROGRESS Optimizing — 8,000/10,000 iterations (80.0%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 25s
+step 8000: loss = 78.6, umbilicus = 0.1, patch_radius = 29.2, patch_dt = 27.2, sym_dirichlet = 2.3, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 4.9, track_dt = 3.6
+PROGRESS Optimizing — 8,009/10,000 iterations (80.1%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 22s
+PROGRESS Optimizing — 8,027/10,000 iterations (80.3%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 13s
+PROGRESS Optimizing — 8,045/10,000 iterations (80.5%) — 2.2 it/s — elapsed 1h 01m — ETA 15m 03s
+PROGRESS Optimizing — 8,063/10,000 iterations (80.6%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 54s
+PROGRESS Optimizing — 8,081/10,000 iterations (80.8%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 45s
+PROGRESS Optimizing — 8,099/10,000 iterations (81.0%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 36s
+PROGRESS Optimizing — 8,109/10,000 iterations (81.1%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 32s
+PROGRESS Optimizing — 8,127/10,000 iterations (81.3%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 23s
+PROGRESS Optimizing — 8,145/10,000 iterations (81.5%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 14s
+PROGRESS Optimizing — 8,163/10,000 iterations (81.6%) — 2.2 it/s — elapsed 1h 02m — ETA 14m 05s
+PROGRESS Optimizing — 8,181/10,000 iterations (81.8%) — 2.2 it/s — elapsed 1h 02m — ETA 13m 56s
+PROGRESS Optimizing — 8,199/10,000 iterations (82.0%) — 2.2 it/s — elapsed 1h 02m — ETA 13m 47s
+step 8200: loss = 82.5, umbilicus = 0.1, patch_radius = 31.7, patch_dt = 28.3, sym_dirichlet = 2.3, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.5, track_dt = 3.4
+PROGRESS Optimizing — 8,209/10,000 iterations (82.1%) — 2.2 it/s — elapsed 1h 02m — ETA 13m 44s
+PROGRESS Optimizing — 8,227/10,000 iterations (82.3%) — 2.2 it/s — elapsed 1h 03m — ETA 13m 35s
+PROGRESS Optimizing — 8,245/10,000 iterations (82.5%) — 2.2 it/s — elapsed 1h 03m — ETA 13m 26s
+PROGRESS Optimizing — 8,263/10,000 iterations (82.6%) — 2.2 it/s — elapsed 1h 03m — ETA 13m 17s
+PROGRESS Optimizing — 8,281/10,000 iterations (82.8%) — 2.2 it/s — elapsed 1h 03m — ETA 13m 08s
+PROGRESS Optimizing — 8,299/10,000 iterations (83.0%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 59s
+PROGRESS Optimizing — 8,309/10,000 iterations (83.1%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 55s
+PROGRESS Optimizing — 8,327/10,000 iterations (83.3%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 46s
+PROGRESS Optimizing — 8,345/10,000 iterations (83.5%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 37s
+PROGRESS Optimizing — 8,363/10,000 iterations (83.6%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 29s
+PROGRESS Optimizing — 8,381/10,000 iterations (83.8%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 20s
+PROGRESS Optimizing — 8,399/10,000 iterations (84.0%) — 2.2 it/s — elapsed 1h 03m — ETA 12m 11s
+step 8400: loss = 77.0, umbilicus = 0.1, patch_radius = 29.2, patch_dt = 25.4, sym_dirichlet = 2.3, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.4, track_dt = 3.5
+PROGRESS Optimizing — 8,409/10,000 iterations (84.1%) — 2.2 it/s — elapsed 1h 04m — ETA 12m 07s
+PROGRESS Optimizing — 8,427/10,000 iterations (84.3%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 58s
+PROGRESS Optimizing — 8,445/10,000 iterations (84.5%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 49s
+PROGRESS Optimizing — 8,463/10,000 iterations (84.6%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 41s
+PROGRESS Optimizing — 8,481/10,000 iterations (84.8%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 32s
+PROGRESS Optimizing — 8,499/10,000 iterations (85.0%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 23s
+PROGRESS Optimizing — 8,509/10,000 iterations (85.1%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 19s
+PROGRESS Optimizing — 8,527/10,000 iterations (85.3%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 10s
+PROGRESS Optimizing — 8,545/10,000 iterations (85.5%) — 2.2 it/s — elapsed 1h 04m — ETA 11m 02s
+PROGRESS Optimizing — 8,563/10,000 iterations (85.6%) — 2.2 it/s — elapsed 1h 04m — ETA 10m 53s
+PROGRESS Optimizing — 8,581/10,000 iterations (85.8%) — 2.2 it/s — elapsed 1h 04m — ETA 10m 44s
+PROGRESS Optimizing — 8,599/10,000 iterations (86.0%) — 2.2 it/s — elapsed 1h 05m — ETA 10m 36s
+step 8600: loss = 82.3, umbilicus = 0.1, patch_radius = 31.0, patch_dt = 28.7, sym_dirichlet = 2.4, dense_normals = 5.3, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.8, track_dt = 3.3
+PROGRESS Optimizing — 8,609/10,000 iterations (86.1%) — 2.2 it/s — elapsed 1h 05m — ETA 10m 32s
+PROGRESS Optimizing — 8,627/10,000 iterations (86.3%) — 2.2 it/s — elapsed 1h 05m — ETA 10m 23s
+PROGRESS Optimizing — 8,645/10,000 iterations (86.5%) — 2.2 it/s — elapsed 1h 05m — ETA 10m 14s
+PROGRESS Optimizing — 8,663/10,000 iterations (86.6%) — 2.2 it/s — elapsed 1h 05m — ETA 10m 06s
+PROGRESS Optimizing — 8,681/10,000 iterations (86.8%) — 2.2 it/s — elapsed 1h 05m — ETA 9m 57s
+PROGRESS Optimizing — 8,699/10,000 iterations (87.0%) — 2.2 it/s — elapsed 1h 05m — ETA 9m 49s
+PROGRESS Optimizing — 8,709/10,000 iterations (87.1%) — 2.2 it/s — elapsed 1h 05m — ETA 9m 45s
+PROGRESS Optimizing — 8,727/10,000 iterations (87.3%) — 2.2 it/s — elapsed 1h 05m — ETA 9m 36s
+PROGRESS Optimizing — 8,745/10,000 iterations (87.5%) — 2.2 it/s — elapsed 1h 05m — ETA 9m 27s
+PROGRESS Optimizing — 8,763/10,000 iterations (87.6%) — 2.2 it/s — elapsed 1h 06m — ETA 9m 19s
+PROGRESS Optimizing — 8,781/10,000 iterations (87.8%) — 2.2 it/s — elapsed 1h 06m — ETA 9m 10s
+PROGRESS Optimizing — 8,799/10,000 iterations (88.0%) — 2.2 it/s — elapsed 1h 06m — ETA 9m 02s
+step 8800: loss = 74.7, umbilicus = 0.1, patch_radius = 28.4, patch_dt = 24.4, sym_dirichlet = 2.6, dense_normals = 5.6, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 4.7, track_dt = 3.0
+PROGRESS Optimizing — 8,809/10,000 iterations (88.1%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 58s
+PROGRESS Optimizing — 8,827/10,000 iterations (88.3%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 49s
+PROGRESS Optimizing — 8,845/10,000 iterations (88.5%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 41s
+PROGRESS Optimizing — 8,863/10,000 iterations (88.6%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 32s
+PROGRESS Optimizing — 8,881/10,000 iterations (88.8%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 24s
+PROGRESS Optimizing — 8,899/10,000 iterations (89.0%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 15s
+PROGRESS Optimizing — 8,909/10,000 iterations (89.1%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 11s
+PROGRESS Optimizing — 8,927/10,000 iterations (89.3%) — 2.2 it/s — elapsed 1h 06m — ETA 8m 03s
+PROGRESS Optimizing — 8,945/10,000 iterations (89.5%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 54s
+PROGRESS Optimizing — 8,963/10,000 iterations (89.6%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 46s
+PROGRESS Optimizing — 8,981/10,000 iterations (89.8%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 38s
+PROGRESS Optimizing — 8,999/10,000 iterations (90.0%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 29s
+PROGRESS Optimizing — 9,000/10,000 iterations (90.0%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 32s
+step 9000: loss = 76.6, umbilicus = 0.1, patch_radius = 29.3, patch_dt = 25.1, sym_dirichlet = 2.4, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.3, track_dt = 3.2
+PROGRESS Optimizing — 9,009/10,000 iterations (90.1%) — 2.2 it/s — elapsed 1h 07m — ETA 7m 28s
+PROGRESS Optimizing — 9,027/10,000 iterations (90.3%) — 2.2 it/s — elapsed 1h 08m — ETA 7m 20s
+PROGRESS Optimizing — 9,045/10,000 iterations (90.5%) — 2.2 it/s — elapsed 1h 08m — ETA 7m 11s
+PROGRESS Optimizing — 9,063/10,000 iterations (90.6%) — 2.2 it/s — elapsed 1h 08m — ETA 7m 03s
+PROGRESS Optimizing — 9,081/10,000 iterations (90.8%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 55s
+PROGRESS Optimizing — 9,099/10,000 iterations (91.0%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 46s
+PROGRESS Optimizing — 9,109/10,000 iterations (91.1%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 42s
+PROGRESS Optimizing — 9,127/10,000 iterations (91.3%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 34s
+PROGRESS Optimizing — 9,145/10,000 iterations (91.5%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 25s
+PROGRESS Optimizing — 9,163/10,000 iterations (91.6%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 17s
+PROGRESS Optimizing — 9,181/10,000 iterations (91.8%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 08s
+PROGRESS Optimizing — 9,199/10,000 iterations (92.0%) — 2.2 it/s — elapsed 1h 08m — ETA 6m 00s
+step 9200: loss = 77.0, umbilicus = 0.1, patch_radius = 29.1, patch_dt = 25.1, sym_dirichlet = 2.6, dense_normals = 5.5, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.7, track_dt = 3.2
+PROGRESS Optimizing — 9,209/10,000 iterations (92.1%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 56s
+PROGRESS Optimizing — 9,227/10,000 iterations (92.3%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 47s
+PROGRESS Optimizing — 9,245/10,000 iterations (92.5%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 39s
+PROGRESS Optimizing — 9,263/10,000 iterations (92.6%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 31s
+PROGRESS Optimizing — 9,281/10,000 iterations (92.8%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 22s
+PROGRESS Optimizing — 9,299/10,000 iterations (93.0%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 14s
+PROGRESS Optimizing — 9,309/10,000 iterations (93.1%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 10s
+PROGRESS Optimizing — 9,327/10,000 iterations (93.3%) — 2.2 it/s — elapsed 1h 09m — ETA 5m 02s
+PROGRESS Optimizing — 9,345/10,000 iterations (93.5%) — 2.2 it/s — elapsed 1h 09m — ETA 4m 53s
+PROGRESS Optimizing — 9,363/10,000 iterations (93.6%) — 2.2 it/s — elapsed 1h 09m — ETA 4m 45s
+PROGRESS Optimizing — 9,381/10,000 iterations (93.8%) — 2.2 it/s — elapsed 1h 09m — ETA 4m 37s
+PROGRESS Optimizing — 9,399/10,000 iterations (94.0%) — 2.2 it/s — elapsed 1h 10m — ETA 4m 29s
+step 9400: loss = 79.3, umbilicus = 0.1, patch_radius = 30.3, patch_dt = 26.2, sym_dirichlet = 2.6, dense_normals = 5.5, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.7, track_dt = 3.2
+WARNING: non-liftable patch 87cb0dc1-df30-4930-a2af-b4b5278e9f1c has theta cycle inconsistencies; excluding it from this fit
+WARNING: theta consistency gate rejected 1 patch(es) from 56 inconsistent edge(s)
+PROGRESS Optimizing — 9,409/10,000 iterations (94.1%) — 2.2 it/s — elapsed 1h 10m — ETA 4m 25s
+PROGRESS Optimizing — 9,426/10,000 iterations (94.3%) — 2.2 it/s — elapsed 1h 10m — ETA 4m 17s
+PROGRESS Optimizing — 9,444/10,000 iterations (94.4%) — 2.2 it/s — elapsed 1h 10m — ETA 4m 09s
+PROGRESS Optimizing — 9,462/10,000 iterations (94.6%) — 2.2 it/s — elapsed 1h 10m — ETA 4m 01s
+PROGRESS Optimizing — 9,480/10,000 iterations (94.8%) — 2.2 it/s — elapsed 1h 10m — ETA 3m 53s
+PROGRESS Optimizing — 9,498/10,000 iterations (95.0%) — 2.2 it/s — elapsed 1h 10m — ETA 3m 44s
+PROGRESS Optimizing — 9,510/10,000 iterations (95.1%) — 2.2 it/s — elapsed 1h 10m — ETA 3m 39s
+PROGRESS Optimizing — 9,528/10,000 iterations (95.3%) — 2.2 it/s — elapsed 1h 11m — ETA 3m 31s
+PROGRESS Optimizing — 9,545/10,000 iterations (95.5%) — 2.2 it/s — elapsed 1h 11m — ETA 3m 23s
+PROGRESS Optimizing — 9,563/10,000 iterations (95.6%) — 2.2 it/s — elapsed 1h 11m — ETA 3m 15s
+PROGRESS Optimizing — 9,581/10,000 iterations (95.8%) — 2.2 it/s — elapsed 1h 11m — ETA 3m 07s
+PROGRESS Optimizing — 9,598/10,000 iterations (96.0%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 59s
+step 9600: loss = 76.2, umbilicus = 0.1, patch_radius = 28.0, patch_dt = 25.6, sym_dirichlet = 2.6, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 6.0, track_dt = 2.9
+PROGRESS Optimizing — 9,610/10,000 iterations (96.1%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 54s
+PROGRESS Optimizing — 9,628/10,000 iterations (96.3%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 46s
+PROGRESS Optimizing — 9,645/10,000 iterations (96.5%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 38s
+PROGRESS Optimizing — 9,662/10,000 iterations (96.6%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 31s
+PROGRESS Optimizing — 9,679/10,000 iterations (96.8%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 23s
+PROGRESS Optimizing — 9,696/10,000 iterations (97.0%) — 2.2 it/s — elapsed 1h 11m — ETA 2m 15s
+PROGRESS Optimizing — 9,710/10,000 iterations (97.1%) — 2.2 it/s — elapsed 1h 12m — ETA 2m 09s
+PROGRESS Optimizing — 9,728/10,000 iterations (97.3%) — 2.2 it/s — elapsed 1h 12m — ETA 2m 01s
+PROGRESS Optimizing — 9,745/10,000 iterations (97.5%) — 2.2 it/s — elapsed 1h 12m — ETA 1m 53s
+PROGRESS Optimizing — 9,762/10,000 iterations (97.6%) — 2.2 it/s — elapsed 1h 12m — ETA 1m 46s
+PROGRESS Optimizing — 9,779/10,000 iterations (97.8%) — 2.3 it/s — elapsed 1h 12m — ETA 1m 38s
+PROGRESS Optimizing — 9,796/10,000 iterations (98.0%) — 2.3 it/s — elapsed 1h 12m — ETA 1m 31s
+step 9800: loss = 79.5, umbilicus = 0.1, patch_radius = 29.3, patch_dt = 28.2, sym_dirichlet = 2.3, dense_normals = 5.4, dense_spacing_winding_model_relative = 5.7, dense_spacing_winding_model_density = 0.0, min_spacing = 0.0, track_radius = 5.5, track_dt = 2.9
+PROGRESS Optimizing — 9,810/10,000 iterations (98.1%) — 2.2 it/s — elapsed 1h 12m — ETA 1m 24s
+PROGRESS Optimizing — 9,827/10,000 iterations (98.3%) — 2.3 it/s — elapsed 1h 12m — ETA 1m 17s
+PROGRESS Optimizing — 9,845/10,000 iterations (98.5%) — 2.3 it/s — elapsed 1h 12m — ETA 1m 09s
+PROGRESS Optimizing — 9,862/10,000 iterations (98.6%) — 2.3 it/s — elapsed 1h 12m — ETA 1m 01s
+PROGRESS Optimizing — 9,880/10,000 iterations (98.8%) — 2.3 it/s — elapsed 1h 13m — ETA 53s
+PROGRESS Optimizing — 9,898/10,000 iterations (99.0%) — 2.3 it/s — elapsed 1h 13m — ETA 45s
+PROGRESS Optimizing — 9,910/10,000 iterations (99.1%) — 2.3 it/s — elapsed 1h 13m — ETA 40s
+PROGRESS Optimizing — 9,928/10,000 iterations (99.3%) — 2.3 it/s — elapsed 1h 13m — ETA 32s
+PROGRESS Optimizing — 9,946/10,000 iterations (99.5%) — 2.3 it/s — elapsed 1h 13m — ETA 24s
+PROGRESS Optimizing — 9,963/10,000 iterations (99.6%) — 2.3 it/s — elapsed 1h 13m — ETA 16s
+PROGRESS Optimizing — 9,980/10,000 iterations (99.8%) — 2.3 it/s — elapsed 1h 13m — ETA 9s
+PROGRESS Optimizing — 9,997/10,000 iterations (100.0%) — 2.3 it/s — elapsed 1h 13m — ETA 1s
+PROGRESS Saving final checkpoint — checkpoint_fitted.ckpt — elapsed 0s
+PROGRESS Saving final checkpoint — checkpoint_fitted.ckpt — elapsed 31s
+PROGRESS Computing satisfaction metrics and outputs — elapsed 0s
+PROGRESS Evaluating verified patches — 134,554 patches — elapsed 0s
+Warning: patch 12 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 417 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 908 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 977 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 1182 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 1556 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 2685 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 2693 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 2908 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 3567 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 3634 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 4482 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 4764 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 5244 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 5429 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 5545 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 5718 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 6289 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 6444 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 7665 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 7729 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 7853 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 8553 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 8676 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 8936 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 9204 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 9548 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 9814 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 9847 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 10326 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 10923 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 11295 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 11971 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 12260 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 12754 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 13239 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 13671 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 13899 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 14235 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 14745 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 14892 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 15103 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 15263 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 15277 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 15683 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 15882 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 16002 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 16248 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 16703 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 16721 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 16993 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 17288 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 17459 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 17657 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 17708 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 18280 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 18290 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 18442 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 19873 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 19951 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 20425 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 20624 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 21068 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 21528 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 21713 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 21937 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22061 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22151 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22306 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22390 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22509 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22511 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22642 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22675 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 22997 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 23063 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 23123 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24093 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24211 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24349 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24505 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24962 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 24991 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 25176 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 25849 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 26662 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27190 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27242 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27567 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27611 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27856 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27946 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 27974 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 28636 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 29297 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 29369 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 29532 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 29971 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 30061 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 30176 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 30233 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 30598 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 31029 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 31205 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 31560 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 31843 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 32661 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 33397 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 34291 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 34338 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 34434 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 34480 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 34848 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 35496 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 35562 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 35915 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 35972 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 36229 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 36669 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 36785 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 37652 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 37828 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 37913 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 37916 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 38107 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 38312 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 38330 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 38335 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 39026 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 39270 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 39473 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 39728 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 39784 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 40194 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 40502 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 40551 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 41199 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 41691 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 41856 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 42118 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 42178 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 42224 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 42728 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 43323 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 43374 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 43445 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 44166 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 45651 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 45799 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 45968 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 46037 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 46469 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 46891 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 47417 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 47508 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 47707 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 47880 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 48429 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 48571 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 48617 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49044 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49155 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49429 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49648 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49655 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49684 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 49839 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 50622 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 51046 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 51175 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 51546 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 51749 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52120 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52267 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52338 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52494 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52568 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52725 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52845 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52872 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 52994 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53026 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53300 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53368 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53557 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53792 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 53836 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 54253 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 54286 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 54920 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 55058 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 55254 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 55876 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 55970 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 56308 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 56404 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 56677 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 56882 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 57325 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 57394 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 57853 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 58222 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 58385 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 58461 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 58517 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 59597 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 59806 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 60369 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 60481 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 61004 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 61232 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 61676 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 61810 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 62241 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 62916 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 63236 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 63493 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 63664 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 64642 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 64781 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 64986 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 65561 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 65928 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 66160 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 66527 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 66904 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 67017 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 67508 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 67819 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 67914 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68213 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68408 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68457 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68466 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68573 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68792 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68807 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 68856 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 69153 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 69385 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 69817 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 69930 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 70251 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 70395 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 70442 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 70471 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 70800 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 71563 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 71719 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 72177 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 73373 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 73383 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 73650 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 74667 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 74956 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75204 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75217 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75525 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75603 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75778 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 75804 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 76511 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 76710 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 76813 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 76967 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 76985 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78019 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78244 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78512 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78619 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78746 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 78826 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 79153 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 79717 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 79756 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 79806 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 80292 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 80407 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 80811 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 81236 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 81940 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 81998 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 82517 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 83195 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 83728 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 83793 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 84043 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 84415 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 84920 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 84934 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 85224 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 85551 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 85747 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 86560 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 86601 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 87564 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 87989 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 88520 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 88809 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 88877 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89239 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89337 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89645 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89685 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89723 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89741 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 89968 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90251 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90298 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90555 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90673 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90724 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90749 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 90830 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 91273 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 91291 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 91967 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 92033 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 92078 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 92190 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 92451 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 92774 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93009 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93128 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93157 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93178 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93334 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 93828 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 94015 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 94297 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 94592 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 95171 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 96157 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 96303 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 96666 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 97028 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 97866 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 98186 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 98736 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 98985 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99021 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99313 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99346 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99347 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99594 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99677 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99750 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99786 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 99847 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 100492 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 100875 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 100896 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 102591 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 102904 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 103061 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 104189 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 104862 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 105235 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 105405 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 105732 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 105851 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 105948 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 106262 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 106379 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 106887 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 107037 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 107582 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 107787 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 108132 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109038 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109041 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109216 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109274 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109393 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109746 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 109790 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 110390 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 110670 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 110964 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 111396 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 111414 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 111480 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 111567 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 112391 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113062 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113181 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113271 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113296 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113742 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 113918 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 114321 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 114494 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 115445 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 115970 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 116268 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 116582 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 116637 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 116862 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 116871 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 117278 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118126 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118285 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118289 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118508 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118628 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 118994 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119111 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119132 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119220 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119455 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119465 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119527 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 119539 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 120347 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 120915 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 121528 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122215 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122364 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122525 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122548 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122577 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 122797 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 123134 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 123158 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 123217 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 123743 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 123777 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124154 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124383 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124462 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124608 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124793 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 124901 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 125096 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 125311 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 125405 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 125923 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 126203 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 126652 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 127512 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 127622 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 127688 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 129908 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 129954 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 129956 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 131609 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 131718 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 131796 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 132698 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 132952 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 133096 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 133379 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 133649 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 134055 has multiple disconnected subrow components; using only the component containing the center column
+Warning: patch 134131 has multiple disconnected subrow components; using only the component containing the center column
+patch satisfaction: 134,554 patches, 85,501,727 quad centers, 1323 forward + 1323 inverse batches, 11.48s
+satisfied_patches = 27718/134554 (20.6%)
+satisfied_patches_area_weighted = 1062416880.0/7589177840.0 (14.0%)
+boundary_satisfied_patches = 33387/134554 (24.8%)
+satisfied_area = 5120794800.0/7589177840.0 (67.5%)
+PROGRESS Evaluating tracks — 1,329,533 tracks — elapsed 0s
+$POD/main332/villa/spiral-fitting/tracks.py:1782: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  'zyxs': torch.from_numpy(zyxs_flat).to(device=device),
+satisfied_tracks = 572642/1329533 (43.1%)
+satisfied_track_points = 77065858/109631005 (70.3%)
+save_mesh fitted: winding range [1, 80)
+PROGRESS Transforming final mesh — 0/88 chunks (0.0%) — elapsed 0s
+splice rasterization: 41,410,578 eligible quads, 46,643,807 transformed unique vertices in 2528 batches, 21.30s
+PROGRESS Writing final mesh windings — 0/160 windings (0.0%) — elapsed 0s
+PROGRESS Writing final mesh windings — 160/160 windings (100.0%) — elapsed 3s — ETA 0s

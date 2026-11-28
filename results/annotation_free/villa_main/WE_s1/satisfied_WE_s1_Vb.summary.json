@@ -1,0 +1,43 @@
+{
+ "label": "WE_s1_Vb",
+ "checkpoint": "$POD/main332/arms/WE_s1/Vb/checkpoint_fitted.ckpt",
+ "z_begin": 690,
+ "z_end": 8395,
+ "sense": "ACW",
+ "tolerate_notes": [],
+ "completed_iterations": 25000,
+ "model_state_sha256": "48f2c11f5618bb4991db7e57ae5b05c39dc949ffe0b4274689805b9a16044189",
+ "umbilicus": {
+  "coordinate_scale": 4,
+  "path": "$POD/main332/data/umbilicus/umbilicus.json"
+ },
+ "model_cfg": {
+  "model_flow_bounds_radius": 2000,
+  "model_flow_bounds_z_margin": 160,
+  "model_flow_field_direct_lr": true,
+  "model_flow_field_high_res_lr_ramp_start_step": 10000,
+  "model_flow_field_high_res_lr_ramp_steps": 2000,
+  "model_flow_field_high_res_lr_scale_final": 0.4,
+  "model_flow_field_high_res_lr_scale_initial": 0.2,
+  "model_flow_field_low_res_lr_scale": 0.0,
+  "model_flow_field_type": "bspline_cylindrical",
+  "model_flow_integration_solver": "rk4",
+  "model_flow_voxel_resolution": 32,
+  "model_gap_expander_capacity_windings": 144,
+  "model_gap_expander_logit_resolution": 24,
+  "model_gap_expander_lr_scale": 0.3,
+  "model_gap_expander_min_gap": 1.0,
+  "model_gap_expander_num_windings": 130,
+  "model_gap_expander_softplus_bias": 4.0,
+  "model_initial_dr_per_winding": 16.0,
+  "model_linear_z_resolution": 48,
+  "model_num_flow_integration_steps": 3,
+  "model_num_flow_stages": 2,
+  "model_sym_dirichlet_finite_difference_epsilon": 4.0
+ },
+ "patches": 135475,
+ "satisfied_area_fraction": 0.6986405869768976,
+ "dr_per_winding": 14.218976974487305,
+ "seconds": 970.7191507816315,
+ "processes": 29
+}

@@ -1,0 +1,61 @@
+{
+ "store": "$P/p139/stores/truth_step1.025",
+ "counted_by": "$P/p139/runs/139T1r36_s1/checkpoint_fitted.ckpt",
+ "rays": 7149,
+ "pairs_left_out": 12931,
+ "traced_sheet_distance_um_10_50_90": [
+  91.16247308784064,
+  148.7387760065757,
+  307.07360699461634
+ ],
+ "all": {
+  "pairs": 66843,
+  "windings_per_traced_winding": 1.0870084841186491,
+  "pairs_one_traced_winding_apart": 66843,
+  "of_those_counted_as_one": 0.8738985383660218,
+  "of_those_counted_as_none": 0.017099771105426147,
+  "of_those_counted_as_two_or_more": 0.10900169052855198
+ },
+ "by_sheet_distance_um": {
+  "0-115": {
+   "pairs": 17216,
+   "windings_per_traced_winding": 0.838766473376618,
+   "pairs_one_traced_winding_apart": 17216,
+   "of_those_counted_as_one": 0.9373257434944238,
+   "of_those_counted_as_none": 0.05465845724907063,
+   "of_those_counted_as_two_or_more": 0.008015799256505576
+  },
+  "115-145": {
+   "pairs": 15086,
+   "windings_per_traced_winding": 1.0089756809999784,
+   "pairs_one_traced_winding_apart": 15086,
+   "of_those_counted_as_one": 0.9559193954659949,
+   "of_those_counted_as_none": 0.009744133633832693,
+   "of_those_counted_as_two_or_more": 0.03433647090017235
+  },
+  "145-175": {
+   "pairs": 9430,
+   "windings_per_traced_winding": 1.105299108834939,
+   "pairs_one_traced_winding_apart": 9430,
+   "of_those_counted_as_one": 0.9161187698833511,
+   "of_those_counted_as_none": 0.0032873806998939556,
+   "of_those_counted_as_two_or_more": 0.08059384941675504
+  },
+  "175-230": {
+   "pairs": 10691,
+   "windings_per_traced_winding": 1.187007927245637,
+   "pairs_one_traced_winding_apart": 10691,
+   "of_those_counted_as_one": 0.8624076325881582,
+   "of_those_counted_as_none": 0.0014965859133850904,
+   "of_those_counted_as_two_or_more": 0.13609578149845664
+  },
+  "230-inf": {
+   "pairs": 14420,
+   "windings_per_traced_winding": 1.378919904870233,
+   "pairs_one_traced_winding_apart": 14420,
+   "of_those_counted_as_one": 0.6932732316227462,
+   "of_those_counted_as_none": 0.0005547850208044383,
+   "of_those_counted_as_two_or_more": 0.30617198335644935
+  }
+ }
+}

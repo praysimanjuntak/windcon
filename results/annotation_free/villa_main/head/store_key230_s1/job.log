@@ -1,0 +1,7 @@
+2026-11-28 14:53:00 main_after_s1: fit starts: villa f4394b2c5de6 (villa_inner), inputs $P/pp_final/main/configs/inputs_store.json; card free 11427 MiB
+2026-11-28 15:00:36 main_after_s1: check passed: winding inference inner exclusion: dropped 121,004 crossings within 230 voxels of the umbilicus and 3,901 rays left with fewer than two
+2026-11-28 15:00:38 main_after_s1: object_store_inputs.json compressed: 137M
+2026-11-28 16:26:38 main_after_s1: fit done: exit=0 elapsed=5617s peak_fit_card_MiB=10714
+2026-11-28 16:26:38 main_after_s1: scoring: score332_team.sh (the pin's loader: VILLA=$P/villa)
+2026-11-28 16:27:04 main_after_s1: scored: s1	690	8395	51	152138	0.5593	0.8474	0.2171	0.5919	0.85	0.5652
+2026-11-28 16:27:05 main_after_s1: meshes kept as meshes.tar.zst (126M)

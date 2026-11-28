@@ -1,0 +1,10 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "outer_shell_from_mask",
+ "scale": [
+  0.05,
+  0.05
+ ],
+ "source": "make_outer_shell.py: farthest non-zero voxel of https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr level 5 per angle"
+}

@@ -1,0 +1,127 @@
+{
+ "window": "690-8395",
+ "reference_label": "team_s1",
+ "reference": {
+  "k": 0,
+  "held": {
+   "as_defined": 0.8327654741624078,
+   "best_offset": 0.8327654741624078,
+   "median_centred": 0.8341851220897217
+  },
+  "held_records": 3522,
+  "held_fibres": 22,
+  "held_consistency": 0.8563316297558206,
+  "held_consistency_fibres": 22,
+  "held_consistency_above_90": 8,
+  "train_as_defined": 0.9443860487338748,
+  "train_records": 20930,
+  "f025": 0.56970581659894,
+  "f05": 0.858148893360161,
+  "jumps_per_1k": 1.0389132178693072,
+  "line_points": 152082,
+  "lines": 51
+ },
+ "runs": [
+  {
+   "label": "WSc230_Va",
+   "fibres": 0,
+   "series": "rays, core out",
+   "source": "$P/arms11/compare/WSc230_Va__vs__team_s1.json",
+   "checkpoint_sha256": "8443ac33b2ee1fac44803a9e9f087593e59e17cdc68622a336b1a4aa959a1008",
+   "k": -10,
+   "held": {
+    "as_defined": 0.0,
+    "best_offset": 0.3810335036910846,
+    "median_centred": 0.3816013628620102
+   },
+   "held_records": 3522,
+   "held_fibres": 22,
+   "held_consistency": 0.7950028392958546,
+   "held_consistency_fibres": 22,
+   "held_consistency_above_90": 2,
+   "train_as_defined": 0.0,
+   "train_records": 20930,
+   "f025": 0.5589501567665985,
+   "f05": 0.8468551371461249,
+   "jumps_per_1k": 0.7821897368818893,
+   "line_points": 152137,
+   "lines": 51
+  },
+  {
+   "label": "WSa5_Va",
+   "fibres": 5,
+   "series": "rays, core out",
+   "source": "$P/arms11/compare/WSa5_Va__vs__team_s1.json",
+   "checkpoint_sha256": "5d7f50a005985cdc2ec1bdb579422423208d93121d3ae2dcf1bac5480725ecb5",
+   "k": -1,
+   "held": {
+    "as_defined": 0.16865417376490632,
+    "best_offset": 0.40857467348097676,
+    "median_centred": 0.43526405451448036
+   },
+   "held_records": 3522,
+   "held_fibres": 22,
+   "held_consistency": 0.7226007950028392,
+   "held_consistency_fibres": 22,
+   "held_consistency_above_90": 1,
+   "train_as_defined": 0.18112282422162296,
+   "train_records": 20395,
+   "f025": 0.4812684472433491,
+   "f05": 0.7743142062672969,
+   "jumps_per_1k": 0.92030790873175,
+   "line_points": 152123,
+   "lines": 51
+  },
+  {
+   "label": "WSa15_Va",
+   "fibres": 15,
+   "series": "rays, core out",
+   "source": "$P/arms11/compare/WSa15_Va__vs__team_s1.json",
+   "checkpoint_sha256": "f2df4840943f88ef0912b0b6accc91bc5821ded6263ac461ba5fa7946bed3465",
+   "k": -1,
+   "held": {
+    "as_defined": 0.19222032935831912,
+    "best_offset": 0.5414537194775695,
+    "median_centred": 0.5295286768881318
+   },
+   "held_records": 3522,
+   "held_fibres": 22,
+   "held_consistency": 0.7614991482112436,
+   "held_consistency_fibres": 22,
+   "held_consistency_above_90": 0,
+   "train_as_defined": 0.2303206997084548,
+   "train_records": 18865,
+   "f025": 0.5032112594579315,
+   "f05": 0.7915409443798029,
+   "jumps_per_1k": 1.2818742974342794,
+   "line_points": 152121,
+   "lines": 51
+  },
+  {
+   "label": "WSa40_Va",
+   "fibres": 40,
+   "series": "rays, core out",
+   "source": "$P/arms11/compare/WSa40_Va__vs__team_s1.json",
+   "checkpoint_sha256": "416df51e325dc82b2d8ac07d0ecb16ece2d7679f99ddb35c91425d669f34eff9",
+   "k": 0,
+   "held": {
+    "as_defined": 0.3262350936967632,
+    "best_offset": 0.3262350936967632,
+    "median_centred": 0.42135150482680295
+   },
+   "held_records": 3522,
+   "held_fibres": 22,
+   "held_consistency": 0.7140829074389552,
+   "held_consistency_fibres": 22,
+   "held_consistency_above_90": 0,
+   "train_as_defined": 0.4774637633198756,
+   "train_records": 15109,
+   "f025": 0.47040572164812916,
+   "f05": 0.7751636822592096,
+   "jumps_per_1k": 1.0189056296179433,
+   "line_points": 152124,
+   "lines": 51
+  }
+ ],
+ "reference_from": "$P/arms11/compare/WSc230_Va__vs__team_s1.json"
+}

@@ -1,0 +1,6 @@
+2026-11-27 12:48:46 dataset_from_store: 1. $P/pp_final/store_run/out/store_team_s1/seed_dataset: spiral-scroll.json, umbilicus.json, tracks and lasagna_inputs of $P/pp_final/store_run/dataset
+2026-11-27 12:48:46 dataset_from_store: 2. kept: $P/pp_final/store_run/out/store_team_s1/store_core230 (it has manifest.json)
+2026-11-27 12:48:46 dataset_from_store: 2. kept: $P/pp_final/store_run/out/store_team_s1/tracks_core230 (it has filter_tracks_core.json)
+2026-11-27 12:48:46 dataset_from_store: 3. $P/pp_final/store_run/out/store_team_s1/dataset (core radius 230)
+2026-11-27 12:48:46 dataset_from_store: done: $P/pp_final/store_run/out/store_team_s1/dataset (core radius 230: the fit reads 246,052 rays, 3,434,861 crossings)
+exit 0

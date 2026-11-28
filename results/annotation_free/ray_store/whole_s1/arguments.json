@@ -1,0 +1,21 @@
+{
+  "volume": "$POD/windcon/data/cache/9afde7d1e8ab9230",
+  "model": "$POD/model/ckpt_final.pth",
+  "out": "$POD/out/whole_s1/store_team_s1/store",
+  "checkpoint": "$POD/out/whole_s1/runs/team_s1/checkpoint_fitted.ckpt",
+  "umbilicus": "$POD/out/whole_s1/store_team_s1/seed_dataset/umbilicus.json",
+  "rays": "None",
+  "z_range": "None",
+  "winding_range": "None",
+  "winding_step": "8",
+  "seed_spacing": "96",
+  "columns": "3",
+  "column_spacing": "32",
+  "edge_margin": "8",
+  "edge_trim": "2",
+  "outside_run": "4",
+  "outside": "cut",
+  "step": "1.0004",
+  "volume_scale": "1.0",
+  "max_slabs": "None"
+}

@@ -1,0 +1,100 @@
+{
+ "label": "MSEM6_s1",
+ "checkpoint": "$POD/team/checkpoints/MSEM6_s1.ckpt",
+ "fit": {
+  "label": "MSEM6_s1",
+  "checkpoint": "$POD/team/checkpoints/MSEM6_s1.ckpt",
+  "sha256": "d25fad88f8757a0341543eb59ac81c5561676f67e3010768e31befc76077edbf",
+  "steps": 25000,
+  "z_begin": 690,
+  "z_end": 8395,
+  "dr_per_winding": 18.79424285888672,
+  "num_windings": 70,
+  "shell_outer_winding_idx": 62,
+  "flow_field_type": "bspline_cylindrical",
+  "flow_bounds_radius": 2000,
+  "spiral_outward_sense": "ACW"
+ },
+ "window": [
+  690,
+  8395
+ ],
+ "cuda_visible_devices": "",
+ "cuda_available": false,
+ "mkl_cbwr": "COMPATIBLE",
+ "torch_threads": 4,
+ "loading": {
+  "on_disk": 600,
+  "loaded": 597,
+  "window": [
+   690,
+   8395
+  ],
+  "patch_erode_patches": 1,
+  "seconds": 2.1,
+  "loader_log": [
+   "erosion removed 3/600 held-out patches entries",
+   "loaded and filtered 597/600 held-out patches (2.0s, peak RSS 5.94 GiB)"
+  ]
+ },
+ "measure": {
+  "satisfied_patches": 89,
+  "total_patches": 597,
+  "satisfied_area": 117612000.0,
+  "total_area": 167374800.0,
+  "satisfied_area_fraction": 0.7026864259135784,
+  "satisfied_patches_area_weighted_fraction": 0.14423915667113568,
+  "quad_centres": 418437,
+  "forward_batches": 7,
+  "inverse_batches": 7,
+  "seconds": 38.3
+ },
+ "measure_log": [
+  "patch satisfaction: 597 patches, 418,437 quad centers, 7 forward + 7 inverse batches, 38.27s"
+ ],
+ "disconnected_warnings": 76,
+ "out_run": "$POD/af_v4/out/heldout/MSEM6_s1",
+ "scores": {
+  "whole": {
+   "eval_set": "$POD/af_v4/out/heldout/eval_sets/whole.json",
+   "eval_set_sha256": "d9b06a9de1fbd0cf03fe48d8d4074f2326314b5159819717d78bd92f788e6f42",
+   "patches": 597,
+   "missing": 0,
+   "fraction": 0.7026864259135784,
+   "satisfied_area": 117612000.0,
+   "frozen_area": 167374800.0
+  }
+ },
+ "checkpoint_config": {
+  "input_use_verified_patches": true,
+  "loss_weight_patch_radius": 8.0,
+  "loss_weight_patch_dt": 4.0,
+  "loss_start_patch_dt": 2000,
+  "patch_erode_patches": 1,
+  "track_exclusion_radius": 16.0,
+  "patch_sampling_area_exponent": 0.5,
+  "sample_count_patches_per_step": 292,
+  "sample_count_patches_per_step_for_dt": 195,
+  "sample_count_points_per_patch": 800,
+  "patch_radius_loss_margin": 0.025,
+  "patch_dt_loss_margin": 0.025,
+  "patch_loss_z_margin": 0,
+  "dt_target_mode": "strip_median",
+  "patch_sampling_core_radius": 230.0,
+  "patch_sampling_core_weight": 0.2,
+  "patch_sampling_name_weights": {
+   "strip-": 0.3,
+   "strip-net-": 1.0
+  },
+  "track_inner_exclusion_radius": 230.0,
+  "z_begin": 690,
+  "z_end": 8395
+ },
+ "seconds": {
+  "model": 18.0,
+  "patches": 2.1,
+  "measure": 38.3,
+  "total": 59.3
+ },
+ "peak_rss_gb": 6.22
+}

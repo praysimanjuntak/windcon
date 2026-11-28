@@ -1,0 +1,11 @@
+2026-11-23 22:27:28 WL_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_rays_core230.json; cache $POD/main332/runs/main/cache; CPUs 8-15; MPS none)
+2026-11-23 22:27:28 WL_s1: Va waits for the loading lock
+2026-11-23 22:27:59 WL_s1: === Va  (card free 18598 MiB)
+2026-11-23 22:54:19 WL_s1: Va released the loading lock after 1580 s
+2026-11-24 01:46:53 WL_s1: Va exit 0 after 11934 s; tracebacks 0
+2026-11-24 01:46:53 WL_s1: held-out pass of Va left out (NO_HELD)
+2026-11-24 01:46:53 WL_s1: Vb waits for the loading lock
+2026-11-24 01:47:23 WL_s1: === Vb from $POD/main332/arms/WL_s1/Va/checkpoint_fitted.ckpt (card free 18558 MiB)
+2026-11-24 01:52:03 WL_s1: Vb released the loading lock after 280 s
+2026-11-24 01:52:03 WL_s1: Vb exit 130 after 280 s; tracebacks 1
+2026-11-24 01:52:03 WL_s1: FAILED Vb

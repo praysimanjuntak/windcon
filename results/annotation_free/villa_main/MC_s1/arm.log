@@ -1,0 +1,49 @@
+2026-11-22 09:17:20 MC_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_team.json; cache $POD/main332/runs/main/cache; CPUs 240-247; MPS /tmp/mps_windcon/pipe)
+relocated scorer in $POD/main332/scorer (8 files)
+2026-11-22 09:17:20 MC_s1: Va waits for the loading lock
+09:17:20 gate MC_s1/Va: go (headroom 63.2 GB, waited 0 s)
+2026-11-22 09:17:50 MC_s1: === Va  (card free 7674 MiB)
+2026-11-22 09:44:51 MC_s1: Va released the loading lock after 1620 s
+2026-11-22 11:27:54 MC_s1: Va exit 0 after 7804 s; tracebacks 0
+2026-11-22 11:27:54 MC_s1: Hx_Va waits for the loading lock
+11:27:54 gate MC_s1/Hx_Va: go (headroom 61.3 GB, waited 0 s)
+2026-11-22 11:28:24 MC_s1: === Hx_Va from $POD/main332/arms/MC_s1/Va/checkpoint_fitted.ckpt (card free 10703 MiB)
+2026-11-22 12:23:46 MC_s1: Hx_Va released the loading lock after 3320 s
+2026-11-22 12:23:46 MC_s1: Hx_Va exit 1 after 3322 s; tracebacks 1
+2026-11-22 12:23:46 MC_s1: FAILED held-out pass of Va
+2026-11-22 12:36:48 MC_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_team.json; cache $POD/main332/runs/main/cache; CPUs 240-247; MPS /tmp/mps_windcon/pipe)
+2026-11-22 12:36:48 MC_s1: Va already done
+2026-11-22 12:36:48 MC_s1: Hx_Va waits for the loading lock
+12:36:48 gate MC_s1/Hx_Va: go (headroom 85.2 GB, waited 0 s)
+2026-11-22 12:37:19 MC_s1: === Hx_Va from $POD/main332/arms/MC_s1/Va/checkpoint_fitted.ckpt (card free 11586 MiB)
+2026-11-22 13:15:59 MC_s1: Hx_Va released the loading lock after 2320 s
+2026-11-22 13:15:59 MC_s1: Hx_Va exit 0 after 2320 s; tracebacks 1
+held_ids: 126 of 600 held-out patches found among 23067 entries
+2026-11-22 13:17:11 MC_s1: TSCORE Va VERIFY FAILED: 471 of 597 evaluation patches absent from satisfied_fitted.json (e.g. ['band-seed1048459-20261019-223055-339.tifxyz', 'band-seed1080050-20261019-223611-533.tifxyz', 'band-seed1086439-20261019-222954-085.tifxyz']); held_patches missing=471
+  Hx_Va SLICE all         f025 0.47066641972349627 f025_cens 0.2839640065992283 f05 0.790323459238035 jumps/1k 0.032683654904182416 off_model 0 outside 60350 lines 32/51
+  Hx_Va SLICE z1900_2900  f025 0.41817406446568817 f025_cens 0.23363446838082003 f05 0.748462987312982 jumps/1k 0.2132271935747539 off_model 0 outside 22226 lines 11/18
+  Hx_Va SLICE z2902_5098  f025 0.4847682536680693 f025_cens 0.3059935339467794 f05 0.7948087560871826 jumps/1k 0.09455817691834902 off_model 0 outside 37072 lines 23/35
+  Hx_Va SLICE z3350_4300  f025 0.4702874516307352 f025_cens 0.14551671732522797 f05 0.7875898286346048 jumps/1k 0.13819789939192925 off_model 0 outside 32777 lines 6/18
+  Hx_Va HELD_PATCHES 0.1277659480399678 (597 patches, 471 missing)
+  Hx_Va ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.10381511371973588 n=2726 fibers=77 rejected=0 nonfinite=0 outside_z=18204
+  Hx_Va ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.3908450704225352 n=568 fibers=11 rejected=0 nonfinite=0 outside_z=2954
+2026-11-22 13:17:11 MC_s1: Vb waits for the loading lock
+13:17:11 gate MC_s1/Vb: go (headroom 82.0 GB, waited 0 s)
+2026-11-22 13:17:42 MC_s1: === Vb from $POD/main332/arms/MC_s1/Va/checkpoint_fitted.ckpt (card free 15182 MiB)
+2026-11-22 13:44:22 MC_s1: Vb released the loading lock after 1600 s
+2026-11-22 15:42:24 MC_s1: Vb exit 0 after 8682 s; tracebacks 0
+2026-11-22 15:42:24 MC_s1: Hx_Vb waits for the loading lock
+15:42:24 gate MC_s1/Hx_Vb: go (headroom 64.9 GB, waited 0 s)
+2026-11-22 15:42:54 MC_s1: === Hx_Vb from $POD/main332/arms/MC_s1/Vb/checkpoint_fitted.ckpt (card free 15017 MiB)
+2026-11-22 16:20:55 MC_s1: Hx_Vb released the loading lock after 2280 s
+2026-11-22 16:20:55 MC_s1: Hx_Vb exit 0 after 2281 s; tracebacks 0
+held_ids: 126 of 600 held-out patches found among 23065 entries
+2026-11-22 16:22:14 MC_s1: TSCORE Vb VERIFY FAILED: 471 of 597 evaluation patches absent from satisfied_fitted.json (e.g. ['band-seed1048459-20261019-223055-339.tifxyz', 'band-seed1080050-20261019-223611-533.tifxyz', 'band-seed1086439-20261019-222954-085.tifxyz']); held_patches missing=471
+  Hx_Vb SLICE all         f025 0.47291069736025015 f025_cens 0.2853180315369498 f05 0.7897896262079334 jumps/1k 0.13073461961672966 off_model 0 outside 60350 lines 32/51
+  Hx_Vb SLICE z1900_2900  f025 0.41831621592807133 f025_cens 0.2337138886131242 f05 0.7456910337965101 jumps/1k 0.31984079036213087 off_model 0 outside 22226 lines 11/18
+  Hx_Vb SLICE z2902_5098  f025 0.48870817770633385 f025_cens 0.30848047749316093 f05 0.7948402754794888 jumps/1k 0.18911635383669803 off_model 0 outside 37072 lines 23/35
+  Hx_Vb SLICE z3350_4300  f025 0.47629906025428415 f025_cens 0.14728976697061805 f05 0.7857932559425097 jumps/1k 0.20729684908789386 off_model 0 outside 32777 lines 6/18
+  Hx_Vb HELD_PATCHES 0.13019164175252187 (597 patches, 471 missing)
+  Hx_Vb ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.10344827586206896 n=2726 fibers=77 rejected=0 nonfinite=0 outside_z=18204
+  Hx_Vb ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.3961267605633803 n=568 fibers=11 rejected=0 nonfinite=0 outside_z=2954
+2026-11-22 16:22:14 MC_s1: done

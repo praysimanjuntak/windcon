@@ -1,0 +1,27 @@
+2026-11-23 14:16:25 WG_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_rays_core230.json; cache $POD/main332/runs/main/cache; CPUs 0-7; MPS none)
+relocated scorer in $POD/main332/scorer (8 files)
+2026-11-23 14:16:25 WG_s1: Va waits for the loading lock
+2026-11-23 14:16:55 WG_s1: === Va  (card free 23688 MiB)
+2026-11-23 14:44:56 WG_s1: Va released the loading lock after 1680 s
+2026-11-23 16:55:17 WG_s1: Va exit 0 after 9502 s; tracebacks 0
+2026-11-23 16:55:17 WG_s1: held-out pass of Va left out (NO_HELD)
+2026-11-23 16:55:17 WG_s1: Vb waits for the loading lock
+2026-11-23 16:55:47 WG_s1: === Vb from $POD/main332/arms/WG_s1/Va/checkpoint_fitted.ckpt (card free 18598 MiB)
+2026-11-23 17:25:27 WG_s1: Vb released the loading lock after 1780 s
+2026-11-23 19:50:26 WG_s1: Vb exit 0 after 10479 s; tracebacks 0
+2026-11-23 19:50:26 WG_s1: Hx_Vb waits for the loading lock
+2026-11-23 19:50:56 WG_s1: === Hx_Vb from $POD/main332/arms/WG_s1/Vb/checkpoint_fitted.ckpt (card free 18638 MiB)
+2026-11-23 20:23:57 WG_s1: Hx_Vb released the loading lock after 1980 s
+2026-11-23 20:23:57 WG_s1: Hx_Vb exit 0 after 1981 s; tracebacks 0
+held_ids: 597 of 600 held-out patches found among 135436 entries
+2026-11-23 20:25:16 WG_s1: TSCORE Vb f025 0.5620 f05 0.8632 held_patches 0.7478 (597 eval patches, missing 0) held_off 1.0000 train_off 1.0000; model 25d459a2d3f7 at 25000
+  Hx_Vb SLICE all         f025 0.5619772763137131 f025_cens 0.5617888904225741 f05 0.863223922991952 jumps/1k 0.2958813318605018 off_model 51 outside 0 lines 51/51
+  Hx_Vb SLICE z1900_2900  f025 0.5495839043476534 f025_cens 0.5494093120222376 f05 0.8396591789310612 jumps/1k 0.4170887207293094 off_model 16 outside 0 lines 18/18
+  Hx_Vb SLICE z2902_5098  f025 0.5577967957010648 f025_cens 0.5576025864212882 f05 0.8608518260523436 jumps/1k 0.3184396457358941 off_model 35 outside 0 lines 35/35
+  Hx_Vb SLICE z3350_4300  f025 0.5547083492184521 f025_cens 0.5539513677811551 f05 0.8464650315584361 jumps/1k 0.21180158427585039 off_model 35 outside 0 lines 17/18
+  Hx_Vb HELD_PATCHES 0.747818668043218 (597 patches, 0 missing)
+  Hx_Vb ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.2578117534639274 n=20930 fibers=172 rejected=0 nonfinite=0 outside_z=0
+  Hx_Vb ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.4647927314026121 n=3522 fibers=22 rejected=0 nonfinite=0 outside_z=0
+2026-11-23 20:25:16 WG_s1: pruned Hx_Vb/checkpoint_fitted.ckpt
+2026-11-23 20:25:16 WG_s1: pruned Va/checkpoint_fitted.ckpt
+2026-11-23 20:25:16 WG_s1: done

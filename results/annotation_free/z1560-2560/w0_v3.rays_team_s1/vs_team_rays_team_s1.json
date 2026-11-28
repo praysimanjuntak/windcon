@@ -1,0 +1,4783 @@
+{
+ "run": "$POD/out/w0_v3/runs/rays_team_s1",
+ "z_begin": 1560,
+ "z_end": 2560,
+ "completed_steps": 25000,
+ "scorer": {
+  "s1_score.py": "5b960e36606cbaecbae1194529b8a6c831445f4071abb7d620c6b1498fabca83",
+  "slice_eval_frozen.py": "efdb0db7e12161680a617d9963c4ec5119b2fa36e8ffbf5b2d7bd7d224d25282",
+  "slice_eval.py": "a7be8db31dda357eeb00ac44a05487495e4b819813d5430e55ef91ec23d70022"
+ },
+ "slice": {
+  "lines_dir": "$POD/team/slice_lines/PHerc0332_vcslices.volpkg.json",
+  "step": 8,
+  "lines_loaded": 51,
+  "windows": {
+   "all": {
+    "z": [
+     -1000000000.0,
+     1000000000.0
+    ],
+    "per_line": [
+     {
+      "seq": "001001",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001002",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001003",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001004",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001005",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001006",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001007",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001008",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001009",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001010",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001011",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001012",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001013",
+      "points": 3079,
+      "inside": 1102,
+      "outside": 1977,
+      "scored": 1102,
+      "off_model": 0,
+      "n025": 285,
+      "n05": 390,
+      "jumps": 0
+     },
+     {
+      "seq": "001014",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1844,
+      "n05": 2774,
+      "jumps": 1
+     },
+     {
+      "seq": "001015",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1637,
+      "n05": 2586,
+      "jumps": 5
+     },
+     {
+      "seq": "001016",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1767,
+      "n05": 2653,
+      "jumps": 2
+     },
+     {
+      "seq": "001017",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1740,
+      "n05": 2564,
+      "jumps": 5
+     },
+     {
+      "seq": "001018",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1646,
+      "n05": 2561,
+      "jumps": 13
+     },
+     {
+      "seq": "001019",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1629,
+      "n05": 2551,
+      "jumps": 7
+     },
+     {
+      "seq": "001020",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1848,
+      "n05": 2674,
+      "jumps": 2
+     },
+     {
+      "seq": "001021",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1604,
+      "n05": 2495,
+      "jumps": 6
+     },
+     {
+      "seq": "001022",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001023",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001024",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001025",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001026",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001027",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001028",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001029",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001030",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001031",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001032",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001033",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001034",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001035",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001036",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001037",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001038",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001039",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001040",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001041",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001042",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001043",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001044",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001045",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001046",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001047",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001048",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001049",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001050",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001051",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     }
+    ],
+    "lines": 51,
+    "lines_f025": 9,
+    "points": 152139,
+    "scored": 25734,
+    "outside": 126405,
+    "off_model": 0,
+    "f025": 0.5440273568042279,
+    "f05": 0.8256780912411595,
+    "f025_cens": 0.09202111227232991,
+    "f05_cens": 0.13966175668303327,
+    "jumps_per_1k": 1.5932229734980958
+   },
+   "z1900_2900": {
+    "z": [
+     1900,
+     2900
+    ],
+    "per_line": [
+     {
+      "seq": "001009",
+      "points": 1430,
+      "inside": 0,
+      "outside": 1430,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001010",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001011",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001012",
+      "points": 3079,
+      "inside": 0,
+      "outside": 3079,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001013",
+      "points": 3079,
+      "inside": 1102,
+      "outside": 1977,
+      "scored": 1102,
+      "off_model": 0,
+      "n025": 285,
+      "n05": 390,
+      "jumps": 0
+     },
+     {
+      "seq": "001014",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1844,
+      "n05": 2774,
+      "jumps": 1
+     },
+     {
+      "seq": "001015",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1637,
+      "n05": 2586,
+      "jumps": 5
+     },
+     {
+      "seq": "001016",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1767,
+      "n05": 2653,
+      "jumps": 2
+     },
+     {
+      "seq": "001017",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1740,
+      "n05": 2564,
+      "jumps": 5
+     },
+     {
+      "seq": "001018",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1646,
+      "n05": 2561,
+      "jumps": 13
+     },
+     {
+      "seq": "001019",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1629,
+      "n05": 2551,
+      "jumps": 7
+     },
+     {
+      "seq": "001020",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1848,
+      "n05": 2674,
+      "jumps": 2
+     },
+     {
+      "seq": "001021",
+      "points": 2027,
+      "inside": 2027,
+      "outside": 0,
+      "scored": 2027,
+      "off_model": 0,
+      "n025": 1001,
+      "n05": 1593,
+      "jumps": 6
+     },
+     {
+      "seq": "001047",
+      "points": 1375,
+      "inside": 0,
+      "outside": 1375,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001048",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001049",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001050",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     },
+     {
+      "seq": "001051",
+      "points": 2916,
+      "inside": 0,
+      "outside": 2916,
+      "scored": 0,
+      "off_model": 0,
+      "n025": 0,
+      "n05": 0,
+      "jumps": 0
+     }
+    ],
+    "lines": 18,
+    "lines_f025": 9,
+    "points": 50365,
+    "scored": 24682,
+    "outside": 25683,
+    "off_model": 0,
+    "f025": 0.5427842152175675,
+    "f05": 0.8243254193339276,
+    "f025_cens": 0.26599821304477317,
+    "f05_cens": 0.403971011615209,
+    "jumps_per_1k": 1.6611295681063123
+   },
+   "z2902_5098": null,
+   "z3350_4300": null
+  },
+  "windows_without_lines": [
+   "z2902_5098",
+   "z3350_4300"
+  ]
+ },
+ "team_files": {
+  "MSEM6_s1": "$POD/team/scores/MSEM6_s1.json",
+  "MSEM6_s2": "$POD/team/scores/MSEM6_s2.json",
+  "ref81_s1": "$POD/team/scores/ref81_s1.json",
+  "refM6_s1": "$POD/team/scores/refM6_s1.json",
+  "refM8_s1": "$POD/team/scores/refM8_s1.json"
+ },
+ "compare_lines": {
+  "all": {
+   "MSEM6_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 25734,
+     "points": 27711,
+     "f025": 0.5440273568042279,
+     "f05": 0.8256780912411595,
+     "jumps_per_1k": 1.5932229734980958
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 27692,
+     "points": 27711,
+     "f025": 0.5800592228802542,
+     "f05": 0.8666762964032934,
+     "jumps_per_1k": 1.3722374693052144
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 2,
+    "ties_n05": 0
+   },
+   "MSEM6_s2": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 25734,
+     "points": 27711,
+     "f025": 0.5440273568042279,
+     "f05": 0.8256780912411595,
+     "jumps_per_1k": 1.5932229734980958
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 27692,
+     "points": 27711,
+     "f025": 0.5814675718619096,
+     "f05": 0.8692402137801531,
+     "jumps_per_1k": 1.0111223458038423
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 1,
+    "ties_n05": 0
+   },
+   "ref81_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 25734,
+     "points": 27711,
+     "f025": 0.5440273568042279,
+     "f05": 0.8256780912411595,
+     "jumps_per_1k": 1.5932229734980958
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 27667,
+     "points": 27711,
+     "f025": 0.5767520873242491,
+     "f05": 0.8676040047710268,
+     "jumps_per_1k": 1.1204684280912278
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 1,
+    "ties_n05": 0
+   },
+   "refM6_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 25734,
+     "points": 27711,
+     "f025": 0.5440273568042279,
+     "f05": 0.8256780912411595,
+     "jumps_per_1k": 1.5932229734980958
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 27696,
+     "points": 27711,
+     "f025": 0.5836943963027152,
+     "f05": 0.8750361062969382,
+     "jumps_per_1k": 0.7221259387637204
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM8_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 25734,
+     "points": 27711,
+     "f025": 0.5440273568042279,
+     "f05": 0.8256780912411595,
+     "jumps_per_1k": 1.5932229734980958
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 27708,
+     "points": 27711,
+     "f025": 0.5898296520860401,
+     "f05": 0.8754872239064531,
+     "jumps_per_1k": 0.57745055579616
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   }
+  },
+  "z1900_2900": {
+   "MSEM6_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 24682,
+     "points": 26659,
+     "f025": 0.5427842152175675,
+     "f05": 0.8243254193339276,
+     "jumps_per_1k": 1.6611295681063123
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 26640,
+     "points": 26659,
+     "f025": 0.5804804804804805,
+     "f05": 0.8669294294294294,
+     "jumps_per_1k": 1.4264264264264264
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 2,
+    "ties_n05": 0
+   },
+   "MSEM6_s2": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 24682,
+     "points": 26659,
+     "f025": 0.5427842152175675,
+     "f05": 0.8243254193339276,
+     "jumps_per_1k": 1.6611295681063123
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 26640,
+     "points": 26659,
+     "f025": 0.5831831831831832,
+     "f05": 0.8705330330330331,
+     "jumps_per_1k": 1.0135135135135136
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 1,
+    "ties_n05": 0
+   },
+   "ref81_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 24682,
+     "points": 26659,
+     "f025": 0.5427842152175675,
+     "f05": 0.8243254193339276,
+     "jumps_per_1k": 1.6611295681063123
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 26615,
+     "points": 26659,
+     "f025": 0.576028555325944,
+     "f05": 0.8674431711440916,
+     "jumps_per_1k": 1.127183918842758
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 1,
+    "ties_n05": 0
+   },
+   "refM6_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 24682,
+     "points": 26659,
+     "f025": 0.5427842152175675,
+     "f05": 0.8243254193339276,
+     "jumps_per_1k": 1.6611295681063123
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 26644,
+     "points": 26659,
+     "f025": 0.5831706950908272,
+     "f05": 0.8749812340489416,
+     "jumps_per_1k": 0.7506380423359856
+    },
+    "ours_above_n025": 1,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM8_s1": {
+    "lines": [
+     "001013",
+     "001014",
+     "001015",
+     "001016",
+     "001017",
+     "001018",
+     "001019",
+     "001020",
+     "001021"
+    ],
+    "ours": {
+     "lines": 9,
+     "scored": 24682,
+     "points": 26659,
+     "f025": 0.5427842152175675,
+     "f05": 0.8243254193339276,
+     "jumps_per_1k": 1.6611295681063123
+    },
+    "theirs": {
+     "lines": 9,
+     "scored": 26656,
+     "points": 26659,
+     "f025": 0.5896608643457383,
+     "f05": 0.8754876950780313,
+     "jumps_per_1k": 0.5627250900360145
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   }
+  },
+  "z2902_5098": {
+   "MSEM6_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "MSEM6_s2": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "ref81_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM6_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM8_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   }
+  },
+  "z3350_4300": {
+   "MSEM6_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "MSEM6_s2": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "ref81_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM6_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   },
+   "refM8_s1": {
+    "lines": [],
+    "ours": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "theirs": {
+     "lines": 0,
+     "scored": 0,
+     "points": 0,
+     "f025": null,
+     "f05": null,
+     "jumps_per_1k": null
+    },
+    "ours_above_n025": 0,
+    "ties_n025": 0,
+    "ours_above_n05": 0,
+    "ties_n05": 0
+   }
+  }
+ },
+ "anchors": {
+  "offset_k": -9,
+  "correct_records_by_k": {
+   "-11": 43,
+   "-10": 1173,
+   "-9": 2074,
+   "-8": 704,
+   "-7": 507,
+   "-6": 119,
+   "-5": 25,
+   "-4": 5,
+   "-3": 3,
+   "-2": 2
+  },
+  "anchors_train": {
+   "records_file": "$POD/team/anchors/anchors_train_records.json",
+   "records_sha256": "626893fe1cf4833b4decdaa4cd7b46e0d9439450f8f40a93a7c26f95832337f7",
+   "records": 20930,
+   "in_range": 4081,
+   "fibres_in_range": 76,
+   "i": {
+    "correct_fraction": 0.0,
+    "equal_fiber_off_rate": 1.0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "ii": {
+    "k": -9,
+    "correct_fraction": 0.45135996079392304,
+    "equal_fiber_off_rate": 0.6618888923082799,
+    "best_k_of_this_set_alone": -9
+   },
+   "iii": {
+    "legacy_median_centred": 0.4155844155844156
+   },
+   "wholly_inside": {
+    "fibres": [
+     "dj_20260810T205839715_000007.json",
+     "dj_20260901T132148373_000011.json",
+     "dj_20260901T142101013_000013.json",
+     "dj_20261019T162826995_000017.json",
+     "dj_20261022T112114260_000043.json",
+     "kb_20260820T233725076_000022.json",
+     "kb_20261014T212716727_000097.json",
+     "lt_20261013T094642960_000026.json",
+     "lt_20261015T083225608_000056.json",
+     "lt_20261015T091715075_000058.json",
+     "lt_20261015T092444102_000060.json",
+     "lt_20261019T054115492_000075.json",
+     "lt_20261019T073444282_000080.json"
+    ],
+    "ours_i": {
+     "fibres": 13,
+     "evaluated": 2251,
+     "off": 2251,
+     "correct_fraction": 0.0,
+     "equal_fiber_off_rate": 1.0
+    },
+    "ours_ii": {
+     "fibres": 13,
+     "evaluated": 2251,
+     "off": 1098,
+     "correct_fraction": 0.5122167925366503,
+     "equal_fiber_off_rate": 0.6629252329718393
+    },
+    "ours_iii": 0.5011106175033319,
+    "team": {
+     "MSEM6_s1": {
+      "fibres": 13,
+      "evaluated": 2251,
+      "off": 53,
+      "correct_fraction": 0.9764549089293647,
+      "equal_fiber_off_rate": 0.02963249484012209,
+      "same_records": true
+     },
+     "MSEM6_s2": {
+      "fibres": 13,
+      "evaluated": 2251,
+      "off": 52,
+      "correct_fraction": 0.9768991559306974,
+      "equal_fiber_off_rate": 0.0305925562840545,
+      "same_records": true
+     },
+     "ref81_s1": {
+      "fibres": 13,
+      "evaluated": 2251,
+      "off": 42,
+      "correct_fraction": 0.9813416259440249,
+      "equal_fiber_off_rate": 0.02128212010976795,
+      "same_records": true
+     },
+     "refM6_s1": {
+      "fibres": 13,
+      "evaluated": 2251,
+      "off": 47,
+      "correct_fraction": 0.9791203909373611,
+      "equal_fiber_off_rate": 0.024936868317115505,
+      "same_records": true
+     },
+     "refM8_s1": {
+      "fibres": 13,
+      "evaluated": 2251,
+      "off": 51,
+      "correct_fraction": 0.9773434029320303,
+      "equal_fiber_off_rate": 0.026324645424740563,
+      "same_records": true
+     }
+    }
+   },
+   "per_fibre": {
+    "i": {
+     "dj_20260810T113807458_000001.json": {
+      "records": 376,
+      "outside_z": 376,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T130246774_000002.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T143258026_000003.json": {
+      "records": 52,
+      "outside_z": 52,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T144059833_000004.json": {
+      "records": 232,
+      "outside_z": 232,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T173331897_000005.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T180232302_000006.json": {
+      "records": 174,
+      "outside_z": 153,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T205839715_000007.json": {
+      "records": 372,
+      "outside_z": 0,
+      "evaluated": 372,
+      "off": 372,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260828T133213319_000008.json": {
+      "records": 362,
+      "outside_z": 362,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260901T132148373_000011.json": {
+      "records": 362,
+      "outside_z": 0,
+      "evaluated": 362,
+      "off": 362,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260901T142101013_000013.json": {
+      "records": 372,
+      "outside_z": 0,
+      "evaluated": 372,
+      "off": 372,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260923T173510189_000015.json": {
+      "records": 169,
+      "outside_z": 147,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260923T180418957_000016.json": {
+      "records": 177,
+      "outside_z": 155,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T162826995_000017.json": {
+      "records": 61,
+      "outside_z": 0,
+      "evaluated": 61,
+      "off": 61,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T164214575_000018.json": {
+      "records": 139,
+      "outside_z": 117,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T165744303_000019.json": {
+      "records": 63,
+      "outside_z": 63,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T171637323_000021.json": {
+      "records": 230,
+      "outside_z": 230,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T171637323_000022.json": {
+      "records": 62,
+      "outside_z": 62,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T104050414_000023.json": {
+      "records": 116,
+      "outside_z": 116,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T104330336_000024.json": {
+      "records": 170,
+      "outside_z": 148,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T105336339_000025.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T105707680_000026.json": {
+      "records": 95,
+      "outside_z": 95,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T110330833_000027.json": {
+      "records": 167,
+      "outside_z": 145,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T172947429_000029.json": {
+      "records": 177,
+      "outside_z": 177,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T181251358_000030.json": {
+      "records": 343,
+      "outside_z": 343,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T181251358_000031.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T162300637_000033.json": {
+      "records": 298,
+      "outside_z": 298,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T171014367_000034.json": {
+      "records": 52,
+      "outside_z": 36,
+      "evaluated": 16,
+      "off": 16,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T172347931_000035.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T180543008_000038.json": {
+      "records": 35,
+      "outside_z": 35,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T180728527_000039.json": {
+      "records": 20,
+      "outside_z": 20,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T103826340_000040.json": {
+      "records": 176,
+      "outside_z": 154,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T104237390_000041.json": {
+      "records": 115,
+      "outside_z": 115,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T110502312_000042.json": {
+      "records": 352,
+      "outside_z": 288,
+      "evaluated": 64,
+      "off": 64,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T112114260_000043.json": {
+      "records": 39,
+      "outside_z": 0,
+      "evaluated": 39,
+      "off": 39,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T132938878_000045.json": {
+      "records": 37,
+      "outside_z": 37,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T133246051_000046.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T133535557_000047.json": {
+      "records": 25,
+      "outside_z": 25,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T135035934_000048.json": {
+      "records": 110,
+      "outside_z": 88,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T140224878_000049.json": {
+      "records": 150,
+      "outside_z": 150,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T141443443_000050.json": {
+      "records": 165,
+      "outside_z": 142,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T142626898_000051.json": {
+      "records": 33,
+      "outside_z": 33,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T152714932_000052.json": {
+      "records": 34,
+      "outside_z": 34,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T154420428_000053.json": {
+      "records": 22,
+      "outside_z": 22,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T154755059_000054.json": {
+      "records": 112,
+      "outside_z": 91,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T181520615_000056.json": {
+      "records": 15,
+      "outside_z": 15,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T181520615_000057.json": {
+      "records": 5,
+      "outside_z": 5,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T142945660_000058.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145103619_000059.json": {
+      "records": 21,
+      "outside_z": 21,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145249162_000060.json": {
+      "records": 28,
+      "outside_z": 28,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145444243_000061.json": {
+      "records": 17,
+      "outside_z": 17,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145612415_000062.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145851782_000063.json": {
+      "records": 17,
+      "outside_z": 17,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T151918660_000064.json": {
+      "records": 16,
+      "outside_z": 16,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T153643874_000066.json": {
+      "records": 151,
+      "outside_z": 129,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T193623205_000068.json": {
+      "records": 170,
+      "outside_z": 148,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T193623205_000069.json": {
+      "records": 195,
+      "outside_z": 195,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T202714166_000070.json": {
+      "records": 106,
+      "outside_z": 106,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261027T135600344_000071.json": {
+      "records": 137,
+      "outside_z": 126,
+      "evaluated": 11,
+      "off": 11,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261027T143238982_000073.json": {
+      "records": 108,
+      "outside_z": 108,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T134559704_000076.json": {
+      "records": 62,
+      "outside_z": 12,
+      "evaluated": 50,
+      "off": 50,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T135907675_000077.json": {
+      "records": 178,
+      "outside_z": 178,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T141239617_000078.json": {
+      "records": 139,
+      "outside_z": 116,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T144930674_000079.json": {
+      "records": 228,
+      "outside_z": 228,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T151603119_000080.json": {
+      "records": 272,
+      "outside_z": 17,
+      "evaluated": 255,
+      "off": 255,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T152652481_000081.json": {
+      "records": 174,
+      "outside_z": 152,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T160629758_000082.json": {
+      "records": 182,
+      "outside_z": 182,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T222924914_000021.json": {
+      "records": 118,
+      "outside_z": 95,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T233725076_000022.json": {
+      "records": 56,
+      "outside_z": 0,
+      "evaluated": 56,
+      "off": 56,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260821T032200792_000026.json": {
+      "records": 181,
+      "outside_z": 159,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260821T164641854_000031.json": {
+      "records": 145,
+      "outside_z": 124,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T031655516_000055.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T032335476_000056.json": {
+      "records": 367,
+      "outside_z": 367,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T164832186_000062.json": {
+      "records": 35,
+      "outside_z": 35,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T193333844_000065.json": {
+      "records": 198,
+      "outside_z": 198,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260824T164423720_000066.json": {
+      "records": 4,
+      "outside_z": 4,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260824T193809246_000073.json": {
+      "records": 174,
+      "outside_z": 153,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T202755960_000079.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203105897_000080.json": {
+      "records": 8,
+      "outside_z": 8,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203259512_000081.json": {
+      "records": 6,
+      "outside_z": 6,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203519534_000082.json": {
+      "records": 10,
+      "outside_z": 10,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203706586_000083.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T204209853_000084.json": {
+      "records": 8,
+      "outside_z": 8,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T204610173_000085.json": {
+      "records": 94,
+      "outside_z": 94,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T205717634_000088.json": {
+      "records": 29,
+      "outside_z": 29,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210248704_000089.json": {
+      "records": 22,
+      "outside_z": 22,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210601020_000090.json": {
+      "records": 29,
+      "outside_z": 22,
+      "evaluated": 7,
+      "off": 7,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210734897_000091.json": {
+      "records": 5,
+      "outside_z": 5,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T211854651_000094.json": {
+      "records": 26,
+      "outside_z": 8,
+      "evaluated": 18,
+      "off": 18,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212056579_000095.json": {
+      "records": 19,
+      "outside_z": 19,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212716727_000097.json": {
+      "records": 27,
+      "outside_z": 0,
+      "evaluated": 27,
+      "off": 27,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T194802921_000102.json": {
+      "records": 222,
+      "outside_z": 222,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T200142954_000103.json": {
+      "records": 305,
+      "outside_z": 305,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T222901140_000105.json": {
+      "records": 364,
+      "outside_z": 364,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T222901140_000106.json": {
+      "records": 327,
+      "outside_z": 327,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T231201285_000107.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261009T100840116_000001.json": {
+      "records": 34,
+      "outside_z": 34,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T050846234_000002.json": {
+      "records": 10,
+      "outside_z": 10,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T052354517_000003.json": {
+      "records": 33,
+      "outside_z": 11,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T060702388_000004.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T072842175_000006.json": {
+      "records": 160,
+      "outside_z": 23,
+      "evaluated": 137,
+      "off": 137,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T080610223_000008.json": {
+      "records": 114,
+      "outside_z": 114,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T082923030_000009.json": {
+      "records": 165,
+      "outside_z": 144,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T085409386_000010.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T094048959_000011.json": {
+      "records": 150,
+      "outside_z": 128,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T100347204_000012.json": {
+      "records": 364,
+      "outside_z": 364,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T053536230_000013.json": {
+      "records": 106,
+      "outside_z": 85,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T055156369_000014.json": {
+      "records": 116,
+      "outside_z": 116,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T060711857_000015.json": {
+      "records": 164,
+      "outside_z": 142,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T062111148_000016.json": {
+      "records": 89,
+      "outside_z": 89,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T070107500_000017.json": {
+      "records": 160,
+      "outside_z": 140,
+      "evaluated": 20,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T072249252_000018.json": {
+      "records": 28,
+      "outside_z": 28,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T072800334_000019.json": {
+      "records": 27,
+      "outside_z": 27,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T074017953_000020.json": {
+      "records": 174,
+      "outside_z": 152,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T080333587_000021.json": {
+      "records": 46,
+      "outside_z": 46,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T082929647_000023.json": {
+      "records": 144,
+      "outside_z": 144,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T090421254_000024.json": {
+      "records": 93,
+      "outside_z": 71,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T092358148_000025.json": {
+      "records": 9,
+      "outside_z": 9,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T094642960_000026.json": {
+      "records": 46,
+      "outside_z": 0,
+      "evaluated": 46,
+      "off": 46,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T095553471_000027.json": {
+      "records": 56,
+      "outside_z": 35,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T051024766_000028.json": {
+      "records": 81,
+      "outside_z": 81,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T052523142_000029.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T053045556_000030.json": {
+      "records": 54,
+      "outside_z": 54,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T053827877_000031.json": {
+      "records": 37,
+      "outside_z": 37,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T054454708_000032.json": {
+      "records": 49,
+      "outside_z": 49,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T060251289_000034.json": {
+      "records": 27,
+      "outside_z": 27,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T070715152_000035.json": {
+      "records": 71,
+      "outside_z": 71,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T071541855_000036.json": {
+      "records": 171,
+      "outside_z": 149,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T081359359_000038.json": {
+      "records": 54,
+      "outside_z": 54,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T083840104_000039.json": {
+      "records": 60,
+      "outside_z": 38,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T085023944_000040.json": {
+      "records": 50,
+      "outside_z": 50,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T090229736_000042.json": {
+      "records": 167,
+      "outside_z": 145,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T091006643_000043.json": {
+      "records": 134,
+      "outside_z": 112,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T094820592_000045.json": {
+      "records": 132,
+      "outside_z": 110,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T051629710_000047.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T064229132_000048.json": {
+      "records": 146,
+      "outside_z": 125,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T065431729_000049.json": {
+      "records": 157,
+      "outside_z": 135,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T070224501_000050.json": {
+      "records": 65,
+      "outside_z": 65,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T074932873_000054.json": {
+      "records": 129,
+      "outside_z": 107,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T081825174_000055.json": {
+      "records": 142,
+      "outside_z": 119,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T083225608_000056.json": {
+      "records": 359,
+      "outside_z": 0,
+      "evaluated": 359,
+      "off": 359,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T085630589_000057.json": {
+      "records": 271,
+      "outside_z": 266,
+      "evaluated": 5,
+      "off": 5,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T091715075_000058.json": {
+      "records": 243,
+      "outside_z": 0,
+      "evaluated": 243,
+      "off": 243,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092210781_000059.json": {
+      "records": 40,
+      "outside_z": 40,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092444102_000060.json": {
+      "records": 75,
+      "outside_z": 0,
+      "evaluated": 75,
+      "off": 75,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T051543584_000062.json": {
+      "records": 142,
+      "outside_z": 119,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T060947844_000063.json": {
+      "records": 153,
+      "outside_z": 131,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T064537639_000064.json": {
+      "records": 142,
+      "outside_z": 34,
+      "evaluated": 108,
+      "off": 108,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T070813200_000065.json": {
+      "records": 206,
+      "outside_z": 170,
+      "evaluated": 36,
+      "off": 36,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T072318360_000066.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T073118915_000067.json": {
+      "records": 162,
+      "outside_z": 162,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T075741451_000069.json": {
+      "records": 357,
+      "outside_z": 357,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T100557808_000072.json": {
+      "records": 72,
+      "outside_z": 72,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T052444952_000074.json": {
+      "records": 62,
+      "outside_z": 40,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T054115492_000075.json": {
+      "records": 17,
+      "outside_z": 0,
+      "evaluated": 17,
+      "off": 17,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T054615141_000076.json": {
+      "records": 33,
+      "outside_z": 25,
+      "evaluated": 8,
+      "off": 8,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T071250251_000078.json": {
+      "records": 30,
+      "outside_z": 30,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T072249003_000079.json": {
+      "records": 93,
+      "outside_z": 71,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T073444282_000080.json": {
+      "records": 222,
+      "outside_z": 0,
+      "evaluated": 222,
+      "off": 222,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T074716909_000081.json": {
+      "records": 77,
+      "outside_z": 55,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T090313830_000084.json": {
+      "records": 74,
+      "outside_z": 52,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T091818346_000085.json": {
+      "records": 32,
+      "outside_z": 10,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T092602793_000086.json": {
+      "records": 90,
+      "outside_z": 68,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T051705616_000089.json": {
+      "records": 132,
+      "outside_z": 110,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T054929715_000090.json": {
+      "records": 169,
+      "outside_z": 147,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T060604707_000091.json": {
+      "records": 313,
+      "outside_z": 313,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T063537793_000092.json": {
+      "records": 40,
+      "outside_z": 40,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T070956708_000095.json": {
+      "records": 97,
+      "outside_z": 75,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T071743443_000096.json": {
+      "records": 104,
+      "outside_z": 82,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T074957224_000098.json": {
+      "records": 75,
+      "outside_z": 54,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T081306560_000101.json": {
+      "records": 41,
+      "outside_z": 20,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T083954894_000102.json": {
+      "records": 87,
+      "outside_z": 65,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T112237109_000104.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     }
+    },
+    "ii": {
+     "dj_20260810T113807458_000001.json": {
+      "records": 376,
+      "outside_z": 376,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T130246774_000002.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T143258026_000003.json": {
+      "records": 52,
+      "outside_z": 52,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T144059833_000004.json": {
+      "records": 232,
+      "outside_z": 232,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T173331897_000005.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T180232302_000006.json": {
+      "records": 174,
+      "outside_z": 153,
+      "evaluated": 21,
+      "off": 5,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260810T205839715_000007.json": {
+      "records": 372,
+      "outside_z": 0,
+      "evaluated": 372,
+      "off": 46,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260828T133213319_000008.json": {
+      "records": 362,
+      "outside_z": 362,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260901T132148373_000011.json": {
+      "records": 362,
+      "outside_z": 0,
+      "evaluated": 362,
+      "off": 171,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260901T142101013_000013.json": {
+      "records": 372,
+      "outside_z": 0,
+      "evaluated": 372,
+      "off": 301,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260923T173510189_000015.json": {
+      "records": 169,
+      "outside_z": 147,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20260923T180418957_000016.json": {
+      "records": 177,
+      "outside_z": 155,
+      "evaluated": 22,
+      "off": 11,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T162826995_000017.json": {
+      "records": 61,
+      "outside_z": 0,
+      "evaluated": 61,
+      "off": 48,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T164214575_000018.json": {
+      "records": 139,
+      "outside_z": 117,
+      "evaluated": 22,
+      "off": 9,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T165744303_000019.json": {
+      "records": 63,
+      "outside_z": 63,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T171637323_000021.json": {
+      "records": 230,
+      "outside_z": 230,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261019T171637323_000022.json": {
+      "records": 62,
+      "outside_z": 62,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T104050414_000023.json": {
+      "records": 116,
+      "outside_z": 116,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T104330336_000024.json": {
+      "records": 170,
+      "outside_z": 148,
+      "evaluated": 22,
+      "off": 18,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T105336339_000025.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T105707680_000026.json": {
+      "records": 95,
+      "outside_z": 95,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T110330833_000027.json": {
+      "records": 167,
+      "outside_z": 145,
+      "evaluated": 22,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T172947429_000029.json": {
+      "records": 177,
+      "outside_z": 177,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T181251358_000030.json": {
+      "records": 343,
+      "outside_z": 343,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261020T181251358_000031.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T162300637_000033.json": {
+      "records": 298,
+      "outside_z": 298,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T171014367_000034.json": {
+      "records": 52,
+      "outside_z": 36,
+      "evaluated": 16,
+      "off": 12,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T172347931_000035.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T180543008_000038.json": {
+      "records": 35,
+      "outside_z": 35,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T180728527_000039.json": {
+      "records": 20,
+      "outside_z": 20,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T103826340_000040.json": {
+      "records": 176,
+      "outside_z": 154,
+      "evaluated": 22,
+      "off": 15,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T104237390_000041.json": {
+      "records": 115,
+      "outside_z": 115,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T110502312_000042.json": {
+      "records": 352,
+      "outside_z": 288,
+      "evaluated": 64,
+      "off": 64,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T112114260_000043.json": {
+      "records": 39,
+      "outside_z": 0,
+      "evaluated": 39,
+      "off": 39,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T132938878_000045.json": {
+      "records": 37,
+      "outside_z": 37,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T133246051_000046.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T133535557_000047.json": {
+      "records": 25,
+      "outside_z": 25,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T135035934_000048.json": {
+      "records": 110,
+      "outside_z": 88,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T140224878_000049.json": {
+      "records": 150,
+      "outside_z": 150,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T141443443_000050.json": {
+      "records": 165,
+      "outside_z": 142,
+      "evaluated": 23,
+      "off": 23,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T142626898_000051.json": {
+      "records": 33,
+      "outside_z": 33,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T152714932_000052.json": {
+      "records": 34,
+      "outside_z": 34,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T154420428_000053.json": {
+      "records": 22,
+      "outside_z": 22,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T154755059_000054.json": {
+      "records": 112,
+      "outside_z": 91,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T181520615_000056.json": {
+      "records": 15,
+      "outside_z": 15,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T181520615_000057.json": {
+      "records": 5,
+      "outside_z": 5,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T142945660_000058.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145103619_000059.json": {
+      "records": 21,
+      "outside_z": 21,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145249162_000060.json": {
+      "records": 28,
+      "outside_z": 28,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145444243_000061.json": {
+      "records": 17,
+      "outside_z": 17,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145612415_000062.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T145851782_000063.json": {
+      "records": 17,
+      "outside_z": 17,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T151918660_000064.json": {
+      "records": 16,
+      "outside_z": 16,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T153643874_000066.json": {
+      "records": 151,
+      "outside_z": 129,
+      "evaluated": 22,
+      "off": 7,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T193623205_000068.json": {
+      "records": 170,
+      "outside_z": 148,
+      "evaluated": 22,
+      "off": 5,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T193623205_000069.json": {
+      "records": 195,
+      "outside_z": 195,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261026T202714166_000070.json": {
+      "records": 106,
+      "outside_z": 106,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261027T135600344_000071.json": {
+      "records": 137,
+      "outside_z": 126,
+      "evaluated": 11,
+      "off": 3,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261027T143238982_000073.json": {
+      "records": 108,
+      "outside_z": 108,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T134559704_000076.json": {
+      "records": 62,
+      "outside_z": 12,
+      "evaluated": 50,
+      "off": 10,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T135907675_000077.json": {
+      "records": 178,
+      "outside_z": 178,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T141239617_000078.json": {
+      "records": 139,
+      "outside_z": 116,
+      "evaluated": 23,
+      "off": 13,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T144930674_000079.json": {
+      "records": 228,
+      "outside_z": 228,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T151603119_000080.json": {
+      "records": 272,
+      "outside_z": 17,
+      "evaluated": 255,
+      "off": 60,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T152652481_000081.json": {
+      "records": 174,
+      "outside_z": 152,
+      "evaluated": 22,
+      "off": 12,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261030T160629758_000082.json": {
+      "records": 182,
+      "outside_z": 182,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T222924914_000021.json": {
+      "records": 118,
+      "outside_z": 95,
+      "evaluated": 23,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T233725076_000022.json": {
+      "records": 56,
+      "outside_z": 0,
+      "evaluated": 56,
+      "off": 41,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260821T032200792_000026.json": {
+      "records": 181,
+      "outside_z": 159,
+      "evaluated": 22,
+      "off": 18,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260821T164641854_000031.json": {
+      "records": 145,
+      "outside_z": 124,
+      "evaluated": 21,
+      "off": 19,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T031655516_000055.json": {
+      "records": 24,
+      "outside_z": 24,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T032335476_000056.json": {
+      "records": 367,
+      "outside_z": 367,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T164832186_000062.json": {
+      "records": 35,
+      "outside_z": 35,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260822T193333844_000065.json": {
+      "records": 198,
+      "outside_z": 198,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260824T164423720_000066.json": {
+      "records": 4,
+      "outside_z": 4,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260824T193809246_000073.json": {
+      "records": 174,
+      "outside_z": 153,
+      "evaluated": 21,
+      "off": 13,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T202755960_000079.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203105897_000080.json": {
+      "records": 8,
+      "outside_z": 8,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203259512_000081.json": {
+      "records": 6,
+      "outside_z": 6,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203519534_000082.json": {
+      "records": 10,
+      "outside_z": 10,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T203706586_000083.json": {
+      "records": 31,
+      "outside_z": 31,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T204209853_000084.json": {
+      "records": 8,
+      "outside_z": 8,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T204610173_000085.json": {
+      "records": 94,
+      "outside_z": 94,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T205717634_000088.json": {
+      "records": 29,
+      "outside_z": 29,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210248704_000089.json": {
+      "records": 22,
+      "outside_z": 22,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210601020_000090.json": {
+      "records": 29,
+      "outside_z": 22,
+      "evaluated": 7,
+      "off": 7,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T210734897_000091.json": {
+      "records": 5,
+      "outside_z": 5,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T211854651_000094.json": {
+      "records": 26,
+      "outside_z": 8,
+      "evaluated": 18,
+      "off": 18,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212056579_000095.json": {
+      "records": 19,
+      "outside_z": 19,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212716727_000097.json": {
+      "records": 27,
+      "outside_z": 0,
+      "evaluated": 27,
+      "off": 27,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T194802921_000102.json": {
+      "records": 222,
+      "outside_z": 222,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T200142954_000103.json": {
+      "records": 305,
+      "outside_z": 305,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T222901140_000105.json": {
+      "records": 364,
+      "outside_z": 364,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T222901140_000106.json": {
+      "records": 327,
+      "outside_z": 327,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T231201285_000107.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261009T100840116_000001.json": {
+      "records": 34,
+      "outside_z": 34,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T050846234_000002.json": {
+      "records": 10,
+      "outside_z": 10,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T052354517_000003.json": {
+      "records": 33,
+      "outside_z": 11,
+      "evaluated": 22,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T060702388_000004.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T072842175_000006.json": {
+      "records": 160,
+      "outside_z": 23,
+      "evaluated": 137,
+      "off": 83,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T080610223_000008.json": {
+      "records": 114,
+      "outside_z": 114,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T082923030_000009.json": {
+      "records": 165,
+      "outside_z": 144,
+      "evaluated": 21,
+      "off": 16,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T085409386_000010.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T094048959_000011.json": {
+      "records": 150,
+      "outside_z": 128,
+      "evaluated": 22,
+      "off": 13,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T100347204_000012.json": {
+      "records": 364,
+      "outside_z": 364,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T053536230_000013.json": {
+      "records": 106,
+      "outside_z": 85,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T055156369_000014.json": {
+      "records": 116,
+      "outside_z": 116,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T060711857_000015.json": {
+      "records": 164,
+      "outside_z": 142,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T062111148_000016.json": {
+      "records": 89,
+      "outside_z": 89,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T070107500_000017.json": {
+      "records": 160,
+      "outside_z": 140,
+      "evaluated": 20,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T072249252_000018.json": {
+      "records": 28,
+      "outside_z": 28,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T072800334_000019.json": {
+      "records": 27,
+      "outside_z": 27,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T074017953_000020.json": {
+      "records": 174,
+      "outside_z": 152,
+      "evaluated": 22,
+      "off": 13,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T080333587_000021.json": {
+      "records": 46,
+      "outside_z": 46,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T082929647_000023.json": {
+      "records": 144,
+      "outside_z": 144,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T090421254_000024.json": {
+      "records": 93,
+      "outside_z": 71,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T092358148_000025.json": {
+      "records": 9,
+      "outside_z": 9,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T094642960_000026.json": {
+      "records": 46,
+      "outside_z": 0,
+      "evaluated": 46,
+      "off": 46,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T095553471_000027.json": {
+      "records": 56,
+      "outside_z": 35,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T051024766_000028.json": {
+      "records": 81,
+      "outside_z": 81,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T052523142_000029.json": {
+      "records": 68,
+      "outside_z": 68,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T053045556_000030.json": {
+      "records": 54,
+      "outside_z": 54,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T053827877_000031.json": {
+      "records": 37,
+      "outside_z": 37,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T054454708_000032.json": {
+      "records": 49,
+      "outside_z": 49,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T060251289_000034.json": {
+      "records": 27,
+      "outside_z": 27,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T070715152_000035.json": {
+      "records": 71,
+      "outside_z": 71,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T071541855_000036.json": {
+      "records": 171,
+      "outside_z": 149,
+      "evaluated": 22,
+      "off": 5,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T081359359_000038.json": {
+      "records": 54,
+      "outside_z": 54,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T083840104_000039.json": {
+      "records": 60,
+      "outside_z": 38,
+      "evaluated": 22,
+      "off": 12,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T085023944_000040.json": {
+      "records": 50,
+      "outside_z": 50,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T090229736_000042.json": {
+      "records": 167,
+      "outside_z": 145,
+      "evaluated": 22,
+      "off": 9,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T091006643_000043.json": {
+      "records": 134,
+      "outside_z": 112,
+      "evaluated": 22,
+      "off": 6,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T094820592_000045.json": {
+      "records": 132,
+      "outside_z": 110,
+      "evaluated": 22,
+      "off": 9,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T051629710_000047.json": {
+      "records": 369,
+      "outside_z": 369,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T064229132_000048.json": {
+      "records": 146,
+      "outside_z": 125,
+      "evaluated": 21,
+      "off": 4,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T065431729_000049.json": {
+      "records": 157,
+      "outside_z": 135,
+      "evaluated": 22,
+      "off": 10,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T070224501_000050.json": {
+      "records": 65,
+      "outside_z": 65,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T074932873_000054.json": {
+      "records": 129,
+      "outside_z": 107,
+      "evaluated": 22,
+      "off": 10,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T081825174_000055.json": {
+      "records": 142,
+      "outside_z": 119,
+      "evaluated": 23,
+      "off": 10,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T083225608_000056.json": {
+      "records": 359,
+      "outside_z": 0,
+      "evaluated": 359,
+      "off": 64,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T085630589_000057.json": {
+      "records": 271,
+      "outside_z": 266,
+      "evaluated": 5,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T091715075_000058.json": {
+      "records": 243,
+      "outside_z": 0,
+      "evaluated": 243,
+      "off": 54,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092210781_000059.json": {
+      "records": 40,
+      "outside_z": 40,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092444102_000060.json": {
+      "records": 75,
+      "outside_z": 0,
+      "evaluated": 75,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T051543584_000062.json": {
+      "records": 142,
+      "outside_z": 119,
+      "evaluated": 23,
+      "off": 14,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T060947844_000063.json": {
+      "records": 153,
+      "outside_z": 131,
+      "evaluated": 22,
+      "off": 4,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T064537639_000064.json": {
+      "records": 142,
+      "outside_z": 34,
+      "evaluated": 108,
+      "off": 105,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T070813200_000065.json": {
+      "records": 206,
+      "outside_z": 170,
+      "evaluated": 36,
+      "off": 36,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T072318360_000066.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T073118915_000067.json": {
+      "records": 162,
+      "outside_z": 162,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T075741451_000069.json": {
+      "records": 357,
+      "outside_z": 357,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T100557808_000072.json": {
+      "records": 72,
+      "outside_z": 72,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T052444952_000074.json": {
+      "records": 62,
+      "outside_z": 40,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T054115492_000075.json": {
+      "records": 17,
+      "outside_z": 0,
+      "evaluated": 17,
+      "off": 17,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T054615141_000076.json": {
+      "records": 33,
+      "outside_z": 25,
+      "evaluated": 8,
+      "off": 8,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T071250251_000078.json": {
+      "records": 30,
+      "outside_z": 30,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T072249003_000079.json": {
+      "records": 93,
+      "outside_z": 71,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T073444282_000080.json": {
+      "records": 222,
+      "outside_z": 0,
+      "evaluated": 222,
+      "off": 222,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T074716909_000081.json": {
+      "records": 77,
+      "outside_z": 55,
+      "evaluated": 22,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T090313830_000084.json": {
+      "records": 74,
+      "outside_z": 52,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T091818346_000085.json": {
+      "records": 32,
+      "outside_z": 10,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261019T092602793_000086.json": {
+      "records": 90,
+      "outside_z": 68,
+      "evaluated": 22,
+      "off": 6,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T051705616_000089.json": {
+      "records": 132,
+      "outside_z": 110,
+      "evaluated": 22,
+      "off": 5,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T054929715_000090.json": {
+      "records": 169,
+      "outside_z": 147,
+      "evaluated": 22,
+      "off": 9,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T060604707_000091.json": {
+      "records": 313,
+      "outside_z": 313,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T063537793_000092.json": {
+      "records": 40,
+      "outside_z": 40,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T070956708_000095.json": {
+      "records": 97,
+      "outside_z": 75,
+      "evaluated": 22,
+      "off": 18,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T071743443_000096.json": {
+      "records": 104,
+      "outside_z": 82,
+      "evaluated": 22,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T074957224_000098.json": {
+      "records": 75,
+      "outside_z": 54,
+      "evaluated": 21,
+      "off": 20,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T081306560_000101.json": {
+      "records": 41,
+      "outside_z": 20,
+      "evaluated": 21,
+      "off": 3,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T083954894_000102.json": {
+      "records": 87,
+      "outside_z": 65,
+      "evaluated": 22,
+      "off": 10,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T112237109_000104.json": {
+      "records": 86,
+      "outside_z": 86,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     }
+    }
+   },
+   "team_whole_scroll": {
+    "MSEM6_s1": {
+     "evaluated": 20930,
+     "n_fibers": 172,
+     "correct_fraction": 0.9443860487338748,
+     "equal_fiber_off_rate": 0.10866405809690699,
+     "legacy_median_centred": 0.8435260391782131
+    },
+    "MSEM6_s2": {
+     "evaluated": 20930,
+     "n_fibers": 172,
+     "correct_fraction": 0.9440516005733397,
+     "equal_fiber_off_rate": 0.10861358101531123,
+     "legacy_median_centred": 0.8442427138079311
+    },
+    "ref81_s1": {
+     "evaluated": 20930,
+     "n_fibers": 172,
+     "correct_fraction": 0.9733874820831343,
+     "equal_fiber_off_rate": 0.04003738040666429,
+     "legacy_median_centred": 0.8546583850931677
+    },
+    "refM6_s1": {
+     "evaluated": 20930,
+     "n_fibers": 172,
+     "correct_fraction": 0.9703774486383182,
+     "equal_fiber_off_rate": 0.04156476025051914,
+     "legacy_median_centred": 0.8523172479694219
+    },
+    "refM8_s1": {
+     "evaluated": 20930,
+     "n_fibers": 172,
+     "correct_fraction": 0.9706641184902054,
+     "equal_fiber_off_rate": 0.0370928670224951,
+     "legacy_median_centred": 0.8512661251791687
+    }
+   }
+  },
+  "anchors_held": {
+   "records_file": "$POD/team/anchors/anchors_held_records.json",
+   "records_sha256": "b57ca4a8a623c8a069c4a9ef77371ba1ba922cbab8245ff0f19c652d59634915",
+   "records": 3522,
+   "in_range": 574,
+   "fibres_in_range": 11,
+   "i": {
+    "correct_fraction": 0.0,
+    "equal_fiber_off_rate": 1.0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "ii": {
+    "k": -9,
+    "correct_fraction": 0.40418118466898956,
+    "equal_fiber_off_rate": 0.6086075159831591,
+    "best_k_of_this_set_alone": -10
+   },
+   "iii": {
+    "legacy_median_centred": 0.5522648083623694
+   },
+   "wholly_inside": {
+    "fibres": [
+     "dj_20260901T161301263_000014.json"
+    ],
+    "ours_i": {
+     "fibres": 1,
+     "evaluated": 371,
+     "off": 371,
+     "correct_fraction": 0.0,
+     "equal_fiber_off_rate": 1.0
+    },
+    "ours_ii": {
+     "fibres": 1,
+     "evaluated": 371,
+     "off": 224,
+     "correct_fraction": 0.39622641509433965,
+     "equal_fiber_off_rate": 0.6037735849056604
+    },
+    "ours_iii": 0.6307277628032345,
+    "team": {
+     "MSEM6_s1": {
+      "fibres": 1,
+      "evaluated": 371,
+      "off": 28,
+      "correct_fraction": 0.9245283018867925,
+      "equal_fiber_off_rate": 0.07547169811320754,
+      "same_records": true
+     },
+     "MSEM6_s2": {
+      "fibres": 1,
+      "evaluated": 371,
+      "off": 31,
+      "correct_fraction": 0.9164420485175202,
+      "equal_fiber_off_rate": 0.08355795148247978,
+      "same_records": true
+     },
+     "ref81_s1": {
+      "fibres": 1,
+      "evaluated": 371,
+      "off": 32,
+      "correct_fraction": 0.9137466307277629,
+      "equal_fiber_off_rate": 0.0862533692722372,
+      "same_records": true
+     },
+     "refM6_s1": {
+      "fibres": 1,
+      "evaluated": 371,
+      "off": 36,
+      "correct_fraction": 0.9029649595687331,
+      "equal_fiber_off_rate": 0.09703504043126684,
+      "same_records": true
+     },
+     "refM8_s1": {
+      "fibres": 1,
+      "evaluated": 371,
+      "off": 33,
+      "correct_fraction": 0.9110512129380054,
+      "equal_fiber_off_rate": 0.0889487870619946,
+      "same_records": true
+     }
+    }
+   },
+   "per_fibre": {
+    "i": {
+     "dj_20260901T161301263_000014.json": {
+      "records": 371,
+      "outside_z": 0,
+      "evaluated": 371,
+      "off": 371,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T161111211_000032.json": {
+      "records": 196,
+      "outside_z": 196,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T172922352_000036.json": {
+      "records": 354,
+      "outside_z": 354,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T112602488_000044.json": {
+      "records": 71,
+      "outside_z": 63,
+      "evaluated": 8,
+      "off": 8,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T151152927_000020.json": {
+      "records": 157,
+      "outside_z": 157,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T211547317_000093.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212252875_000096.json": {
+      "records": 45,
+      "outside_z": 24,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T182355177_000101.json": {
+      "records": 133,
+      "outside_z": 111,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T064223338_000005.json": {
+      "records": 152,
+      "outside_z": 131,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T082112091_000022.json": {
+      "records": 20,
+      "outside_z": 20,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T055552490_000033.json": {
+      "records": 21,
+      "outside_z": 21,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T074939731_000037.json": {
+      "records": 108,
+      "outside_z": 108,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T091434689_000044.json": {
+      "records": 260,
+      "outside_z": 260,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T095124662_000046.json": {
+      "records": 159,
+      "outside_z": 137,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T071645041_000052.json": {
+      "records": 148,
+      "outside_z": 126,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092618871_000061.json": {
+      "records": 271,
+      "outside_z": 271,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T073323561_000068.json": {
+      "records": 173,
+      "outside_z": 173,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T084726310_000070.json": {
+      "records": 311,
+      "outside_z": 311,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T092817272_000071.json": {
+      "records": 178,
+      "outside_z": 156,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T065435715_000093.json": {
+      "records": 168,
+      "outside_z": 146,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T070106089_000094.json": {
+      "records": 82,
+      "outside_z": 60,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T094920047_000103.json": {
+      "records": 102,
+      "outside_z": 81,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     }
+    },
+    "ii": {
+     "dj_20260901T161301263_000014.json": {
+      "records": 371,
+      "outside_z": 0,
+      "evaluated": 371,
+      "off": 224,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T161111211_000032.json": {
+      "records": 196,
+      "outside_z": 196,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261021T172922352_000036.json": {
+      "records": 354,
+      "outside_z": 354,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "dj_20261022T112602488_000044.json": {
+      "records": 71,
+      "outside_z": 63,
+      "evaluated": 8,
+      "off": 8,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20260820T151152927_000020.json": {
+      "records": 157,
+      "outside_z": 157,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T211547317_000093.json": {
+      "records": 42,
+      "outside_z": 42,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261014T212252875_000096.json": {
+      "records": 45,
+      "outside_z": 24,
+      "evaluated": 21,
+      "off": 21,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "kb_20261019T182355177_000101.json": {
+      "records": 133,
+      "outside_z": 111,
+      "evaluated": 22,
+      "off": 17,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261012T064223338_000005.json": {
+      "records": 152,
+      "outside_z": 131,
+      "evaluated": 21,
+      "off": 8,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261013T082112091_000022.json": {
+      "records": 20,
+      "outside_z": 20,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T055552490_000033.json": {
+      "records": 21,
+      "outside_z": 21,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T074939731_000037.json": {
+      "records": 108,
+      "outside_z": 108,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T091434689_000044.json": {
+      "records": 260,
+      "outside_z": 260,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261014T095124662_000046.json": {
+      "records": 159,
+      "outside_z": 137,
+      "evaluated": 22,
+      "off": 22,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T071645041_000052.json": {
+      "records": 148,
+      "outside_z": 126,
+      "evaluated": 22,
+      "off": 7,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261015T092618871_000061.json": {
+      "records": 271,
+      "outside_z": 271,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T073323561_000068.json": {
+      "records": 173,
+      "outside_z": 173,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T084726310_000070.json": {
+      "records": 311,
+      "outside_z": 311,
+      "evaluated": 0,
+      "off": 0,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261016T092817272_000071.json": {
+      "records": 178,
+      "outside_z": 156,
+      "evaluated": 22,
+      "off": 3,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T065435715_000093.json": {
+      "records": 168,
+      "outside_z": 146,
+      "evaluated": 22,
+      "off": 15,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T070106089_000094.json": {
+      "records": 82,
+      "outside_z": 60,
+      "evaluated": 22,
+      "off": 4,
+      "rejected": 0,
+      "nonfinite": 0
+     },
+     "lt_20261020T094920047_000103.json": {
+      "records": 102,
+      "outside_z": 81,
+      "evaluated": 21,
+      "off": 13,
+      "rejected": 0,
+      "nonfinite": 0
+     }
+    }
+   },
+   "team_whole_scroll": {
+    "MSEM6_s1": {
+     "evaluated": 3522,
+     "n_fibers": 22,
+     "correct_fraction": 0.8327654741624078,
+     "equal_fiber_off_rate": 0.23340066060104442,
+     "legacy_median_centred": 0.7024417944349801
+    },
+    "MSEM6_s2": {
+     "evaluated": 3522,
+     "n_fibers": 22,
+     "correct_fraction": 0.8361726291879614,
+     "equal_fiber_off_rate": 0.22741337697034716,
+     "legacy_median_centred": 0.7001703577512777
+    },
+    "ref81_s1": {
+     "evaluated": 3522,
+     "n_fibers": 22,
+     "correct_fraction": 0.8515048268029528,
+     "equal_fiber_off_rate": 0.20157017565950028,
+     "legacy_median_centred": 0.7152186257808063
+    },
+    "refM6_s1": {
+     "evaluated": 3522,
+     "n_fibers": 22,
+     "correct_fraction": 0.8498012492901761,
+     "equal_fiber_off_rate": 0.1982116680599219,
+     "legacy_median_centred": 0.7183418512208972
+    },
+    "refM8_s1": {
+     "evaluated": 3522,
+     "n_fibers": 22,
+     "correct_fraction": 0.854344122657581,
+     "equal_fiber_off_rate": 0.19074694202282919,
+     "legacy_median_centred": 0.7163543441226575
+    }
+   }
+  }
+ }
+}

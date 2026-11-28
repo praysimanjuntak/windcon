@@ -1,0 +1,4 @@
+WM_s1_Vb against the team: 51 lines, 152082 points; correlation per line: median 0.80 (10th-90th 0.70 to 0.87); rms residual 0.354 (the team) and 0.348, of their difference 0.237; same side of a quarter winding 72.2 % (independent: 50.9 %)
+done: $POD/clean/out_scores/residuals/residuals_tracks_kept_vs_team.json
+WM_s1_Vb against WG_s1_Vb: 51 lines, 152088 points; correlation per line: median 0.86 (10th-90th 0.79 to 0.91); rms residual 0.345 (WG_s1_Vb) and 0.349, of their difference 0.193; same side of a quarter winding 77.0 % (independent: 50.8 %)
+done: $POD/clean/out_scores/residuals/residuals_tracks_kept_vs_seed1.json

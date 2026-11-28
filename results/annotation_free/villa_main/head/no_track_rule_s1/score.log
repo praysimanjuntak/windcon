@@ -1,0 +1,6 @@
+== main_in_in_s1: line_windings.py
+{"lines": 51, "points": 152139, "turns": 158.9279851567593, "within_a_quarter": 0.4408665759601417, "within_half": 0.7430113251697461, "distance_median": 0.2900257110595703, "distance_p90": 0.7476856231689454, "steps_over_half_a_winding_per_1000_points": 0.5784184199975023, "line_median_within_a_quarter": 0.4670347515427087, "fit_windings_per_turn_median": 0.9783402730192737, "fit_windings_per_turn_10th_90th": [0.8648375107548592, 1.0675699434234913], "points_over_three_windings_off": 0}
+== main_in_in_s1: anchor_windings.py
+== main_in_in_s1: the team's slice_eval.py
+run                                           z lines     pts  <0.25   <0.5    med    p90  jmp/1k line<.25  off
+s1                                    690-8395     51  152139  44.1%  74.3%   0.29   0.75     0.6    46.7%    0

@@ -1,0 +1,6 @@
+== rays_team_s4: line_windings.py
+{"lines": 51, "points": 152130, "turns": 159.00630955421101, "within_a_quarter": 0.568283704726221, "within_half": 0.8506934858344837, "distance_median": 0.21242904663085938, "distance_p90": 0.5881729125976562, "steps_over_half_a_winding_per_1000_points": 1.2489318346151317, "line_median_within_a_quarter": 0.5744170096021948, "fit_windings_per_turn_median": 0.9508358152405734, "fit_windings_per_turn_10th_90th": [0.8882063590501867, 1.0080646667022586], "points_over_three_windings_off": 9}
+== rays_team_s4: anchor_windings.py
+== rays_team_s4: the team's slice_eval.py
+run                                           z lines     pts  <0.25   <0.5    med    p90  jmp/1k line<.25  off
+s4                                    690-8395     51  152130  56.8%  85.1%   0.21   0.59     1.2    57.4%    9

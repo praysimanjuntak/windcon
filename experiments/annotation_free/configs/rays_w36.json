@@ -1,0 +1,10 @@
+{
+ "dense_spacing_mode": "winding_model",
+ "input_use_gradient_magnitude": false,
+ "input_use_outer_shell": true,
+ "input_use_winding_inference": true,
+ "loss_weight_dense_spacing": 36.0,
+ "loss_weight_dense_spacing_density": 36.0,
+ "loss_weight_shell_outer": 0.0,
+ "shell_min_confidence": 0.0
+}

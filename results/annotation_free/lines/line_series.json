@@ -1,0 +1,201 @@
+{
+ "lines": 51,
+ "scale": 4.0,
+ "pair_dz": 30.0,
+ "sector_degrees": 10.0,
+ "series": {
+  "A": {
+   "lines": 21,
+   "first": 1001,
+   "last": 1021,
+   "z_mean_min_max": [
+    1918.46,
+    3559.14
+   ],
+   "turns_min_max": [
+    -3.051,
+    -3.026
+   ],
+   "radius_min": 705.8,
+   "radius_max": 1434.3,
+   "line_median_radius_min_median_max": [
+    953.4,
+    966.6,
+    991.2
+   ]
+  },
+  "B": {
+   "lines": 30,
+   "first": 1022,
+   "last": 1051,
+   "z_mean_min_max": [
+    2737.68,
+    4378.38
+   ],
+   "turns_min_max": [
+    3.14,
+    3.174
+   ],
+   "radius_min": 691.0,
+   "radius_max": 1385.0,
+   "line_median_radius_min_median_max": [
+    902.3,
+    918.6,
+    997.8
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "A": 1001,
+   "B": 1032,
+   "z_mean_A": 3559.14,
+   "z_mean_B": 3558.53,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 39.22,
+   "radius_A_minus_B_10th_90th": [
+    31.55,
+    86.04
+   ]
+  },
+  {
+   "A": 1002,
+   "B": 1033,
+   "z_mean_A": 3476.98,
+   "z_mean_B": 3476.48,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 37.84,
+   "radius_A_minus_B_10th_90th": [
+    28.06,
+    71.79
+   ]
+  },
+  {
+   "A": 1003,
+   "B": 1035,
+   "z_mean_A": 3394.94,
+   "z_mean_B": 3394.42,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 41.29,
+   "radius_A_minus_B_10th_90th": [
+    30.72,
+    65.9
+   ]
+  },
+  {
+   "A": 1004,
+   "B": 1037,
+   "z_mean_A": 3312.84,
+   "z_mean_B": 3312.39,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 43.1,
+   "radius_A_minus_B_10th_90th": [
+    29.67,
+    63.34
+   ]
+  },
+  {
+   "A": 1005,
+   "B": 1039,
+   "z_mean_A": 3231.0,
+   "z_mean_B": 3230.49,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 40.9,
+   "radius_A_minus_B_10th_90th": [
+    30.64,
+    72.77
+   ]
+  },
+  {
+   "A": 1006,
+   "B": 1041,
+   "z_mean_A": 3148.93,
+   "z_mean_B": 3148.62,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 48.36,
+   "radius_A_minus_B_10th_90th": [
+    32.64,
+    69.94
+   ]
+  },
+  {
+   "A": 1007,
+   "B": 1043,
+   "z_mean_A": 3066.95,
+   "z_mean_B": 3066.79,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 46.3,
+   "radius_A_minus_B_10th_90th": [
+    32.76,
+    75.53
+   ]
+  },
+  {
+   "A": 1008,
+   "B": 1045,
+   "z_mean_A": 2984.89,
+   "z_mean_B": 2984.35,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 42.88,
+   "radius_A_minus_B_10th_90th": [
+    32.17,
+    62.6
+   ]
+  },
+  {
+   "A": 1009,
+   "B": 1047,
+   "z_mean_A": 2902.65,
+   "z_mean_B": 2902.14,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 47.85,
+   "radius_A_minus_B_10th_90th": [
+    38.14,
+    69.44
+   ]
+  },
+  {
+   "A": 1010,
+   "B": 1049,
+   "z_mean_A": 2820.45,
+   "z_mean_B": 2820.04,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 49.27,
+   "radius_A_minus_B_10th_90th": [
+    31.02,
+    67.0
+   ]
+  },
+  {
+   "A": 1011,
+   "B": 1051,
+   "z_mean_A": 2738.14,
+   "z_mean_B": 2737.68,
+   "sectors": 36,
+   "sectors_A_further_out": 36,
+   "radius_A_minus_B_median": 42.42,
+   "radius_A_minus_B_10th_90th": [
+    30.71,
+    60.3
+   ]
+  }
+ ],
+ "pairs_summary": {
+  "pairs": 11,
+  "median_min_max": [
+   37.84,
+   49.27
+  ],
+  "pairs_with_A_further_out_in_every_sector": 11
+ }
+}

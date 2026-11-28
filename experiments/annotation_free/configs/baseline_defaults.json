@@ -1,0 +1,16 @@
+{
+ "dense_spacing_mode": "grad_mag",
+ "input_use_fiber_directions": false,
+ "input_use_fibers": false,
+ "input_use_gradient_magnitude": true,
+ "input_use_normals": true,
+ "input_use_outer_shell": false,
+ "input_use_pcl_absolute": false,
+ "input_use_pcl_drawn_control_points": false,
+ "input_use_pcl_relative": false,
+ "input_use_pcl_same_winding": false,
+ "input_use_tracks": true,
+ "input_use_verified_patches": false,
+ "input_use_winding_inference": false,
+ "optimizer_num_training_steps": 30000
+}

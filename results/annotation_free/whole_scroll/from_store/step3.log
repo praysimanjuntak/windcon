@@ -1,0 +1,25 @@
+2026-11-27 12:51:11 run_step3.sh: start (pid 100375, DRY=1)
+DRY RUN 2026-11-27 12:51:11: fit_two_stage.sh rays_team_s1 (writes nothing)
+  dataset $P/pp_final/store_run/out/store_team_s1/dataset; villa $P/villa
+stage rays_team_s1_Va (10000 steps, z 690-8395, seed 1):
+  mkdir -p $P/pp_final/store_run/out/runs/rays_team_s1_Va; cp $P/pp_final/store_run/out/configs/rays_team_s1_Va.json $P/pp_final/store_run/out/runs/rays_team_s1_Va/overrides.json
+  cd $P/villa/spiral-fitting && FIT_SPIRAL_CONFIG_OVERRIDES="$(cat $P/pp_final/store_run/out/configs/rays_team_s1_Va.json)" FIT_SPIRAL_RUN_DIR=$P/pp_final/store_run/out/runs/rays_team_s1_Va FIT_SPIRAL_SKIP_SAVE_MESH=1 PYTHONUNBUFFERED=1 env --default-signal=INT /usr/bin/time -v .venv/bin/python fit_spiral.py --dataset $P/pp_final/store_run/out/store_team_s1/dataset > $P/pp_final/store_run/out/runs/rays_team_s1_Va/fit.log 2>&1
+  beside it: nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -lms 500 > $P/pp_final/store_run/out/runs/rays_team_s1_Va/gpu_mem.log; then $P/pp_final/store_run/out/runs/rays_team_s1_Va/DONE
+stage rays_team_s1 (25000 steps, z 690-8395, seed 1):
+  once stage 1 has finished: cp $P/pp_final/store_run/out/runs/rays_team_s1_Va/checkpoint_fitted.ckpt $P/pp_final/store_run/out/runs/rays_team_s1/autosave_0.ckpt
+  mkdir -p $P/pp_final/store_run/out/runs/rays_team_s1; cp $P/pp_final/store_run/out/configs/rays_team_s1_Vb.json $P/pp_final/store_run/out/runs/rays_team_s1/overrides.json
+  cd $P/villa/spiral-fitting && FIT_SPIRAL_CONFIG_OVERRIDES="$(cat $P/pp_final/store_run/out/configs/rays_team_s1_Vb.json)" FIT_SPIRAL_RUN_DIR=$P/pp_final/store_run/out/runs/rays_team_s1 FIT_SPIRAL_SKIP_SAVE_MESH=1 FIT_SPIRAL_RESUME_PATH=$P/pp_final/store_run/out/runs/rays_team_s1/autosave_0.ckpt PYTHONUNBUFFERED=1 env --default-signal=INT /usr/bin/time -v .venv/bin/python fit_spiral.py --dataset $P/pp_final/store_run/out/store_team_s1/dataset > $P/pp_final/store_run/out/runs/rays_team_s1/fit.log 2>&1
+  beside it: nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -lms 500 > $P/pp_final/store_run/out/runs/rays_team_s1/gpu_mem.log; then $P/pp_final/store_run/out/runs/rays_team_s1/DONE
+scoring: OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 NUMEXPR_NUM_THREADS=4 nice -n 19 bash -c 'bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/store_run/out/runs/rays_team_s1' > $P/pp_final/store_run/out/runs/rays_team_s1/score.log 2>&1; exit 0 writes $P/pp_final/store_run/out/runs/rays_team_s1/SCORED, another exit a line in $P/pp_final/store_run/out/runs/rays_team_s1/score_failures (0 so far; the third ends the tries)
+then: $P/pp_final/store_run/out/runs/rays_team_s1/FINISHED, unless it exists
+2026-11-27 12:51:11 run_step3.sh: fit_two_stage.sh exit 0
+2026-11-27 12:51:35 run_step3.sh: start (pid 104513)
+2026-11-27 12:51:35 rays_team_s1: rays_team_s1_Va: fresh start
+exit=0 elapsed=5037s peak_gpu_MiB=11422
+2026-11-27 14:15:32 rays_team_s1: rays_team_s1 starts from $P/pp_final/store_run/out/runs/rays_team_s1_Va/checkpoint_fitted.ckpt
+2026-11-27 14:15:32 rays_team_s1: rays_team_s1: resuming from autosave_0.ckpt
+exit=0 elapsed=8228s peak_gpu_MiB=11662
+2026-11-27 16:32:40 rays_team_s1: scoring: bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/store_run/out/runs/rays_team_s1
+2026-11-27 16:32:50 rays_team_s1: scored ($P/pp_final/store_run/out/runs/rays_team_s1/score.log)
+2026-11-27 16:32:50 rays_team_s1: finished: exit=0 elapsed=8228s peak_gpu_MiB=11662
+2026-11-27 16:32:50 run_step3.sh: fit_two_stage.sh exit 0

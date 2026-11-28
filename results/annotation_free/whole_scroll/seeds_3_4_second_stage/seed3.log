@@ -1,0 +1,19 @@
+2026-11-27 13:13:58 run_seed_stage2.sh 3: start (pid 195043, DRY=1)
+DRY RUN 2026-11-27 13:13:58: fit_two_stage.sh rays_team_s3 (writes nothing)
+  dataset $P/pp_final/store_run/out/store_team_s1/dataset; villa $P/villa
+stage rays_team_s3 (25000 steps, z 690-8395, seed 3):
+  cp $P/pp_final/ckpt/recipe_seed3_first_stage.ckpt $P/pp_final/seeds34/out/runs/rays_team_s3/autosave_0.ckpt
+  mkdir -p $P/pp_final/seeds34/out/runs/rays_team_s3; cp $P/pp_final/seeds34/out/configs/rays_team_s3_Vb.json $P/pp_final/seeds34/out/runs/rays_team_s3/overrides.json
+  cd $P/villa/spiral-fitting && FIT_SPIRAL_CONFIG_OVERRIDES="$(cat $P/pp_final/seeds34/out/configs/rays_team_s3_Vb.json)" FIT_SPIRAL_RUN_DIR=$P/pp_final/seeds34/out/runs/rays_team_s3 FIT_SPIRAL_SKIP_SAVE_MESH=1 FIT_SPIRAL_RESUME_PATH=$P/pp_final/seeds34/out/runs/rays_team_s3/autosave_0.ckpt PYTHONUNBUFFERED=1 env --default-signal=INT /usr/bin/time -v .venv/bin/python fit_spiral.py --dataset $P/pp_final/store_run/out/store_team_s1/dataset > $P/pp_final/seeds34/out/runs/rays_team_s3/fit.log 2>&1
+  beside it: nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits -lms 500 > $P/pp_final/seeds34/out/runs/rays_team_s3/gpu_mem.log; then $P/pp_final/seeds34/out/runs/rays_team_s3/DONE
+scoring: OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 NUMEXPR_NUM_THREADS=4 nice -n 19 bash -c 'bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/seeds34/out/runs/rays_team_s3' > $P/pp_final/seeds34/out/runs/rays_team_s3/score.log 2>&1; exit 0 writes $P/pp_final/seeds34/out/runs/rays_team_s3/SCORED, another exit a line in $P/pp_final/seeds34/out/runs/rays_team_s3/score_failures (0 so far; the third ends the tries)
+then: $P/pp_final/seeds34/out/runs/rays_team_s3/FINISHED, unless it exists
+2026-11-27 13:13:58 run_seed_stage2.sh 3: fit_two_stage.sh exit 0
+2026-11-27 16:32:54 run_seed_stage2.sh 3: start (pid 403835)
+2026-11-27 16:32:54 rays_team_s3: rays_team_s3 starts from $P/pp_final/ckpt/recipe_seed3_first_stage.ckpt
+2026-11-27 16:32:54 rays_team_s3: rays_team_s3: resuming from autosave_0.ckpt
+exit=0 elapsed=8230s peak_gpu_MiB=11456
+2026-11-27 18:50:04 rays_team_s3: scoring: bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/seeds34/out/runs/rays_team_s3
+2026-11-27 18:50:15 rays_team_s3: scored ($P/pp_final/seeds34/out/runs/rays_team_s3/score.log)
+2026-11-27 18:50:15 rays_team_s3: finished: exit=0 elapsed=8230s peak_gpu_MiB=11456
+2026-11-27 18:50:15 run_seed_stage2.sh 3: fit_two_stage.sh exit 0

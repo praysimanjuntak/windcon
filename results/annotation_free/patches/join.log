@@ -1,0 +1,110 @@
+{
+ "geometry_rows": 135491,
+ "fits": {
+  "cpu_MSEM6_s1": "eval/satisfied_MSEM6_s1.json",
+  "cpu_WD_s1_Va": "eval/satisfied_WD_s1_Va.json",
+  "cpu_WD_s1_Vb": "eval/satisfied_WD_s1_Vb.json",
+  "cpu_WE_s1_Va": "eval/satisfied_WE_s1_Va.json",
+  "cpu_WSc230": "eval/satisfied_WSc230.json",
+  "cpu_WSc230_Va": "eval/satisfied_WSc230_Va.json",
+  "cpu_WSrel_Va": "eval/satisfied_WSrel_Va.json",
+  "cpu_teamsettings_s1": "eval/satisfied_teamsettings_s1.json",
+  "cpu_WE_s1_Vb": "resid/satisfied_WE_s1_Vb.json",
+  "ours_Va": "mac_run/from_joined/ours_Va.json",
+  "ours_Vb": "mac_run/from_joined/ours_Vb.json",
+  "team_s1": "mac_run/from_joined/team_s1.json",
+  "team_s2": "mac_run/from_joined/team_s2.json",
+  "WE_Va": "mac_run/from_joined/WE_Va.json",
+  "WG_s1_Va": "$ARMS2/WG_s1/Va/satisfied_fitted.json",
+  "WG_s1_Vb": "$ARMS2/WG_s1/Vb/satisfied_fitted.json",
+  "WG_s1_HxVb": "$ARMS2/WG_s1/Hx_Vb/satisfied_fitted.uuid.json",
+  "WH_s1_Va": "$ARMS2/WH_s1/Va/satisfied_fitted.json",
+  "WH_s1_Vb": "$ARMS2/WH_s1/Vb/satisfied_fitted.json",
+  "WH_s1_HxVb": "$ARMS2/WH_s1/Hx_Vb/satisfied_fitted.uuid.json",
+  "WG_s2_Va": "$ARMS2/WG_s2/Va/satisfied_fitted.json",
+  "WG_s2_Vb": "$ARMS2/WG_s2/Vb/satisfied_fitted.json",
+  "WL_s1_Va": "$ARMS2/WL_s1/Va/satisfied_fitted.json",
+  "WN_s1_Va": "$ARMS2/WN_s1/Va/satisfied_fitted.json",
+  "WN_s1_Vb": "$ARMS2/WN_s1/Vb/satisfied_fitted.json",
+  "WM_s1_Va": "$ARMS2/WM_s1/Va/satisfied_fitted.json",
+  "WM_s1_Vb": "$ARMS2/WM_s1/Vb/satisfied_fitted.json"
+ },
+ "eval_set": "inputs/holdout_eval_set.json",
+ "holdout": "inputs/holdout.json",
+ "holdout_uuids": "inputs/holdout_uuids.json",
+ "eval_excluded": [
+  "band-seed228427-20261019-224134-588.tifxyz",
+  "band-seed251010-20261019-223739-495.tifxyz",
+  "band-seed356138-20261019-223227-258.tifxyz"
+ ],
+ "holdout_frac": 0.15,
+ "holdout_seed": 0,
+ "holdout600_in_uuid_map": 600,
+ "eval597_in_uuid_map": 597,
+ "eval597_in_geometry": 597,
+ "holdout600_in_geometry": 600,
+ "cpu_MSEM6_s1_entries": 135475,
+ "cpu_MSEM6_s1_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_MSEM6_s1_unmatched": [],
+ "cpu_MSEM6_s1_unmatched_count": 0,
+ "cpu_MSEM6_s1_pooled_all_entries": 0.7118395220118975,
+ "cpu_WD_s1_Va_entries": 135475,
+ "cpu_WD_s1_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WD_s1_Va_unmatched": [],
+ "cpu_WD_s1_Va_unmatched_count": 0,
+ "cpu_WD_s1_Va_pooled_all_entries": 0.608620613301866,
+ "cpu_WD_s1_Vb_entries": 135475,
+ "cpu_WD_s1_Vb_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WD_s1_Vb_unmatched": [],
+ "cpu_WD_s1_Vb_unmatched_count": 0,
+ "cpu_WD_s1_Vb_pooled_all_entries": 0.5821586396972195,
+ "cpu_WE_s1_Va_entries": 135475,
+ "cpu_WE_s1_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WE_s1_Va_unmatched": [],
+ "cpu_WE_s1_Va_unmatched_count": 0,
+ "cpu_WE_s1_Va_pooled_all_entries": 0.6736401171346221,
+ "cpu_WSc230_entries": 135475,
+ "cpu_WSc230_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSc230_unmatched": [],
+ "cpu_WSc230_unmatched_count": 0,
+ "cpu_WSc230_pooled_all_entries": 0.5814217991472372,
+ "cpu_WSc230_Va_entries": 135475,
+ "cpu_WSc230_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSc230_Va_unmatched": [],
+ "cpu_WSc230_Va_unmatched_count": 0,
+ "cpu_WSc230_Va_pooled_all_entries": 0.6083809328546882,
+ "cpu_WSrel_Va_entries": 135475,
+ "cpu_WSrel_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSrel_Va_unmatched": [],
+ "cpu_WSrel_Va_unmatched_count": 0,
+ "cpu_WSrel_Va_pooled_all_entries": 0.5964047242874198,
+ "cpu_teamsettings_s1_entries": 135475,
+ "cpu_teamsettings_s1_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_teamsettings_s1_unmatched": [],
+ "cpu_teamsettings_s1_unmatched_count": 0,
+ "cpu_teamsettings_s1_pooled_all_entries": 0.5473539010730142,
+ "cpu_WE_s1_Vb

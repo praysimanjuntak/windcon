@@ -1,0 +1,97 @@
+{
+  "anchor_sample": 192,
+  "artifact_type": "winding_inference_crossings",
+  "column_spacing": 32,
+  "columns_per_axis": 3,
+  "coordinate_order": "zyx",
+  "coordinate_space": "reference zarr scale-0 voxels",
+  "edge_margin": 8,
+  "edge_trim": 2,
+  "fingerprint": "82451376ce87d97c5d3626ca6d153735e399b524dfa0ab9459b38597d8afd948",
+  "format_version": 1,
+  "model_checkpoint": "ckpt_final.pth",
+  "model_checkpoint_sha256": "805a868c5ef518e4edb567ac2ddc63dfbf870f21b1164ae1642baa1781ad8f02",
+  "num_crossings": 544173,
+  "num_rays": 34803,
+  "num_slabs": 13732,
+  "outside": "cut",
+  "outside_run": 4,
+  "producer": "windcon experiments/winding_inference/build_store.py",
+  "rays_cut_at_mask": 102273,
+  "rays_leaving_scan": 0,
+  "rays_under_two_crossings": 88785,
+  "sample_step_voxels": 1.0004,
+  "seed_checkpoint": "$POD/out/w1_s1/runs/team_s1/checkpoint_fitted.ckpt",
+  "seed_rays": null,
+  "seed_spacing": 96,
+  "shards": [
+    {
+      "arrays": {
+        "crossing_level": {
+          "bytes": 1088474,
+          "dtype": "<i2",
+          "file": "crossing_level.npy",
+          "sha256": "776a560a9561a4bb318c56f43b88d20ea11fcdb00c6d122021626458a03fc797",
+          "shape": [
+            544173
+          ]
+        },
+        "crossing_offsets": {
+          "bytes": 278560,
+          "dtype": "<i8",
+          "file": "crossing_offsets.npy",
+          "sha256": "4e068eaf35e021f94a766245b07287d819e5359b5f6b615137b6d9f24b407864",
+          "shape": [
+            34804
+          ]
+        },
+        "crossing_t": {
+          "bytes": 2176820,
+          "dtype": "<f4",
+          "file": "crossing_t.npy",
+          "sha256": "cb2dcaf80d5f0fced52ec45302c42df2560455413edad92cfde9132eef162e22",
+          "shape": [
+            544173
+          ]
+        },
+        "ray_origin_zyx": {
+          "bytes": 417764,
+          "dtype": "<f4",
+          "file": "ray_origin_zyx.npy",
+          "sha256": "88a2f95b249de18f58e3578ff0c49f78a545180c1ee7c5b829db0a87b33b9290",
+          "shape": [
+            34803,
+            3
+          ]
+        },
+        "ray_step_zyx": {
+          "bytes": 417764,
+          "dtype": "<f4",
+          "file": "ray_step_zyx.npy",
+          "sha256": "4d62cf0c1718a0061a683573c1543eb3782ef4d20db5374028576809d56ae392",
+          "shape": [
+            34803,
+            3
+          ]
+        },
+        "seed_winding": {
+          "bytes": 69734,
+          "dtype": "<i2",
+          "file": "seed_winding.npy",
+          "sha256": "8d209bb6f09fce9822f158c74bee04b7cb59234f0fd139e6c55c259054aa5cfd",
+          "shape": [
+            34803
+          ]
+        }
+      },
+      "name": "shard_00000",
+      "num_crossings": 544173,
+      "num_retained_rays": 34803
+    }
+  ],
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/2",
+  "volume_scale": 1.0,
+  "winding_range": null,
+  "winding_step": 8,
+  "z_range": null
+}

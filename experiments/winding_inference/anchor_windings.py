@@ -8,11 +8,15 @@ did has a coordinate that differs from those numbers by one constant. This scrip
 fit's coordinate at the anchors inside its z-range and reports
 
 - the fit's windings per true winding (a straight line through coordinate against number) in
-  ranges of the true winding, and
-- the median of coordinate minus number in rings of distance from the umbilicus.
+  ranges of the true winding,
+- the median of coordinate minus number in rings of distance from the umbilicus, and
+- with --height, the same median by band of z and zone of radius, and the share of each cell's
+  anchors within half a winding of it: a fit of a long z-range whose surfaces pass from one
+  sheet to the next along the scroll shows a median that moves with z.
 
     run.sh anchor_windings.py --checkpoint <run>/checkpoint_fitted.ckpt --umbilicus <umbilicus.json> \
-        --anchors <anchors_train_records.json> --anchors <anchors_held_records.json> [--out report.json]
+        --anchors <anchors_train_records.json> --anchors <anchors_held_records.json> [--out report.json] \
+        [--height 500 [--zones 0 300 800]]
 
 The anchors are in the fit's frame (x, y, z). Fits that take the anchors as input are not scored
 fairly by the train records; the fits here take none.
@@ -40,6 +44,9 @@ def main() -> None:
     ap.add_argument("--anchors", type=Path, action="append", required=True)
     ap.add_argument("--ranges", type=float, nargs="+", default=[0, 20, 40, 70], help="edges of the true-winding ranges")
     ap.add_argument("--ring", type=float, default=100.0, help="width of the rings round the umbilicus, voxels")
+    ap.add_argument("--height", type=float, help="also report by height: the width of the z bands, voxels")
+    ap.add_argument("--zones", type=float, nargs="+", default=[0, 300, 800],
+                    help="inner edges of the radius zones of the by-height table; the last zone is open")
     ap.add_argument("--out", type=Path, help="write the report here as JSON")
     args = ap.parse_args()
 
@@ -78,6 +85,24 @@ def main() -> None:
                 "fit_coordinate_median": float(np.median(coordinate[chosen])),
                 "fit_minus_true_median": float(np.median(coordinate[chosen] - number[chosen])),
             }
+    if args.height:
+        report["by_height"] = {}
+        edges = [*args.zones, np.inf]
+        first = np.floor(points[:, 2].min() / args.height) * args.height
+        for low in np.arange(first, points[:, 2].max(), args.height):
+            band = (points[:, 2] >= low) & (points[:, 2] < low + args.height)
+            row = {}
+            for inner, outer in zip(edges[:-1], edges[1:]):
+                chosen = band & (radius >= inner) & (radius < outer)
+                if chosen.sum() >= 15:
+                    difference = coordinate[chosen] - number[chosen]
+                    row[f"{inner:g}-{'end' if np.isinf(outer) else format(outer, 'g')}"] = {
+                        "anchors": int(chosen.sum()),
+                        "fit_minus_true_median": float(np.median(difference)),
+                        "within_half_of_median": float(np.mean(np.abs(difference - np.median(difference)) < 0.5)),
+                    }
+            if row:
+                report["by_height"][f"{low:g}-{low + args.height:g}"] = row
     print(json.dumps(report, indent=1))
     if args.out:
         args.out.write_text(json.dumps(report, indent=1) + "\n")

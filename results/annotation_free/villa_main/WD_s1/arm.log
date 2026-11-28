@@ -1,0 +1,39 @@
+2026-11-22 17:05:50 WD_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_rays_core230.json; cache $POD/main332/runs/main/cache; CPUs 192-199; MPS /tmp/mps_windcon/pipe)
+2026-11-22 17:05:50 WD_s1: Va waits for the loading lock
+2026-11-22 17:06:20 WD_s1: === Va  (card free 12385 MiB)
+2026-11-22 17:36:21 WD_s1: Va released the loading lock after 1800 s
+2026-11-22 20:09:20 WD_s1: Va exit 0 after 10980 s; tracebacks 0
+2026-11-22 20:09:20 WD_s1: Hx_Va waits for the loading lock
+2026-11-22 20:09:50 WD_s1: === Hx_Va from $POD/main332/arms/WD_s1/Va/checkpoint_fitted.ckpt (card free 15569 MiB)
+2026-11-22 20:55:11 WD_s1: Hx_Va released the loading lock after 2720 s
+2026-11-22 20:55:11 WD_s1: Hx_Va exit 0 after 2721 s; tracebacks 0
+held_ids: 597 of 600 held-out patches found among 135432 entries
+2026-11-22 20:56:33 WD_s1: TSCORE Va f025 0.5605 f05 0.8488 held_patches 0.8074 (597 eval patches, missing 0) held_off 1.0000 train_off 1.0000; model b905c092dd54 at 10000
+  Hx_Va SLICE all         f025 0.5605140340498258 f025_cens 0.5604808760409888 f05 0.8487543548281076 jumps/1k 0.7625057516597646 off_model 9 outside 0 lines 51/51
+  Hx_Va SLICE z1900_2900  f025 0.5483768490022833 f025_cens 0.5483768490022833 f05 0.8271418643899533 jumps/1k 0.8934776134220193 off_model 0 outside 0 lines 18/18
+  Hx_Va SLICE z2902_5098  f025 0.5558418560229217 f025_cens 0.5557920915195225 f05 0.8438756018942258 jumps/1k 0.8157905209120936 off_model 9 outside 0 lines 35/35
+  Hx_Va SLICE z3350_4300  f025 0.5386764892671154 f025_cens 0.5382472137791287 f05 0.8213302849400906 jumps/1k 1.0161310809094373 off_model 11 outside 0 lines 17/18
+  Hx_Va HELD_PATCHES 0.8074309872214933 (597 patches, 0 missing)
+  Hx_Va ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.2499283325370282 n=20930 fibers=172 rejected=0 nonfinite=0 outside_z=0
+  Hx_Va ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.3730834752981261 n=3522 fibers=22 rejected=0 nonfinite=0 outside_z=0
+2026-11-22 20:56:33 WD_s1: pruned Hx_Va/checkpoint_fitted.ckpt
+2026-11-22 20:56:33 WD_s1: Vb waits for the loading lock
+2026-11-22 20:57:03 WD_s1: === Vb from $POD/main332/arms/WD_s1/Va/checkpoint_fitted.ckpt (card free 14300 MiB)
+2026-11-22 21:28:24 WD_s1: Vb released the loading lock after 1880 s
+2026-11-23 01:01:30 WD_s1: Vb exit 0 after 14667 s; tracebacks 0
+2026-11-23 01:01:30 WD_s1: Hx_Vb waits for the loading lock
+2026-11-23 01:02:00 WD_s1: === Hx_Vb from $POD/main332/arms/WD_s1/Vb/checkpoint_fitted.ckpt (card free 17290 MiB)
+2026-11-23 02:06:03 WD_s1: Hx_Vb released the loading lock after 3840 s
+2026-11-23 02:06:03 WD_s1: Hx_Vb exit 0 after 3843 s; tracebacks 0
+held_ids: 597 of 600 held-out patches found among 135431 entries
+2026-11-23 02:07:53 WD_s1: TSCORE Vb f025 0.5688 f05 0.8511 held_patches 0.7909 (597 eval patches, missing 0) held_off 1.0000 train_off 1.0000; model 28ea96ec87b9 at 25000
+  Hx_Vb SLICE all         f025 0.5688085456039441 f025_cens 0.5687562032089076 f05 0.8510829909613804 jumps/1k 1.2489728841413312 off_model 14 outside 0 lines 51/51
+  Hx_Vb SLICE z1900_2900  f025 0.5528442370693935 f025_cens 0.5528442370693935 f05 0.8280154869452994 jumps/1k 1.3501439491710514 off_model 0 outside 0 lines 18/18
+  Hx_Vb SLICE z2902_5098  f025 0.5655599884589746 f025_cens 0.5654812235762248 f05 0.847718160201371 jumps/1k 1.3132890927361185 off_model 14 outside 0 lines 35/35
+  Hx_Vb SLICE z3350_4300  f025 0.5472445112527259 f025_cens 0.5467325227963525 f05 0.826329049605149 jumps/1k 1.6302161624288103 off_model 16 outside 0 lines 17/18
+  Hx_Vb HELD_PATCHES 0.7909338801301032 (597 patches, 0 missing)
+  Hx_Vb ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.24911610129001432 n=20930 fibers=172 rejected=0 nonfinite=0 outside_z=0
+  Hx_Vb ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.36740488358886997 n=3522 fibers=22 rejected=0 nonfinite=0 outside_z=0
+2026-11-23 02:07:53 WD_s1: pruned Hx_Vb/checkpoint_fitted.ckpt
+2026-11-23 02:07:53 WD_s1: pruned Va/checkpoint_fitted.ckpt
+2026-11-23 02:07:53 WD_s1: done

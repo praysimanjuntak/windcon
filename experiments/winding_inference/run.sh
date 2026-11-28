@@ -7,12 +7,27 @@
 # windcon's data/cache whose SOURCE file names the volume level the fit was made in.
 # The scan is interpolated on the GPU; VC_SHIM_DEVICE=cpu does it on the CPU (four times the CPU time,
 # but faster when another job shares the GPU).
+# The folders come from VILLA (villa at 5a4388f, with spiral-fitting/.venv and vesuvius/src) and WINDCON (this
+# repository; default: the checkout holding this script). Without VILLA it reads the author's env.sh, and says so.
 set -euo pipefail
-source "$HOME/Documents/postel/vesuvius_challenge/env.sh"
 here=$(cd "$(dirname "$0")" && pwd)
+if [ -n "${VILLA:-}" ]; then
+  villa=$VILLA
+  windcon=${WINDCON:-$(cd "$here/../.." && pwd)}
+else
+  env_sh=$HOME/Documents/postel/vesuvius_challenge/env.sh  # the author's machines
+  if [ ! -f "$env_sh" ]; then
+    echo "run.sh: set VILLA (villa at 5a4388f with spiral-fitting/.venv) and WINDCON (this repository)" >&2
+    exit 2
+  fi
+  echo "run.sh: VILLA is not set; using the author's $env_sh" >&2
+  source "$env_sh"
+  villa=$POSTEL/villa
+  windcon=$POSTEL/windcon
+fi
 script="$1"; shift
-cd "$POSTEL/villa/spiral-fitting"
+cd "$villa/spiral-fitting"
 export SPIRAL_SCRIPTS_DIR="$PWD"
 export VC_SHIM_DEVICE="${VC_SHIM_DEVICE:-cuda}"
-export PYTHONPATH="$POSTEL/villa/vesuvius/src:$POSTEL/windcon/src:$here/vc_shim${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$villa/vesuvius/src:$windcon/src:$here/vc_shim${PYTHONPATH:+:$PYTHONPATH}"
 exec .venv/bin/python "$here/$script" "$@"

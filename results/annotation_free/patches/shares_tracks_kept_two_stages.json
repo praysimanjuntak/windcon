@@ -1,0 +1,185 @@
+{
+ "joined": "mac_run/with_new/patches_joined.npz",
+ "fits": [
+  "WM_s1_Vb",
+  "WM_s1_Va",
+  "WG_s1_Vb",
+  "WG_s2_Vb",
+  "cpu_WD_s1_Vb",
+  "team_s1"
+ ],
+ "computed": "sum(satisfied_area) / sum(total_area), percent, over the patches of the class with a finite value in every fit named",
+ "rows": {
+  "bands held out": {
+   "patches": 0,
+   "WM_s1_Vb": null,
+   "WM_s1_Va": null,
+   "WG_s1_Vb": null,
+   "WG_s2_Vb": null,
+   "cpu_WD_s1_Vb": null,
+   "team_s1": null
+  },
+  "bands the team's fit read": {
+   "patches": 3387,
+   "WM_s1_Vb": 85.995,
+   "WM_s1_Va": 85.1542,
+   "WG_s1_Vb": 79.548,
+   "WG_s2_Vb": 79.5119,
+   "cpu_WD_s1_Vb": 79.607,
+   "team_s1": 74.5963
+  },
+  "strips round the scroll (H)": {
+   "patches": 60598,
+   "WM_s1_Vb": 67.1316,
+   "WM_s1_Va": 67.6884,
+   "WG_s1_Vb": 69.7062,
+   "WG_s2_Vb": 69.1228,
+   "cpu_WD_s1_Vb": 59.9056,
+   "team_s1": 70.1781
+  },
+  "strips up the scroll (V)": {
+   "patches": 63159,
+   "WM_s1_Vb": 55.4238,
+   "WM_s1_Va": 57.7668,
+   "WG_s1_Vb": 69.4747,
+   "WG_s2_Vb": 68.7537,
+   "cpu_WD_s1_Vb": 48.2132,
+   "team_s1": 71.0749
+  },
+  "all strips": {
+   "patches": 131152,
+   "WM_s1_Vb": 62.0798,
+   "WM_s1_Va": 63.3414,
+   "WG_s1_Vb": 69.3767,
+   "WG_s2_Vb": 68.749,
+   "cpu_WD_s1_Vb": 54.851,
+   "team_s1": 70.37
+  },
+  "the four named families": {
+   "patches": 131152,
+   "WM_s1_Vb": 62.0798,
+   "WM_s1_Va": 63.3414,
+   "WG_s1_Vb": 69.3767,
+   "WG_s2_Vb": 68.749,
+   "cpu_WD_s1_Vb": 54.851,
+   "team_s1": 70.37
+  },
+  "the four named families, H": {
+   "patches": 60598,
+   "WM_s1_Vb": 67.1316,
+   "WM_s1_Va": 67.6884,
+   "WG_s1_Vb": 69.7062,
+   "WG_s2_Vb": 69.1228,
+   "cpu_WD_s1_Vb": 59.9056,
+   "team_s1": 70.1781
+  },
+  "the four named families, V": {
+   "patches": 63159,
+   "WM_s1_Vb": 55.4238,
+   "WM_s1_Va": 57.7668,
+   "WG_s1_Vb": 69.4747,
+   "WG_s2_Vb": 68.7537,
+   "cpu_WD_s1_Vb": 48.2132,
+   "team_s1": 71.0749
+  },
+  "strip-auto": {
+   "patches": 32431,
+   "WM_s1_Vb": 60.2864,
+   "WM_s1_Va": 61.5955,
+   "WG_s1_Vb": 68.1263,
+   "WG_s2_Vb": 67.466,
+   "cpu_WD_s1_Vb": 53.1028,
+   "team_s1": 69.9022
+  },
+  "strip-auto, H": {
+   "patches": 15851,
+   "WM_s1_Vb": 66.3194,
+   "WM_s1_Va": 66.9031,
+   "WG_s1_Vb": 69.1714,
+   "WG_s2_Vb": 68.5138,
+   "cpu_WD_s1_Vb": 58.9245,
+   "team_s1": 70.2258
+  },
+  "strip-auto, V": {
+   "patches": 14746,
+   "WM_s1_Vb": 53.3341,
+   "WM_s1_Va": 55.5882,
+   "WG_s1_Vb": 67.2934,
+   "WG_s2_Vb": 66.6177,
+   "cpu_WD_s1_Vb": 46.4546,
+   "team_s1": 69.8241
+  },
+  "the three v2 families": {
+   "patches": 98721,
+   "WM_s1_Vb": 63.2195,
+   "WM_s1_Va": 64.4509,
+   "WG_s1_Vb": 70.1713,
+   "WG_s2_Vb": 69.5643,
+   "cpu_WD_s1_Vb": 55.9619,
+   "team_s1": 70.6673
+  },
+  "the three v2 families, H": {
+   "patches": 44747,
+   "WM_s1_Vb": 67.5974,
+   "WM_s1_Va": 68.1389,
+   "WG_s1_Vb": 70.013,
+   "WG_s2_Vb": 69.4722,
+   "cpu_WD_s1_Vb": 60.4684,
+   "team_s1": 70.1507
+  },
+  "the three v2 families, V": {
+   "patches": 48413,
+   "WM_s1_Vb": 57.006,
+   "WM_s1_Va": 59.4163,
+   "WG_s1_Vb": 71.1262,
+   "WG_s2_Vb": 70.3708,
+   "cpu_WD_s1_Vb": 49.5447,
+   "team_s1": 72.0219
+  },
+  "the strip-net families": {
+   "patches": 0,
+   "WM_s1_Vb": null,
+   "WM_s1_Va": null,
+   "WG_s1_Vb": null,
+   "WG_s2_Vb": null,
+   "cpu_WD_s1_Vb": null,
+   "team_s1": null
+  },
+  "family strip-auto": {
+   "patches": 32431,
+   "WM_s1_Vb": 60.2864,
+   "WM_s1_Va": 61.5955,
+   "WG_s1_Vb": 68.1263,
+   "WG_s2_Vb": 67.466,
+   "cpu_WD_s1_Vb": 53.1028,
+   "team_s1": 69.9022
+  },
+  "family strip-v2b": {
+   "patches": 13921,
+   "WM_s1_Vb": 64.4756,
+   "WM_s1_Va": 65.3003,
+   "WG_s1_Vb": 71.8543,
+   "WG_s2_Vb": 72.2449,
+   "cpu_WD_s1_Vb": 57.7813,
+   "team_s1": 72.4224
+  },
+  "family strip-v2f": {
+   "patches": 70921,
+   "WM_s1_Vb": 62.4842,
+   "WM_s1_Va": 63.6878,
+   "WG_s1_Vb": 69.0018,
+   "WG_s2_Vb": 68.0724,
+   "cpu_WD_s1_Vb": 55.2,
+   "team_s1": 69.6207
+  },
+  "family strip-v2s": {
+   "patches": 13879,
+   "WM_s1_Vb": 65.3862,
+   "WM_s1_Va": 67.1432,
+   "WG_s1_Vb": 73.9254,
+   "WG_s2_Vb": 73.8313,
+   "cpu_WD_s1_Vb": 57.7016,
+   "team_s1": 73.7833
+  }
+ }
+}

@@ -1,0 +1,8 @@
+2026-11-22 15:16:45 WSc230: WSc230_Va: fresh start
+2026-11-22 16:31:09 WSc230: WSc230 starts from $P/p332/runs/WSc230_Va/checkpoint_fitted.ckpt
+2026-11-22 16:31:09 WSc230: WSc230: resuming from autosave_0.ckpt
+2026-11-22 16:34:28 WSc230: WSc230: resuming from autosave_0.ckpt
+2026-11-22 20:37:21 WSc230: WSc230: resuming from autosave_1.ckpt
+2026-11-22 22:42:47 WSc230: scoring: bash $P/scratch/score332_all.sh WSc230
+2026-11-22 22:45:23 WSc230: scored (logs/score_p332_WSc230.log)
+2026-11-22 22:45:23 WSc230: finished: exit=0 elapsed=7526s peak_gpu_MiB=23516

@@ -145,20 +145,34 @@ def decode_part(indices, rays, extractor, model, device, args, geometry) -> dict
 
     def forward(batch):
         nonlocal outside, cut, short, model_seconds
-        began = time.perf_counter()
-        images = torch.from_numpy(np.stack([item[1] for item in batch])).to(device)
-        valid = torch.from_numpy(np.stack([item[2] for item in batch])).to(device)
-        precision = torch.autocast("cuda", dtype=torch.bfloat16) if device.type == "cuda" else nullcontext()
-        with precision:
-            phase = model(images, valid.bool())["phase"]
-        phase = phase.float()[:, columns_gpu][:, :, columns_gpu].cpu().numpy()
-        model_seconds += time.perf_counter() - began
-        for sample, (index, image, slab_valid, frame, _) in enumerate(batch):
+        # The samples of every selected ray that lie outside the masked scroll, and those a ray may be decoded on
+        masks = {}
+        for sample, (_, image, slab_valid, _, _) in enumerate(batch):
             for a, native_a in enumerate(columns):
                 for b, native_b in enumerate(columns):
                     row, column = int(native_a) * stride, int(native_b) * stride
                     off_scan = outside_samples(image[row, column], args.outside_run)
-                    inside = slab_valid[row, column].astype(bool) & ~off_scan
+                    masks[sample, a, b] = (off_scan, slab_valid[row, column].astype(bool) & ~off_scan)
+        # decode_center_ray returns no crossing for a ray without a sample inside the scroll, whatever its phase.
+        # So the model is not run on a batch whose selected rays all lie outside (or, with --outside drop, all
+        # leave the scroll): the slabs seeded on a fit's windings beyond the scroll's edge, about half the slabs
+        # of a 130-winding fit of a scroll with 62 windings.
+        if any(inside.any() and not (args.outside == "drop" and off_scan.any()) for off_scan, inside in masks.values()):
+            began = time.perf_counter()
+            images = torch.from_numpy(np.stack([item[1] for item in batch])).to(device)
+            valid = torch.from_numpy(np.stack([item[2] for item in batch])).to(device)
+            precision = torch.autocast("cuda", dtype=torch.bfloat16) if device.type == "cuda" else nullcontext()
+            with precision:
+                phase = model(images, valid.bool())["phase"]
+            phase = phase.float()[:, columns_gpu][:, :, columns_gpu].cpu().numpy()
+            model_seconds += time.perf_counter() - began
+        else:
+            phase = np.zeros((len(batch), len(columns), len(columns), batch[0][1].shape[-1]), np.float32)
+        for sample, (index, image, slab_valid, frame, _) in enumerate(batch):
+            for a, native_a in enumerate(columns):
+                for b, native_b in enumerate(columns):
+                    row, column = int(native_a) * stride, int(native_b) * stride
+                    off_scan, inside = masks[sample, a, b]
                     ray_anchor = anchor
                     if off_scan.any():
                         if args.outside == "drop":

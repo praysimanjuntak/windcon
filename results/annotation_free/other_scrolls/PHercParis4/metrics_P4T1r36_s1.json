@@ -1,0 +1,155 @@
+[
+ {
+  "run": "P4T1r36_s1",
+  "train": "exit=0 elapsed=7632s peak_gpu_MiB=11815",
+  "final_step": "step 24800: loss = 137.1, umbilicus = 0.0, sym_dirichlet = 14.6, dense_normals = 1.1, dense_spacing_winding_model_relative = 9.7, dense_spacing_winding_model_density = 1.3, min_spacing = 0.0, track_radius = 58.5, track_dt = 51.8",
+  "train_inputs": {
+   "total_patches": 0,
+   "satisfied_patches_fraction": 0.0,
+   "satisfied_patches_area_weighted_fraction": 0.0,
+   "boundary_satisfied_patches_fraction": 0.0,
+   "total_area": 0.0,
+   "satisfied_area_fraction": 0.0
+  },
+  "train_pcls": {},
+  "patches": {
+   "satisfied_patches": 2076,
+   "total_patches": 9174,
+   "satisfied_patches_fraction": 0.2263,
+   "satisfied_patches_area": 250888368.75,
+   "all_patches_area": 1611468225.0,
+   "satisfied_patches_area_weighted_fraction": 0.1557,
+   "boundary_satisfied_patches": 2338,
+   "boundary_total_patches": 9174,
+   "boundary_satisfied_patches_fraction": 0.2549,
+   "satisfied_area": 1057025500.0,
+   "total_area": 1611468225.0,
+   "satisfied_area_fraction": 0.6559
+  },
+  "pcls": {
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.0148,
+    "points": 13628,
+    "points_satisfied_fraction": 0.3532
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 7,
+    "fully_satisfied_fraction": 0.2059,
+    "points": 166,
+    "points_satisfied_fraction": 0.6325
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.1429,
+    "points": 1229,
+    "points_satisfied_fraction": 0.6273
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 1,
+    "fully_satisfied_fraction": 0.0588,
+    "points": 712,
+    "points_satisfied_fraction": 0.5393
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.2222,
+    "points": 517,
+    "points_satisfied_fraction": 0.7485
+   }
+  },
+  "diag_default": {
+   "auto": {
+    "collections": 47227,
+    "fully_satisfied": 16386,
+    "fully_satisfied_fraction": 0.347,
+    "points": 196944,
+    "points_satisfied_fraction": 0.5846
+   },
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.0148,
+    "points": 13628,
+    "points_satisfied_fraction": 0.3532
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 7,
+    "fully_satisfied_fraction": 0.2059,
+    "points": 166,
+    "points_satisfied_fraction": 0.6325
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.1429,
+    "points": 1229,
+    "points_satisfied_fraction": 0.6273
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 1,
+    "fully_satisfied_fraction": 0.0588,
+    "points": 712,
+    "points_satisfied_fraction": 0.5393
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.2222,
+    "points": 517,
+    "points_satisfied_fraction": 0.7485
+   }
+  },
+  "diag_scanfree": {
+   "auto": {
+    "collections": 47227,
+    "fully_satisfied": 32492,
+    "fully_satisfied_fraction": 0.688,
+    "points": 196944,
+    "points_satisfied_fraction": 0.8749
+   },
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 7,
+    "fully_satisfied_fraction": 0.0258,
+    "points": 13628,
+    "points_satisfied_fraction": 0.4838
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 12,
+    "fully_satisfied_fraction": 0.3529,
+    "points": 166,
+    "points_satisfied_fraction": 0.7229
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 19,
+    "fully_satisfied_fraction": 0.5429,
+    "points": 1229,
+    "points_satisfied_fraction": 0.8186
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.2353,
+    "points": 712,
+    "points_satisfied_fraction": 0.7725
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 15,
+    "fully_satisfied_fraction": 0.8333,
+    "points": 517,
+    "points_satisfied_fraction": 0.882
+   }
+  }
+ }
+]

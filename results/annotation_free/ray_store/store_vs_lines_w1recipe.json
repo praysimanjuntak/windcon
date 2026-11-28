@@ -1,0 +1,126 @@
+{
+ "store": "$P/p332/recipe/store",
+ "sample_step_voxels": 1.0004,
+ "fibres": [
+  "dj_20261023T141346553_001001",
+  "dj_20261023T141346553_001002",
+  "dj_20261023T141346553_001003",
+  "dj_20261023T141346553_001004",
+  "dj_20261023T141346553_001005",
+  "dj_20261023T141346553_001006",
+  "dj_20261023T141346553_001007",
+  "dj_20261023T141346553_001008",
+  "dj_20261023T141346553_001009",
+  "dj_20261023T141346553_001010",
+  "dj_20261023T141346553_001011",
+  "dj_20261023T141346553_001012",
+  "dj_20261023T141346553_001013",
+  "dj_20261023T141346553_001014",
+  "dj_20261023T141346553_001015",
+  "dj_20261023T141346553_001032",
+  "dj_20261023T141346553_001033",
+  "dj_20261023T141346553_001034",
+  "dj_20261023T141346553_001035",
+  "dj_20261023T141346553_001036",
+  "dj_20261023T141346553_001037",
+  "dj_20261023T141346553_001038",
+  "dj_20261023T141346553_001039",
+  "dj_20261023T141346553_001040",
+  "dj_20261023T141346553_001041",
+  "dj_20261023T141346553_001042",
+  "dj_20261023T141346553_001043",
+  "dj_20261023T141346553_001044",
+  "dj_20261023T141346553_001045",
+  "dj_20261023T141346553_001046",
+  "dj_20261023T141346553_001047",
+  "dj_20261023T141346553_001048",
+  "dj_20261023T141346553_001049",
+  "dj_20261023T141346553_001050",
+  "dj_20261023T141346553_001051"
+ ],
+ "rays_with_pairs": 853,
+ "all": {
+  "pairs": 1329,
+  "pairs_one_winding_apart": 1329,
+  "windings_per_true_winding": 0.9398043641835967,
+  "of_those_counted_as_one": 0.8118886380737397,
+  "of_those_counted_as_none": 0.1256583897667419,
+  "of_those_counted_as_two_or_more": 0.062452972159518436
+ },
+ "by_ring_voxels": {
+  "600-900": {
+   "pairs": 691,
+   "pairs_one_winding_apart": 691,
+   "windings_per_true_winding": 0.9030390738060782,
+   "of_those_counted_as_one": 0.8162083936324168,
+   "of_those_counted_as_none": 0.14037626628075253,
+   "of_those_counted_as_two_or_more": 0.04341534008683068
+  },
+  "900-1200": {
+   "pairs": 611,
+   "pairs_one_winding_apart": 611,
+   "windings_per_true_winding": 0.9770867430441899,
+   "of_those_counted_as_one": 0.8101472995090017,
+   "of_those_counted_as_none": 0.10965630114566285,
+   "of_those_counted_as_two_or_more": 0.08019639934533551
+  },
+  "1200-1500": {
+   "pairs": 27,
+   "pairs_one_winding_apart": 27,
+   "windings_per_true_winding": 1.037037037037037,
+   "of_those_counted_as_one": 0.7407407407407407,
+   "of_those_counted_as_none": 0.1111111111111111,
+   "of_those_counted_as_two_or_more": 0.14814814814814814
+  }
+ },
+ "by_sheet_distance_voxels": {
+  "0-8": {
+   "pairs": 418,
+   "pairs_one_winding_apart": 418,
+   "windings_per_true_winding": 0.631578947368421,
+   "of_those_counted_as_one": 0.631578947368421,
+   "of_those_counted_as_none": 0.3684210526315789,
+   "of_those_counted_as_two_or_more": 0.0
+  },
+  "8-12": {
+   "pairs": 398,
+   "pairs_one_winding_apart": 398,
+   "windings_per_true_winding": 0.9723618090452262,
+   "of_those_counted_as_one": 0.9623115577889447,
+   "of_those_counted_as_none": 0.032663316582914576,
+   "of_those_counted_as_two_or_more": 0.005025125628140704
+  },
+  "12-16": {
+   "pairs": 259,
+   "pairs_one_winding_apart": 259,
+   "windings_per_true_winding": 1.0424710424710424,
+   "of_those_counted_as_one": 0.9575289575289575,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.04247104247104247
+  },
+  "16-20": {
+   "pairs": 129,
+   "pairs_one_winding_apart": 129,
+   "windings_per_true_winding": 1.1162790697674418,
+   "of_those_counted_as_one": 0.8837209302325582,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.11627906976744186
+  },
+  "20-25": {
+   "pairs": 61,
+   "pairs_one_winding_apart": 61,
+   "windings_per_true_winding": 1.3442622950819672,
+   "of_those_counted_as_one": 0.6557377049180327,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.3442622950819672
+  },
+  "25-40": {
+   "pairs": 58,
+   "pairs_one_winding_apart": 58,
+   "windings_per_true_winding": 1.5862068965517242,
+   "of_those_counted_as_one": 0.46551724137931033,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.5344827586206896
+  }
+ }
+}

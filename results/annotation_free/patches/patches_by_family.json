@@ -1,0 +1,248 @@
+{
+ "joined": "mac_run/with_new/patches_joined.npz",
+ "fits": {
+  "cpu_WD_s1_Vb": {
+   "label": "the recipe (draws no patch)",
+   "read": [
+    "none"
+   ]
+  },
+  "WH_s1_HxVb": {
+   "label": "drawing the bands and one tracer's strips (strip-auto)",
+   "read": [
+    "band-seed",
+    "strip-auto"
+   ]
+  },
+  "WG_s1_HxVb": {
+   "label": "drawing the automatic patches (all but the 280 of strip-net and strip-net-m)",
+   "read": [
+    "band-seed",
+    "strip-auto",
+    "strip-v2"
+   ]
+  },
+  "cpu_WE_s1_Vb": {
+   "label": "drawing every strip",
+   "read": [
+    "all"
+   ]
+  },
+  "team_s1": {
+   "label": "the team's annotated fit",
+   "read": [
+    "all"
+   ]
+  }
+ },
+ "classes": {
+  "bands the team's fit read": {
+   "patches": 3387,
+   "area": 936299600.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 79.607,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 87.7235,
+     "read": true
+    },
+    "WG_s1_HxVb": {
+     "share": 79.5545,
+     "read": true
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 79.0834,
+     "read": true
+    },
+    "team_s1": {
+     "share": 74.5963,
+     "read": true
+    }
+   }
+  },
+  "bands the team held out": {
+   "patches": 597,
+   "area": 167374800.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 79.0943,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 81.3191,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 74.7819,
+     "read": false
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 74.3495,
+     "read": false
+    },
+    "team_s1": {
+     "share": 70.2703,
+     "read": false
+    }
+   }
+  },
+  "strip-auto": {
+   "patches": 32431,
+   "area": 2584760400.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 53.1028,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 64.7221,
+     "read": true
+    },
+    "WG_s1_HxVb": {
+     "share": 68.1305,
+     "read": true
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 67.2849,
+     "read": true
+    },
+    "team_s1": {
+     "share": 69.9022,
+     "read": true
+    }
+   }
+  },
+  "strip-net": {
+   "patches": 147,
+   "area": 86709600.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 50.5196,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 61.7203,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 68.105,
+     "read": false
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 69.628,
+     "read": true
+    },
+    "team_s1": {
+     "share": 92.0275,
+     "read": true
+    }
+   }
+  },
+  "strip-net-m": {
+   "patches": 133,
+   "area": 38260800.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 48.6792,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 50.8663,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 54.7493,
+     "read": false
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 56.3215,
+     "read": true
+    },
+    "team_s1": {
+     "share": 89.5843,
+     "read": true
+    }
+   }
+  },
+  "strip-v2b": {
+   "patches": 13922,
+   "area": 602747200.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 57.7813,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 64.5551,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 71.8557,
+     "read": true
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 72.263,
+     "read": true
+    },
+    "team_s1": {
+     "share": 72.4213,
+     "read": true
+    }
+   }
+  },
+  "strip-v2f": {
+   "patches": 70923,
+   "area": 2847902640.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 55.1994,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 62.8695,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 69.005,
+     "read": true
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 67.7792,
+     "read": true
+    },
+    "team_s1": {
+     "share": 69.6198,
+     "read": true
+    }
+   }
+  },
+  "strip-v2s": {
+   "patches": 13879,
+   "area": 617002400.0,
+   "fits": {
+    "cpu_WD_s1_Vb": {
+     "share": 57.7016,
+     "read": false
+    },
+    "WH_s1_HxVb": {
+     "share": 66.6123,
+     "read": false
+    },
+    "WG_s1_HxVb": {
+     "share": 73.9278,
+     "read": true
+    },
+    "cpu_WE_s1_Vb": {
+     "share": 73.8266,
+     "read": true
+    },
+    "team_s1": {
+     "share": 73.7833,
+     "read": true
+    }
+   }
+  }
+ }
+}

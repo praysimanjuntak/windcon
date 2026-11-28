@@ -1,0 +1,2 @@
+run	z0	z1	lines	points	frac_lt_0.25	frac_lt_0.5	med_abs	p90_abs	jumps_per_1k	line_median_frac_lt_0.25
+s5	3500	4500	14	36829	0.5303	0.8041	0.2310	0.6828	0.95	0.5352

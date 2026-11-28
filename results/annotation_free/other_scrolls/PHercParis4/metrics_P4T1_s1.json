@@ -1,0 +1,155 @@
+[
+ {
+  "run": "P4T1_s1",
+  "train": "exit=0 elapsed=3400s peak_gpu_MiB=11588",
+  "final_step": "step 24800: loss = 122.5, umbilicus = 0.1, sym_dirichlet = 7.7, dense_normals = 1.2, min_spacing = 0.0, track_radius = 57.3, track_dt = 56.3",
+  "train_inputs": {
+   "total_patches": 0,
+   "satisfied_patches_fraction": 0.0,
+   "satisfied_patches_area_weighted_fraction": 0.0,
+   "boundary_satisfied_patches_fraction": 0.0,
+   "total_area": 0.0,
+   "satisfied_area_fraction": 0.0
+  },
+  "train_pcls": {},
+  "patches": {
+   "satisfied_patches": 1896,
+   "total_patches": 9174,
+   "satisfied_patches_fraction": 0.2067,
+   "satisfied_patches_area": 254263212.5,
+   "all_patches_area": 1611468225.0,
+   "satisfied_patches_area_weighted_fraction": 0.1578,
+   "boundary_satisfied_patches": 2061,
+   "boundary_total_patches": 9174,
+   "boundary_satisfied_patches_fraction": 0.2247,
+   "satisfied_area": 1002030862.5,
+   "total_area": 1611468225.0,
+   "satisfied_area_fraction": 0.6218
+  },
+  "pcls": {
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 3,
+    "fully_satisfied_fraction": 0.0111,
+    "points": 13628,
+    "points_satisfied_fraction": 0.3557
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.1176,
+    "points": 166,
+    "points_satisfied_fraction": 0.3795
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.1429,
+    "points": 1229,
+    "points_satisfied_fraction": 0.6583
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 0,
+    "fully_satisfied_fraction": 0.0,
+    "points": 712,
+    "points_satisfied_fraction": 0.5913
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.2778,
+    "points": 517,
+    "points_satisfied_fraction": 0.7505
+   }
+  },
+  "diag_default": {
+   "auto": {
+    "collections": 47227,
+    "fully_satisfied": 15368,
+    "fully_satisfied_fraction": 0.3254,
+    "points": 196944,
+    "points_satisfied_fraction": 0.5548
+   },
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 3,
+    "fully_satisfied_fraction": 0.0111,
+    "points": 13628,
+    "points_satisfied_fraction": 0.3557
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 4,
+    "fully_satisfied_fraction": 0.1176,
+    "points": 166,
+    "points_satisfied_fraction": 0.3795
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.1429,
+    "points": 1229,
+    "points_satisfied_fraction": 0.6583
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 0,
+    "fully_satisfied_fraction": 0.0,
+    "points": 712,
+    "points_satisfied_fraction": 0.5913
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 5,
+    "fully_satisfied_fraction": 0.2778,
+    "points": 517,
+    "points_satisfied_fraction": 0.7505
+   }
+  },
+  "diag_scanfree": {
+   "auto": {
+    "collections": 47227,
+    "fully_satisfied": 31710,
+    "fully_satisfied_fraction": 0.6714,
+    "points": 196944,
+    "points_satisfied_fraction": 0.8651
+   },
+   "fibers": {
+    "collections": 271,
+    "fully_satisfied": 13,
+    "fully_satisfied_fraction": 0.048,
+    "points": 13628,
+    "points_satisfied_fraction": 0.514
+   },
+   "relative": {
+    "collections": 34,
+    "fully_satisfied": 7,
+    "fully_satisfied_fraction": 0.2059,
+    "points": 166,
+    "points_satisfied_fraction": 0.4639
+   },
+   "same_winding": {
+    "collections": 35,
+    "fully_satisfied": 11,
+    "fully_satisfied_fraction": 0.3143,
+    "points": 1229,
+    "points_satisfied_fraction": 0.821
+   },
+   "same_winding_z10343": {
+    "collections": 17,
+    "fully_satisfied": 3,
+    "fully_satisfied_fraction": 0.1765,
+    "points": 712,
+    "points_satisfied_fraction": 0.8118
+   },
+   "same_winding_z10604": {
+    "collections": 18,
+    "fully_satisfied": 8,
+    "fully_satisfied_fraction": 0.4444,
+    "points": 517,
+    "points_satisfied_fraction": 0.8337
+   }
+  }
+ }
+]

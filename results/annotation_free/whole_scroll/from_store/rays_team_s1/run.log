@@ -1,0 +1,6 @@
+2026-11-27 12:51:35 rays_team_s1: rays_team_s1_Va: fresh start
+2026-11-27 14:15:32 rays_team_s1: rays_team_s1 starts from $P/pp_final/store_run/out/runs/rays_team_s1_Va/checkpoint_fitted.ckpt
+2026-11-27 14:15:32 rays_team_s1: rays_team_s1: resuming from autosave_0.ckpt
+2026-11-27 16:32:40 rays_team_s1: scoring: bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/store_run/out/runs/rays_team_s1
+2026-11-27 16:32:50 rays_team_s1: scored ($P/pp_final/store_run/out/runs/rays_team_s1/score.log)
+2026-11-27 16:32:50 rays_team_s1: finished: exit=0 elapsed=8228s peak_gpu_MiB=11662

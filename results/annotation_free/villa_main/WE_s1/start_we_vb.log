@@ -1,0 +1,28 @@
+2026-11-23 04:09:18 waiting for the first chain of WE_s1 to end
+2026-11-23 04:57:49 removed Hx_Va's copy of the first-stage checkpoint (Va keeps it)
+2026-11-23 04:57:49 starting the second stage (no held-out pass)
+2026-11-23 04:57:49 WE_s1: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_rays_core230.json; cache $POD/main332/runs/main/cache; CPUs 192-199; MPS /tmp/mps_windcon/pipe)
+2026-11-23 04:57:49 WE_s1: Va already done
+2026-11-23 04:58:07 WE_s1: TSCORE Va FileNotFoundError: [Errno 2] No such file or directory: '$POD/main332/arms/WE_s1/Hx_Va/checkpoint_fitted.ckpt'
+  Hx_Va SLICE all         f025 0.5292891705675065 f025_cens 0.5291674061220332 f05 0.838163361910272 jumps/1k 0.21038236995739756 off_model 35 outside 0 lines 51/51
+  Hx_Va SLICE z1900_2900  f025 0.5196465799662464 f025_cens 0.5196465799662464 f05 0.8162215824481287 jumps/1k 0.5162315099771667 off_model 0 outside 0 lines 18/18
+  Hx_Va SLICE z2902_5098  f025 0.524081998208777 f025_cens 0.5238995274807262 f05 0.8352771420041796 jumps/1k 0.15921982286794706 off_model 35 outside 0 lines 35/35
+  Hx_Va SLICE z3350_4300  f025 0.5186597195747025 f025_cens 0.518194866599122 f05 0.8209429406531961 jumps/1k 0.19062142584826536 off_model 35 outside 0 lines 17/18
+  Hx_Va HELD_PATCHES 0.7265538181374974 (597 patches, 0 missing)
+  Hx_Va ANCHORS_TRAIN equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.2454849498327759 n=20930 fibers=172 rejected=0 nonfinite=0 outside_z=0
+  Hx_Va ANCHORS_HELD equal_fiber_off 1.0 pooled_off 1.0 legacy_median_centred 0.3886996024985804 n=3522 fibers=22 rejected=0 nonfinite=0 outside_z=0
+2026-11-23 04:58:07 WE_s1: Vb waits for the loading lock
+2026-11-23 04:58:37 WE_s1: === Vb from $POD/main332/arms/WE_s1/Va/checkpoint_fitted.ckpt (card free 20911 MiB)
+2026-11-23 05:48:58 WE_s1: Vb released the loading lock after 3020 s
+2026-11-23 08:29:44 WE_s1: Vb exit 0 after 12667 s; tracebacks 0
+2026-11-23 08:29:44 WE_s1: held-out pass of Vb left out (NO_HELD)
+2026-11-23 08:29:44 WE_s1: done
+2026-11-23 08:29:44 fit_arm_noheld.sh exit 0
+[690, 8395) WE_s1_Vb: lines 51 points 152089 f025 0.5624 f05 0.8627; anchor offset -10; held correct 0.0 / 0.4400908574673481
+[690, 8395) team_s1: lines 51 points 152082 f025 0.5697 f05 0.8581; anchor offset 0; held correct 0.8327654741624078 / 0.8327654741624078
+wrote $POD/af_v4/out/compare_WE/WE_s1_Vb__vs__team_s1.json
+done: $POD/af_v4/out/compare_WE/WE_s1_Vb__vs__team_s1.json
+2026-11-23 08:30:38 compare332 Vb exit 0
+done: $POD/af_v4/out/anchors_WE/anchors_height_WE_s1_Vb.json $POD/af_v4/out/anchors_WE/anchors_fine_WE_s1_Vb.json
+2026-11-23 08:31:15 anchors332 Vb exit 0
+2026-11-23 08:31:15 WE Vb scored: [690, 8395) WE_s1_Vb: lines 51 points 152089 f025 0.5624 f05 0.8627; anchor offset -10; held correct 0.0 / 0.4400908574673481

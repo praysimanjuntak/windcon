@@ -1,0 +1,40 @@
+The ray store of the whole of PHerc. 0332 (z 690-8395), built without annotation of that scroll
+=============================================================================================
+
+What windcon's experiments/annotation_free/ recipe writes as <out>/store_team_s1/ in its step 2, for the whole-scroll
+run whose results are in experiments/annotation_free/README.md. With it, step 3 (the fit with rays) can be run without
+repeating step 1 (the tracks-only fit, about 3 hours on an RTX 4090) and step 2 (the store, about 2.4 hours).
+
+Contents
+  store/            the ray store that villa's fit_spiral.py reads (winding_inference_crossings, format 1):
+                    249,953 rays, 3,555,865 crossings, from 106,684 slabs of the scan; manifest.json holds its
+                    fingerprint and the SHA-256 of the winding model (scrollprize/winding_model_9um, ckpt_final.pth);
+                    arguments.json holds the arguments of windcon's build_store.py; seed_rays.npz the seed rays.
+  store_core230/    the same store without the crossings within 230 voxels of the axis (121,004 crossings and 3,901
+                    rays dropped by windcon's filter_rays_core.py); its manifest names the source store's fingerprint.
+                    This is the store the recipe's fit reads.
+  outer_shell/      the outer shell read off the scan's mask (windcon's make_outer_shell.py), a tifxyz surface.
+
+Coordinates: z, y, x in voxels of the volume the store was built on, the scan at level 2 (9.596 µm), which the
+manifest calls "reference zarr scale-0 voxels".
+
+How it was made
+  The seed fit: the team's published fit settings on tracks and normals only (two stages, 25,000 steps), seed 1.
+  The store: windcon experiments/winding_inference/build_store.py on the masked scan
+  20251211183505-2.399um-0.2m-78keV-masked.zarr with the team's winding model, rays started on the sheets of the seed
+  fit and cut at the scan's mask. No traced patch, fibre or winding anchor of PHerc. 0332 was read. The winding model
+  was trained by the Scroll Prize team on three other scrolls.
+
+To use it
+  With windcon checked out and VILLA and WINDCON set (experiments/annotation_free/README.md, "What it needs"; the
+  winding model and the scan are not needed):
+    mkdir -p <out>/store_team_s1
+    tar xf PHerc0332_whole_scroll_ray_store.tar --strip-components=1 -C <out>/store_team_s1
+    bash experiments/annotation_free/fetch_dataset_PHerc0332.sh <dataset>
+    bash experiments/annotation_free/dataset_from_store.sh <dataset> <out>/store_team_s1
+  The last line makes what is not in this tar: the track store without the core (tracks_core230/, 2.5 GiB, from
+  the team's tracks in half a minute) and the folder the fit reads, <out>/store_team_s1/dataset. Then step 3 of the
+  README's "Run it", with z_begin=690 z_end=8395.
+
+The JSON files name folders of the machine that built the store ($POD/...); they are kept as written so that
+the files match their fingerprints.

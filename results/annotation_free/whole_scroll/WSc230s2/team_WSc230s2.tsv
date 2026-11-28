@@ -1,0 +1,2 @@
+run	z0	z1	lines	points	frac_lt_0.25	frac_lt_0.5	med_abs	p90_abs	jumps_per_1k	line_median_frac_lt_0.25
+WSc230s2	690	8395	51	152127	0.5689	0.8511	0.2118	0.5876	1.26	0.5761

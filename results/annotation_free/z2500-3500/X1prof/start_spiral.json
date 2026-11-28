@@ -1,0 +1,65 @@
+{
+ "overrides": "$P/arms9/configs/X1rel.json",
+ "dataset": "$POD/out/w1_s1/store_team_s1/dataset",
+ "profile": "$POD/prof/w1.npz",
+ "gap_constants": {
+  "dr": 16.0,
+  "min_gap": 1.0,
+  "softplus_bias": 4.0,
+  "softplus_scale": 872.9055810129804,
+  "lr_scale": 0.3
+ },
+ "pinned_latent_target_gap": 16.0,
+ "round_trip": {
+  "max_abs_gap_error_float64": 8.5153819640027e-07,
+  "max_abs_gap_error_villa_float32": 6.253317451410112e-06,
+  "max_rel_gap_error_villa_float32": 2.4558916246759283e-07
+ },
+ "sheets_vs_profile_inside_scroll_voxels": {
+  "max_abs": 3.1946213149763025,
+  "p99_abs": 1.085464258113917
+ },
+ "capacity": {
+  "capacity_windings": 144,
+  "last_controlled_sheet_radius_min": 2201.2734375,
+  "scroll_edge_max": 1540.689679846676,
+  "shell_outer_winding_idx": 130,
+  "sheet_at_shell_outer_winding_idx_radius_min": 2009.2735595703125
+ },
+ "target_gaps_inside_scroll": {
+  "min": 10.638224855671524,
+  "p1": 11.949962285627862,
+  "median": 16.0,
+  "p99": 24.333610218690215,
+  "max": 31.82493418941101,
+  "below_min_spacing_barrier": 0,
+  "min_spacing_barrier": 6.0
+ },
+ "sheet_steepness": {
+  "along_sheet_dr_per_voxel_of_arc": {
+   "median": 0.09271088645636753,
+   "p99": 0.3661376091296242,
+   "max": 0.4879991432593711
+  },
+  "across_height_dr_per_slice": {
+   "median": 0.01105827742458132,
+   "p99": 0.09772446591658056,
+   "max": 0.309663015143542
+  }
+ },
+ "written": "$POD/prof/start_w1.ckpt",
+ "verify": {
+  "accepted": true,
+  "resumes_at_iteration": 0,
+  "parameters_identical": true,
+  "optimiser_state_empty": true,
+  "lrs_after_load_equal_fresh": true,
+  "scheduler_last_epoch": 0,
+  "gap_weight_decay": 0.01,
+  "anchor_slopes_of_loaded_start": {
+   "0-20": 1.0576315424572775,
+   "20-40": 1.1204811680560673,
+   "40-70": 0.8587598234036274
+  }
+ }
+}

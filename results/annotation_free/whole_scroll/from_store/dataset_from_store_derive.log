@@ -1,0 +1,38 @@
+2026-11-27 12:47:53 dataset_from_store: 1. $P/pp_final/store_run/out/store_team_s1/seed_dataset: spiral-scroll.json, umbilicus.json, tracks and lasagna_inputs of $P/pp_final/store_run/dataset
+2026-11-27 12:47:53 dataset_from_store: 2. $P/pp_final/store_run/out/store_team_s1/store_core230: the store without the ray crossings within 230 voxels of the axis
+$P/pp_final/store_run/out/store_team_s1/store_core230: 246,052 of 249,953 rays, 3,434,861 of 3,555,865 crossings (119,513 crossings within 230 of the axis)
+2026-11-27 12:47:53 dataset_from_store: 2. $P/pp_final/store_run/out/store_team_s1/tracks_core230: the track store without the tracks whose two ends lie within 230 voxels of the axis
+read 1,372,687 tracks, 112,601,327 points in 1,389 keys (0 empty entries) in 5 s
+dropped 42,307 tracks (3.08%), 2,935,532 points (2.61%); kept 1,330,380 tracks, 109,665,795 points; 962 keys changed
+estimated size of the filtered store: dbm 1.26 GiB, vctracks 1.28 GiB, total 2.54 GiB; free 46 GiB
+DBM written and read back in 16 s: {"keys": 1389, "bytes_equal": 427, "entries_equal": 593992, "entries_emptied": 42307}
+wrote packed track store $P/pp_final/store_run/out/store_team_s1/tracks_core230.partial/tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks: 1330380 tracks, 109665795 points
+packed store in 5 s
+$P/pp_final/store_run/out/store_team_s1/tracks_core230: store tracks/PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm (2.54 GiB), links ['lasagna_inputs', 'umbilicus.json'], 30 s
+{"keys": 1389, "keys_changed": 962, "empty_entries": 0, "tracks_read": 1372687, "points_read": 112601327, "tracks_dropped": 42307, "points_dropped": 2935532, "value_bytes_read": 1388704094, "value_bytes_written": 1353470184, "tracks_kept": 1330380, "points_kept": 109665795}
+2026-11-27 12:48:24 dataset_from_store: 3. $P/pp_final/store_run/out/store_team_s1/dataset (core radius 230)
+2026-11-27 12:48:24 dataset_from_store: done: $P/pp_final/store_run/out/store_team_s1/dataset (core radius 230: the fit reads 246,052 rays, 3,434,861 crossings)
+	Command being timed: "bash $P/pp_final/clone/experiments/annotation_free/dataset_from_store.sh $P/pp_final/store_run/dataset $P/pp_final/store_run/out/store_team_s1"
+	User time (seconds): 27.37
+	System time (seconds): 2.87
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 803324
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 161320
+	Voluntary context switches: 47483
+	Involuntary context switches: 1298
+	Swaps: 0
+	File system inputs: 736
+	File system outputs: 8104568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0

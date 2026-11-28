@@ -1,0 +1,107 @@
+{
+ "checkpoint": "$P/p332/runs/T1x230_s1/checkpoint_fitted.ckpt",
+ "anchors": 3281,
+ "by_true_winding": {
+  "0-20": {
+   "anchors": 386,
+   "fit_windings_per_true_winding": 1.5152421372975649,
+   "fit_minus_true_median": 10.750268936157227
+  },
+  "20-40": {
+   "anchors": 767,
+   "fit_windings_per_true_winding": 0.9776653363599631,
+   "fit_minus_true_median": 11.913188934326172
+  },
+  "40-70": {
+   "anchors": 2128,
+   "fit_windings_per_true_winding": 0.6282540959154801,
+   "fit_minus_true_median": 5.772552490234375
+  }
+ },
+ "by_radius": {
+  "100-200": {
+   "anchors": 49,
+   "true_winding_median": 3.0,
+   "fit_coordinate_median": 7.618368148803711,
+   "fit_minus_true_median": 5.062159538269043
+  },
+  "200-300": {
+   "anchors": 76,
+   "true_winding_median": 11.0,
+   "fit_coordinate_median": 16.65234375,
+   "fit_minus_true_median": 6.2440056800842285
+  },
+  "300-400": {
+   "anchors": 93,
+   "true_winding_median": 12.0,
+   "fit_coordinate_median": 20.771093368530273,
+   "fit_minus_true_median": 8.897457122802734
+  },
+  "400-500": {
+   "anchors": 376,
+   "true_winding_median": 20.0,
+   "fit_coordinate_median": 31.871577262878418,
+   "fit_minus_true_median": 11.854552268981934
+  },
+  "500-600": {
+   "anchors": 319,
+   "true_winding_median": 23.0,
+   "fit_coordinate_median": 35.23927307128906,
+   "fit_minus_true_median": 12.020332336425781
+  },
+  "600-700": {
+   "anchors": 106,
+   "true_winding_median": 28.0,
+   "fit_coordinate_median": 39.205610275268555,
+   "fit_minus_true_median": 11.718828201293945
+  },
+  "700-800": {
+   "anchors": 340,
+   "true_winding_median": 44.0,
+   "fit_coordinate_median": 53.28819465637207,
+   "fit_minus_true_median": 8.906047821044922
+  },
+  "800-900": {
+   "anchors": 555,
+   "true_winding_median": 50.0,
+   "fit_coordinate_median": 57.48476028442383,
+   "fit_minus_true_median": 7.030139923095703
+  },
+  "900-1000": {
+   "anchors": 584,
+   "true_winding_median": 53.0,
+   "fit_coordinate_median": 59.91278266906738,
+   "fit_minus_true_median": 6.188821792602539
+  },
+  "1000-1100": {
+   "anchors": 300,
+   "true_winding_median": 57.0,
+   "fit_coordinate_median": 61.07182693481445,
+   "fit_minus_true_median": 4.532197952270508
+  },
+  "1100-1200": {
+   "anchors": 262,
+   "true_winding_median": 56.0,
+   "fit_coordinate_median": 60.61391067504883,
+   "fit_minus_true_median": 4.70646858215332
+  },
+  "1200-1300": {
+   "anchors": 136,
+   "true_winding_median": 56.0,
+   "fit_coordinate_median": 60.88485145568848,
+   "fit_minus_true_median": 4.455385208129883
+  },
+  "1300-1400": {
+   "anchors": 37,
+   "true_winding_median": 56.0,
+   "fit_coordinate_median": 60.8848762512207,
+   "fit_minus_true_median": 4.587505340576172
+  },
+  "1400-1500": {
+   "anchors": 40,
+   "true_winding_median": 56.0,
+   "fit_coordinate_median": 60.560569763183594,
+   "fit_minus_true_median": 4.803287506103516
+  }
+ }
+}

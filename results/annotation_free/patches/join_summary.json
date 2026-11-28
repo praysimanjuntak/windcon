@@ -1,0 +1,263 @@
+{
+ "geometry_rows": 135491,
+ "fits": {
+  "cpu_MSEM6_s1": "eval/satisfied_MSEM6_s1.json",
+  "cpu_WD_s1_Va": "eval/satisfied_WD_s1_Va.json",
+  "cpu_WD_s1_Vb": "eval/satisfied_WD_s1_Vb.json",
+  "cpu_WE_s1_Va": "eval/satisfied_WE_s1_Va.json",
+  "cpu_WSc230": "eval/satisfied_WSc230.json",
+  "cpu_WSc230_Va": "eval/satisfied_WSc230_Va.json",
+  "cpu_WSrel_Va": "eval/satisfied_WSrel_Va.json",
+  "cpu_teamsettings_s1": "eval/satisfied_teamsettings_s1.json",
+  "cpu_WE_s1_Vb": "resid/satisfied_WE_s1_Vb.json",
+  "ours_Va": "mac_run/from_joined/ours_Va.json",
+  "ours_Vb": "mac_run/from_joined/ours_Vb.json",
+  "team_s1": "mac_run/from_joined/team_s1.json",
+  "team_s2": "mac_run/from_joined/team_s2.json",
+  "WE_Va": "mac_run/from_joined/WE_Va.json",
+  "WG_s1_Va": "$ARMS2/WG_s1/Va/satisfied_fitted.json",
+  "WG_s1_Vb": "$ARMS2/WG_s1/Vb/satisfied_fitted.json",
+  "WG_s1_HxVb": "$ARMS2/WG_s1/Hx_Vb/satisfied_fitted.uuid.json",
+  "WH_s1_Va": "$ARMS2/WH_s1/Va/satisfied_fitted.json",
+  "WH_s1_Vb": "$ARMS2/WH_s1/Vb/satisfied_fitted.json",
+  "WH_s1_HxVb": "$ARMS2/WH_s1/Hx_Vb/satisfied_fitted.uuid.json",
+  "WG_s2_Va": "$ARMS2/WG_s2/Va/satisfied_fitted.json",
+  "WG_s2_Vb": "$ARMS2/WG_s2/Vb/satisfied_fitted.json",
+  "WL_s1_Va": "$ARMS2/WL_s1/Va/satisfied_fitted.json",
+  "WN_s1_Va": "$ARMS2/WN_s1/Va/satisfied_fitted.json",
+  "WN_s1_Vb": "$ARMS2/WN_s1/Vb/satisfied_fitted.json",
+  "WM_s1_Va": "$ARMS2/WM_s1/Va/satisfied_fitted.json",
+  "WM_s1_Vb": "$ARMS2/WM_s1/Vb/satisfied_fitted.json"
+ },
+ "eval_set": "inputs/holdout_eval_set.json",
+ "holdout": "inputs/holdout.json",
+ "holdout_uuids": "inputs/holdout_uuids.json",
+ "eval_excluded": [
+  "band-seed228427-20261019-224134-588.tifxyz",
+  "band-seed251010-20261019-223739-495.tifxyz",
+  "band-seed356138-20261019-223227-258.tifxyz"
+ ],
+ "holdout_frac": 0.15,
+ "holdout_seed": 0,
+ "holdout600_in_uuid_map": 600,
+ "eval597_in_uuid_map": 597,
+ "eval597_in_geometry": 597,
+ "holdout600_in_geometry": 600,
+ "cpu_MSEM6_s1_entries": 135475,
+ "cpu_MSEM6_s1_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_MSEM6_s1_unmatched": [],
+ "cpu_MSEM6_s1_unmatched_count": 0,
+ "cpu_MSEM6_s1_pooled_all_entries": 0.7118395220118975,
+ "cpu_WD_s1_Va_entries": 135475,
+ "cpu_WD_s1_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WD_s1_Va_unmatched": [],
+ "cpu_WD_s1_Va_unmatched_count": 0,
+ "cpu_WD_s1_Va_pooled_all_entries": 0.608620613301866,
+ "cpu_WD_s1_Vb_entries": 135475,
+ "cpu_WD_s1_Vb_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WD_s1_Vb_unmatched": [],
+ "cpu_WD_s1_Vb_unmatched_count": 0,
+ "cpu_WD_s1_Vb_pooled_all_entries": 0.5821586396972195,
+ "cpu_WE_s1_Va_entries": 135475,
+ "cpu_WE_s1_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WE_s1_Va_unmatched": [],
+ "cpu_WE_s1_Va_unmatched_count": 0,
+ "cpu_WE_s1_Va_pooled_all_entries": 0.6736401171346221,
+ "cpu_WSc230_entries": 135475,
+ "cpu_WSc230_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSc230_unmatched": [],
+ "cpu_WSc230_unmatched_count": 0,
+ "cpu_WSc230_pooled_all_entries": 0.5814217991472372,
+ "cpu_WSc230_Va_entries": 135475,
+ "cpu_WSc230_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSc230_Va_unmatched": [],
+ "cpu_WSc230_Va_unmatched_count": 0,
+ "cpu_WSc230_Va_pooled_all_entries": 0.6083809328546882,
+ "cpu_WSrel_Va_entries": 135475,
+ "cpu_WSrel_Va_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WSrel_Va_unmatched": [],
+ "cpu_WSrel_Va_unmatched_count": 0,
+ "cpu_WSrel_Va_pooled_all_entries": 0.5964047242874198,
+ "cpu_teamsettings_s1_entries": 135475,
+ "cpu_teamsettings_s1_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_teamsettings_s1_unmatched": [],
+ "cpu_teamsettings_s1_unmatched_count": 0,
+ "cpu_teamsettings_s1_pooled_all_entries": 0.5473539010730142,
+ "cpu_WE_s1_Vb_entries": 135475,
+ "cpu_WE_s1_Vb_id_kinds": {
+  "uuid": 135475,
+  "name": 0
+ },
+ "cpu_WE_s1_Vb_unmatched": [],
+ "cpu_WE_s1_Vb_unmatched_count": 0,
+ "cpu_WE_s1_Vb_pooled_all_entries": 0.6986405869768976,
+ "ours_Va_entries": 135432,
+ "ours_Va_id_kinds": {
+  "uuid": 135432,
+  "name": 0
+ },
+ "ours_Va_unmatched": [],
+ "ours_Va_unmatched_count": 0,
+ "ours_Va_pooled_all_entries": 0.6087365583730544,
+ "ours_Vb_entries": 135431,
+ "ours_Vb_id_kinds": {
+  "uuid": 135431,
+  "name": 0
+ },
+ "ours_Vb_unmatched": [],
+ "ours_Vb_unmatched_count": 0,
+ "ours_Vb_pooled_all_entries": 0.5822703107640708,
+ "team_s1_entries": 135422,
+ "team_s1_id_kinds": {
+  "uuid": 135422,
+  "name": 0
+ },
+ "team_s1_unmatched": [],
+ "team_s1_unmatched_count": 0,
+ "team_s1_pooled_all_entries": 0.7120047483786849,
+ "team_s2_entries": 135420,
+ "team_s2_id_kinds": {
+  "uuid": 135420,
+  "name": 0
+ },
+ "team_s2_unmatched": [],
+ "team_s2_unmatched_count": 0,
+ "team_s2_pooled_all_entries": 0.7125664534656782,
+ "WE_Va_entries": 135437,
+ "WE_Va_id_kinds": {
+  "uuid": 135437,
+  "name": 0
+ },
+ "WE_Va_unmatched": [],
+ "WE_Va_unmatched_count": 0,
+ "WE_Va_pooled_all_entries": 0.6737581497819356,
+ "WG_s1_Va_entries": 134553,
+ "WG_s1_Va_id_kinds": {
+  "uuid": 134553,
+  "name": 0
+ },
+ "WG_s1_Va_unmatched": [],
+ "WG_s1_Va_unmatched_count": 0,
+ "WG_s1_Va_pooled_all_entries": 0.6809911790876291,
+ "WG_s1_Vb_entries": 134556,
+ "WG_s1_Vb_id_kinds": {
+  "uuid": 134556,
+  "name": 0
+ },
+ "WG_s1_Vb_unmatched": [],
+ "WG_s1_Vb_unmatched_count": 0,
+ "WG_s1_Vb_pooled_all_entries": 0.7062809619601699,
+ "WG_s1_HxVb_entries": 135436,
+ "WG_s1_HxVb_id_kinds": {
+  "uuid": 135436,
+  "name": 0
+ },
+ "WG_s1_HxVb_unmatched": [],
+ "WG_s1_HxVb_unmatched_count": 0,
+ "WG_s1_HxVb_pooled_all_entries": 0.7061472858402086,
+ "WH_s1_Va_entries": 134832,
+ "WH_s1_Va_id_kinds": {
+  "uuid": 134832,
+  "name": 0
+ },
+ "WH_s1_Va_unmatched": [],
+ "WH_s1_Va_unmatched_count": 0,
+ "WH_s1_Va_pooled_all_entries": 0.6640768019728399,
+ "WH_s1_Vb_entries": 134834,
+ "WH_s1_Vb_id_kinds": {
+  "uuid": 134834,
+  "name": 0
+ },
+ "WH_s1_Vb_unmatched": [],
+ "WH_s1_Vb_unmatched_count": 0,
+ "WH_s1_Vb_pooled_all_entries": 0.6686096621379182,
+ "WH_s1_HxVb_entries": 135433,
+ "WH_s1_HxVb_id_kinds": {
+  "uuid": 135433,
+  "name": 0
+ },
+ "WH_s1_HxVb_unmatched": [],
+ "WH_s1_HxVb_unmatched_count": 0,
+ "WH_s1_HxVb_pooled_all_entries": 0.6716974289620181,
+ "WG_s2_Va_entries": 134554,
+ "WG_s2_Va_id_kinds": {
+  "uuid": 134554,
+  "name": 0
+ },
+ "WG_s2_Va_unmatched": [],
+ "WG_s2_Va_unmatched_count": 0,
+ "WG_s2_Va_pooled_all_entries": 0.6747496116127383,
+ "WG_s2_Vb_entries": 134556,
+ "WG_s2_Vb_id_kinds": {
+  "uuid": 134556,
+  "name": 0
+ },
+ "WG_s2_Vb_unmatched": [],
+ "WG_s2_Vb_unmatched_count": 0,
+ "WG_s2_Vb_pooled_all_entries": 0.7007299565534604,
+ "WL_s1_Va_entries": 134829,
+ "WL_s1_Va_id_kinds": {
+  "uuid": 134829,
+  "name": 0
+ },
+ "WL_s1_Va_unmatched": [],
+ "WL_s1_Va_unmatched_count": 0,
+ "WL_s1_Va_pooled_all_entries": 0.595408647302806,
+ "WN_s1_Va_entries": 134551,
+ "WN_s1_Va_id_kinds": {
+  "uuid": 134551,
+  "name": 0
+ },
+ "WN_s1_Va_unmatched": [],
+ "WN_s1_Va_unmatched_count": 0,
+ "WN_s1_Va_pooled_all_entries": 0.6290879134188089,
+ "WN_s1_Vb_entries": 134553,
+ "WN_s1_Vb_id_kinds": {
+  "uuid": 134553,
+  "name": 0
+ },
+ "WN_s1_Vb_unmatched": [],
+ "WN_s1_Vb_unmatched_count": 0,
+ "WN_s1_Vb_pooled_all_entries": 0.6550369178499897,
+ "WM_s1_Va_entries": 134551,
+ "WM_s1_Va_id_kinds": {
+  "uuid": 134551,
+  "name": 0
+ },
+ "WM_s1_Va_unmatched": [],
+ "WM_s1_Va_unmatched_count": 0,
+ "WM_s1_Va_pooled_all_entries": 0.6603000448023946,
+ "WM_s1_Vb_entries": 134554,
+ "WM_s1_Vb_id_kinds": {
+  "uuid": 134554,
+  "name": 0
+ },
+ "WM_s1_Vb_unmatched": [],
+ "WM_s1_Vb_unmatched_count": 0,
+ "WM_s1_Vb_pooled_all_entries": 0.650270964577098,
+ "ours_Va_non_liftable": 43
+}

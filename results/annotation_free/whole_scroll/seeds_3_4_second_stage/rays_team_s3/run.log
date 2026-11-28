@@ -1,0 +1,5 @@
+2026-11-27 16:32:54 rays_team_s3: rays_team_s3 starts from $P/pp_final/ckpt/recipe_seed3_first_stage.ckpt
+2026-11-27 16:32:54 rays_team_s3: rays_team_s3: resuming from autosave_0.ckpt
+2026-11-27 18:50:04 rays_team_s3: scoring: bash $P/pp_final/clone/experiments/annotation_free/score/score332_team.sh $P/pp_final/seeds34/out/runs/rays_team_s3
+2026-11-27 18:50:15 rays_team_s3: scored ($P/pp_final/seeds34/out/runs/rays_team_s3/score.log)
+2026-11-27 18:50:15 rays_team_s3: finished: exit=0 elapsed=8230s peak_gpu_MiB=11456

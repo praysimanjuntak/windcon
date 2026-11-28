@@ -1,0 +1,6 @@
+2026-11-23 13:58:37 team_s1: team_s1_Va: fresh start
+2026-11-23 14:14:13 team_s1: team_s1 starts from $POD/clean/out_w0/runs/team_s1_Va/checkpoint_fitted.ckpt
+2026-11-23 14:14:13 team_s1: team_s1: resuming from autosave_0.ckpt
+2026-11-23 14:35:43 team_s1: scoring: bash $POD/clean/windcon/experiments/annotation_free/score/score332_team.sh $POD/clean/out_w0/runs/team_s1
+2026-11-23 14:36:01 team_s1: scored ($POD/clean/out_w0/runs/team_s1/score.log)
+2026-11-23 14:36:01 team_s1: finished: exit=0 elapsed=1290s peak_gpu_MiB=2881

@@ -1,0 +1,489 @@
+{
+ "grid": "z2500-3500_dz25_o12_dyx4",
+ "nodes": 9766700,
+ "reference": "winding_d25fad88f8757a03_z2500-3500_dz25_o12_dyx4.npz",
+ "ring_voxels": 25,
+ "sectors": 16,
+ "runs": {
+  "team s2": {
+   "file": "winding_2ce897ffa75a5ba2_z2500-3500_dz25_o12_dyx4.npz",
+   "nodes": 9766700,
+   "bands": {
+    "0-100": {
+     "same_surfaces": {
+      "nodes": 78514,
+      "lt_quarter": 0.9626945512902157,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 78514,
+      "lt_quarter": 0.9873653106452353,
+      "lt_half": 0.9931095091321293
+     },
+     "median_difference": -0.002110302448272705
+    },
+    "100-230": {
+     "same_surfaces": {
+      "nodes": 336955,
+      "lt_quarter": 0.9960795951981719,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 336955,
+      "lt_quarter": 0.998789155821994,
+      "lt_half": 0.9998901930524847
+     },
+     "median_difference": -0.0025815963745117188
+    },
+    "230-400": {
+     "same_surfaces": {
+      "nodes": 841130,
+      "lt_quarter": 0.9973654488604615,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 841130,
+      "lt_quarter": 0.9980859082424833,
+      "lt_half": 0.9996611700926135
+     },
+     "median_difference": -0.0014781951904296875
+    },
+    "400-700": {
+     "same_surfaces": {
+      "nodes": 2591871,
+      "lt_quarter": 0.9989150694614045,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 2591871,
+      "lt_quarter": 0.9990539652629317,
+      "lt_half": 0.9998105615595838
+     },
+     "median_difference": -0.00035762786865234375
+    },
+    "700-1000": {
+     "same_surfaces": {
+      "nodes": 3682013,
+      "lt_quarter": 0.9952884468360106,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 3682013,
+      "lt_quarter": 0.9964397192513986,
+      "lt_half": 0.9993563303551617
+     },
+     "median_difference": -0.000431060791015625
+    },
+    "1000-end": {
+     "same_surfaces": {
+      "nodes": 2236217,
+      "lt_quarter": 0.9663883245677857,
+      "lt_half": 0.999999105632414
+     },
+     "locally_constant": {
+      "nodes": 2236217,
+      "lt_quarter": 0.9726632075509667,
+      "lt_half": 0.9926496399946875
+     },
+     "median_difference": -0.002567291259765625
+    }
+   },
+   "all": {
+    "same_surfaces": {
+     "nodes": 9766700,
+     "lt_quarter": 0.9895779536588613,
+     "lt_half": 0.9999997952225419
+    },
+    "locally_constant": {
+     "nodes": 9766700,
+     "lt_quarter": 0.99183941351736,
+     "lt_half": 0.997935740833649
+    }
+   }
+  },
+  "T1r36_s1 (rays)": {
+   "file": "winding_5cdedfe563613402_z2500-3500_dz25_o12_dyx4.npz",
+   "nodes": 9766700,
+   "bands": {
+    "0-100": {
+     "same_surfaces": {
+      "nodes": 78514,
+      "lt_quarter": 0.6533611839926637,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 78514,
+      "lt_quarter": 0.8052067147260361,
+      "lt_half": 0.8931146037649337
+     },
+     "median_difference": 4.979120075702667
+    },
+    "100-230": {
+     "same_surfaces": {
+      "nodes": 336955,
+      "lt_quarter": 0.540339214435162,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 336955,
+      "lt_quarter": 0.8274458013681352,
+      "lt_half": 0.9600955617218917
+     },
+     "median_difference": 5.658669710159302
+    },
+    "230-400": {
+     "same_surfaces": {
+      "nodes": 841130,
+      "lt_quarter": 0.5517446768038234,
+      "lt_half": 0.9999988111231319
+     },
+     "locally_constant": {
+      "nodes": 841130,
+      "lt_quarter": 0.7338984461379335,
+      "lt_half": 0.9301083066826769
+     },
+     "median_difference": 7.683228969573975
+    },
+    "400-700": {
+     "same_surfaces": {
+      "nodes": 2591871,
+      "lt_quarter": 0.6995753260868307,
+      "lt_half": 0.9999984567133163
+     },
+     "locally_constant": {
+      "nodes": 2591871,
+      "lt_quarter": 0.8405387459483902,
+      "lt_half": 0.970393974082815
+     },
+     "median_difference": 9.101408004760742
+    },
+    "700-1000": {
+     "same_surfaces": {
+      "nodes": 3682013,
+      "lt_quarter": 0.6311205310790592,
+      "lt_half": 0.9999986420471628
+     },
+     "locally_constant": {
+      "nodes": 3682013,
+      "lt_quarter": 0.6062490816843938,
+      "lt_half": 0.7915189327142517
+     },
+     "median_difference": 7.751934051513672
+    },
+    "1000-end": {
+     "same_surfaces": {
+      "nodes": 2236217,
+      "lt_quarter": 0.6126646027644008,
+      "lt_half": 0.9999950809782772
+     },
+     "locally_constant": {
+      "nodes": 2236217,
+      "lt_quarter": 0.48046231649254073,
+      "lt_half": 0.7002974219407151
+     },
+     "median_difference": 6.930030822753906
+    }
+   },
+   "all": {
+    "same_surfaces": {
+     "nodes": 9766700,
+     "lt_quarter": 0.6352719956587178,
+     "lt_half": 0.9999978498366899
+    },
+    "locally_constant": {
+     "nodes": 9766700,
+     "lt_quarter": 0.6598481575148207,
+     "lt_half": 0.8366704209200652
+    }
+   }
+  },
+  "T1_s1 (tracks only)": {
+   "file": "winding_cd45dd5e3a7a62d0_z2500-3500_dz25_o12_dyx4.npz",
+   "nodes": 9766700,
+   "bands": {
+    "0-100": {
+     "same_surfaces": {
+      "nodes": 78514,
+      "lt_quarter": 0.6033446264360496,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 78514,
+      "lt_quarter": 0.740517614692921,
+      "lt_half": 0.8972667295004713
+     },
+     "median_difference": 2.8452006578445435
+    },
+    "100-230": {
+     "same_surfaces": {
+      "nodes": 336955,
+      "lt_quarter": 0.5493671261741182,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 336955,
+      "lt_quarter": 0.7225237791396477,
+      "lt_half": 0.9100117226335861
+     },
+     "median_difference": 4.651908874511719
+    },
+    "230-400": {
+     "same_surfaces": {
+      "nodes": 841130,
+      "lt_quarter": 0.5311782958638974,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 841130,
+      "lt_quarter": 0.5745211798414038,
+      "lt_half": 0.8160593487332517
+     },
+     "median_difference": 8.20120620727539
+    },
+    "400-700": {
+     "same_surfaces": {
+      "nodes": 2591871,
+      "lt_quarter": 0.6323999149649038,
+      "lt_half": 0.9999988425349873
+     },
+     "locally_constant": {
+      "nodes": 2591871,
+      "lt_quarter": 0.729243083471361,
+      "lt_half": 0.9108929418169346
+     },
+     "median_difference": 11.228513717651367
+    },
+    "700-1000": {
+     "same_surfaces": {
+      "nodes": 3682013,
+      "lt_quarter": 0.571943662339052,
+      "lt_half": 0.9999970125037582
+     },
+     "locally_constant": {
+      "nodes": 3682013,
+      "lt_quarter": 0.41680135295557075,
+      "lt_half": 0.6118606859888871
+     },
+     "median_difference": 8.635746002197266
+    },
+    "1000-end": {
+     "same_surfaces": {
+      "nodes": 2236217,
+      "lt_quarter": 0.5562183813109371,
+      "lt_half": 0.9999973168972421
+     },
+     "locally_constant": {
+      "nodes": 2236217,
+      "lt_quarter": 0.29832569916068075,
+      "lt_half": 0.4689097703845378
+     },
+     "median_difference": 5.3521575927734375
+    }
+   },
+   "all": {
+    "same_surfaces": {
+     "nodes": 9766700,
+     "lt_quarter": 0.5803496575097014,
+     "lt_half": 0.999997952225419
+    },
+    "locally_constant": {
+     "nodes": 9766700,
+     "lt_quarter": 0.499323108112259,
+     "lt_half": 0.6886535882130095
+    }
+   }
+  },
+  "other1": {
+   "file": "winding_2d0880eb86c6af86_z2500-3500_dz25_o12_dyx4.npz",
+   "nodes": 9766700,
+   "bands": {
+    "0-100": {
+     "same_surfaces": {
+      "nodes": 78514,
+      "lt_quarter": 0.6133301067325573,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 78514,
+      "lt_quarter": 0.7486053442698117,
+      "lt_half": 0.8881855465267341
+     },
+     "median_difference": 2.850444197654724
+    },
+    "100-230": {
+     "same_surfaces": {
+      "nodes": 336955,
+      "lt_quarter": 0.5465062100280453,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 336955,
+      "lt_quarter": 0.8113160511047469,
+      "lt_half": 0.948485702838658
+     },
+     "median_difference": 3.7066478729248047
+    },
+    "230-400": {
+     "same_surfaces": {
+      "nodes": 841130,
+      "lt_quarter": 0.5534828147848727,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 841130,
+      "lt_quarter": 0.7463162650244314,
+      "lt_half": 0.9306242792433987
+     },
+     "median_difference": 5.651033401489258
+    },
+    "400-700": {
+     "same_surfaces": {
+      "nodes": 2591871,
+      "lt_quarter": 0.6622613548282302,
+      "lt_half": 0.9999984567133163
+     },
+     "locally_constant": {
+      "nodes": 2591871,
+      "lt_quarter": 0.7742549687079334,
+      "lt_half": 0.9263640049987055
+     },
+     "median_difference": 6.303470611572266
+    },
+    "700-1000": {
+     "same_surfaces": {
+      "nodes": 3682013,
+      "lt_quarter": 0.6029995005449464,
+      "lt_half": 0.9999972840943255
+     },
+     "locally_constant": {
+      "nodes": 3682013,
+      "lt_quarter": 0.49343198951225864,
+      "lt_half": 0.6783433409930927
+     },
+     "median_difference": 1.9669990539550781
+    },
+    "1000-end": {
+     "same_surfaces": {
+      "nodes": 2236217,
+      "lt_quarter": 0.6102829018829568,
+      "lt_half": 0.999998658448621
+     },
+     "locally_constant": {
+      "nodes": 2236217,
+      "lt_quarter": 0.4026675407619207,
+      "lt_half": 0.6020627694002862
+     },
+     "median_difference": 0.7914390563964844
+    }
+   },
+   "all": {
+    "same_surfaces": {
+     "nodes": 9766700,
+     "lt_quarter": 0.6142634666775881,
+     "lt_half": 0.9999982593916061
+    },
+    "locally_constant": {
+     "nodes": 9766700,
+     "lt_quarter": 0.5819720069214781,
+     "lt_half": 0.7594311282214053
+    }
+   }
+  },
+  "other2": {
+   "file": "winding_ffec9a33777fb447_z2500-3500_dz25_o12_dyx4.npz",
+   "nodes": 9766700,
+   "bands": {
+    "0-100": {
+     "same_surfaces": {
+      "nodes": 78514,
+      "lt_quarter": 0.5613648521282828,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 78514,
+      "lt_quarter": 0.46266907812619407,
+      "lt_half": 0.5964923453142115
+     },
+     "median_difference": 13.425936460494995
+    },
+    "100-230": {
+     "same_surfaces": {
+      "nodes": 336955,
+      "lt_quarter": 0.47370420382543665,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 336955,
+      "lt_quarter": 0.7751865976168925,
+      "lt_half": 0.9261919247377246
+     },
+     "median_difference": 14.343088626861572
+    },
+    "230-400": {
+     "same_surfaces": {
+      "nodes": 841130,
+      "lt_quarter": 0.5883763508613413,
+      "lt_half": 1.0
+     },
+     "locally_constant": {
+      "nodes": 841130,
+      "lt_quarter": 0.8807437613686351,
+      "lt_half": 0.9798960921617348
+     },
+     "median_difference": 14.200845718383789
+    },
+    "400-700": {
+     "same_surfaces": {
+      "nodes": 2591871,
+      "lt_quarter": 0.5807646291038404,
+      "lt_half": 0.9999984567133163
+     },
+     "locally_constant": {
+      "nodes": 2591871,
+      "lt_quarter": 0.5884652438335087,
+      "lt_half": 0.8092605689094866
+     },
+     "median_difference": 13.88711166381836
+    },
+    "700-1000": {
+     "same_surfaces": {
+      "nodes": 3682013,
+      "lt_quarter": 0.5408212844441342,
+      "lt_half": 0.9999978272754605
+     },
+     "locally_constant": {
+      "nodes": 3682013,
+      "lt_quarter": 0.3513621489114786,
+      "lt_half": 0.544709646598206
+     },
+     "median_difference": 11.116519927978516
+    },
+    "1000-end": {
+     "same_surfaces": {
+      "nodes": 2236217,
+      "lt_quarter": 0.522153708696428,
+      "lt_half": 0.9999973168972421
+     },
+     "locally_constant": {
+      "nodes": 2236217,
+      "lt_quarter": 0.22475233843584946,
+      "lt_half": 0.38065044671425
+     },
+     "median_difference": 7.576606750488281
+    }
+   },
+   "all": {
+    "same_surfaces": {
+     "nodes": 9766700,
+     "lt_quarter": 0.5490923239169833,
+     "lt_half": 0.9999981570028771
+    },
+    "locally_constant": {
+     "nodes": 9766700,
+     "lt_quarter": 0.4464035958921642,
+     "lt_half": 0.6284089815393121
+    }
+   }
+  }
+ }
+}

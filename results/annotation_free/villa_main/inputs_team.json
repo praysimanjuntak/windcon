@@ -1,0 +1,21 @@
+{
+ "lasagna": {
+  "manifest": "$POD/main332/lasagna/PHerc0332-20251211183505-lasagna-20260724.lasagna.json"
+ },
+ "schema_version": 1,
+ "scroll": {
+  "base_shape_zyx": [
+   33592,
+   15761,
+   15761
+  ],
+  "name": "PHerc0332",
+  "spiral_outward_sense": "ACW",
+  "voxel_size_um": 2.399
+ },
+ "umbilicus": {
+  "coordinate_scale": 4,
+  "path": "$POD/main332/data/umbilicus/umbilicus.json"
+ },
+ "volume_uuid": "20251211183505"
+}

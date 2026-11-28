@@ -1,0 +1,165 @@
+{
+ "joined": "mac_run/with_new/patches_joined.npz",
+ "fits": [
+  "WL_s1_Va",
+  "cpu_WD_s1_Va",
+  "WG_s1_Va",
+  "WH_s1_Va",
+  "team_s1"
+ ],
+ "computed": "sum(satisfied_area) / sum(total_area), percent, over the patches of the class with a finite value in every fit named",
+ "rows": {
+  "bands held out": {
+   "patches": 0,
+   "WL_s1_Va": null,
+   "cpu_WD_s1_Va": null,
+   "WG_s1_Va": null,
+   "WH_s1_Va": null,
+   "team_s1": null
+  },
+  "bands the team's fit read": {
+   "patches": 3387,
+   "WL_s1_Va": 90.5194,
+   "cpu_WD_s1_Va": 80.8202,
+   "WG_s1_Va": 76.4678,
+   "WH_s1_Va": 85.5985,
+   "team_s1": 74.5963
+  },
+  "strips round the scroll (H)": {
+   "patches": 60598,
+   "WL_s1_Va": 60.1773,
+   "cpu_WD_s1_Va": 62.3336,
+   "WG_s1_Va": 67.1358,
+   "WH_s1_Va": 65.8488,
+   "team_s1": 70.1781
+  },
+  "strips up the scroll (V)": {
+   "patches": 63160,
+   "WL_s1_Va": 49.1054,
+   "cpu_WD_s1_Va": 51.7721,
+   "WG_s1_Va": 67.2816,
+   "WH_s1_Va": 61.5659,
+   "team_s1": 71.0744
+  },
+  "all strips": {
+   "patches": 131153,
+   "WL_s1_Va": 55.3935,
+   "cpu_WD_s1_Va": 57.7184,
+   "WG_s1_Va": 66.9243,
+   "WH_s1_Va": 63.865,
+   "team_s1": 70.3698
+  },
+  "the four named families": {
+   "patches": 131153,
+   "WL_s1_Va": 55.3935,
+   "cpu_WD_s1_Va": 57.7184,
+   "WG_s1_Va": 66.9243,
+   "WH_s1_Va": 63.865,
+   "team_s1": 70.3698
+  },
+  "the four named families, H": {
+   "patches": 60598,
+   "WL_s1_Va": 60.1773,
+   "cpu_WD_s1_Va": 62.3336,
+   "WG_s1_Va": 67.1358,
+   "WH_s1_Va": 65.8488,
+   "team_s1": 70.1781
+  },
+  "the four named families, V": {
+   "patches": 63160,
+   "WL_s1_Va": 49.1054,
+   "cpu_WD_s1_Va": 51.7721,
+   "WG_s1_Va": 67.2816,
+   "WH_s1_Va": 61.5659,
+   "team_s1": 71.0744
+  },
+  "strip-auto": {
+   "patches": 32431,
+   "WL_s1_Va": 53.8266,
+   "cpu_WD_s1_Va": 55.9471,
+   "WG_s1_Va": 65.6009,
+   "WH_s1_Va": 64.2096,
+   "team_s1": 69.9022
+  },
+  "strip-auto, H": {
+   "patches": 15851,
+   "WL_s1_Va": 59.369,
+   "cpu_WD_s1_Va": 61.2668,
+   "WG_s1_Va": 66.4472,
+   "WH_s1_Va": 66.8575,
+   "team_s1": 70.2258
+  },
+  "strip-auto, V": {
+   "patches": 14746,
+   "WL_s1_Va": 47.5073,
+   "cpu_WD_s1_Va": 49.9426,
+   "WG_s1_Va": 65.0582,
+   "WH_s1_Va": 61.2777,
+   "team_s1": 69.8241
+  },
+  "the three v2 families": {
+   "patches": 98722,
+   "WL_s1_Va": 56.3892,
+   "cpu_WD_s1_Va": 58.844,
+   "WG_s1_Va": 67.7652,
+   "WH_s1_Va": 63.6461,
+   "team_s1": 70.6669
+  },
+  "the three v2 families, H": {
+   "patches": 44747,
+   "WL_s1_Va": 60.641,
+   "cpu_WD_s1_Va": 62.9455,
+   "WG_s1_Va": 67.5308,
+   "WH_s1_Va": 65.2701,
+   "team_s1": 70.1507
+  },
+  "the three v2 families, V": {
+   "patches": 48414,
+   "WL_s1_Va": 50.3153,
+   "cpu_WD_s1_Va": 53.1572,
+   "WG_s1_Va": 68.965,
+   "WH_s1_Va": 61.7841,
+   "team_s1": 72.0209
+  },
+  "the strip-net families": {
+   "patches": 0,
+   "WL_s1_Va": null,
+   "cpu_WD_s1_Va": null,
+   "WG_s1_Va": null,
+   "WH_s1_Va": null,
+   "team_s1": null
+  },
+  "family strip-auto": {
+   "patches": 32431,
+   "WL_s1_Va": 53.8266,
+   "cpu_WD_s1_Va": 55.9471,
+   "WG_s1_Va": 65.6009,
+   "WH_s1_Va": 64.2096,
+   "team_s1": 69.9022
+  },
+  "family strip-v2b": {
+   "patches": 13921,
+   "WL_s1_Va": 57.1913,
+   "cpu_WD_s1_Va": 60.6611,
+   "WG_s1_Va": 69.3822,
+   "WH_s1_Va": 64.6653,
+   "team_s1": 72.4224
+  },
+  "family strip-v2f": {
+   "patches": 70922,
+   "WL_s1_Va": 55.9894,
+   "cpu_WD_s1_Va": 57.9889,
+   "WG_s1_Va": 66.5345,
+   "WH_s1_Va": 62.6412,
+   "team_s1": 69.6203
+  },
+  "family strip-v2s": {
+   "patches": 13879,
+   "WL_s1_Va": 57.4508,
+   "cpu_WD_s1_Va": 61.0159,
+   "WG_s1_Va": 71.8661,
+   "WH_s1_Va": 67.2885,
+   "team_s1": 73.7833
+  }
+ }
+}

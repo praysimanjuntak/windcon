@@ -1,0 +1,15 @@
+2026-11-28 12:57:20 main_before_s1: fit starts: villa ee9198c85fc0 (villa), inputs $P/pp_final/main/configs/inputs_store.json; card free 11424 MiB
+2026-11-28 13:04:39 main_before_s1: object_store_inputs.json compressed: 137M
+2026-11-28 13:11:14 main_before_s1: fit stopped (exit 130) after 834 s; the next call resumes
+2026-11-28 13:11:17 main_before_s1: fit starts: villa ee9198c85fc0 (villa), inputs $P/pp_final/main/configs/inputs_store.json, resumed from $P/pp_final/main/runs/main_before_s1/checkpoint_fitted.ckpt; card free 11442 MiB
+2026-11-28 13:19:26 main_before_s1: object_store_inputs.json compressed: 137M
+2026-11-28 14:12:52 main_before_s1: fit stopped (exit 130) after 3695 s; the next call resumes
+2026-11-28 14:13:00 main_before_s1: waiting for 9 GB free on the disk before the fit starts (4.8G free)
+2026-11-28 14:16:00 main_before_s1: disk: 11G free, the fit starts
+2026-11-28 14:16:00 main_before_s1: fit starts: villa ee9198c85fc0 (villa), inputs $P/pp_final/main/configs/inputs_store.json, resumed from $P/pp_final/main/runs/main_before_s1/checkpoint_fitted.ckpt; card free 11433 MiB
+2026-11-28 14:24:21 main_before_s1: object_store_inputs.json compressed: 137M
+2026-11-28 14:52:32 main_before_s1: fit done: exit=0 elapsed=2192s peak_fit_card_MiB=10984
+2026-11-28 14:52:32 main_before_s1: scoring: score332_team.sh (the pin's loader: VILLA=$P/villa)
+2026-11-28 14:52:59 main_before_s1: scored: s1	690	8395	51	152131	0.5603	0.8471	0.2168	0.5928	0.79	0.5671
+2026-11-28 14:53:00 main_before_s1: checkpoint compressed: 521M (sha256 of the checkpoint in checkpoint_fitted.ckpt.sha256)
+2026-11-28 14:53:00 main_before_s1: meshes kept as meshes.tar.zst (123M)

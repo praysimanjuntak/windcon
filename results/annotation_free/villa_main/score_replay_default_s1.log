@@ -1,0 +1,8 @@
+2026-11-22 08:47:13 run_main.sh score --seed 1 (default)
+leaves compared: 4139 (4012 numeric); differences: 0; structural differences: 0; relocated path fields: 5
+  path /anchors_held/records_file: '$TEAM/spiral_0332/work/s1_trim/anchors_held_records.json' -> '$POD/main332/runs/score_default/D/work/s1_trim/anchors_held_records.json'
+  path /anchors_train/records_file: '$TEAM/spiral_0332/work/s1_trim/anchors_train_records.json' -> '$POD/main332/runs/score_default/D/work/s1_trim/anchors_train_records.json'
+  path /held_patches/eval_set: '$TEAM/spiral_0332/frozen/s1_f327248db2c1f694/work/s1/holdout_eval_set.json' -> '$POD/main332/runs/score_default/F/work/s1/holdout_eval_set.json'
+  path /run: '$TEAM/spiral_0332/out/2026-11-16_PHerc0332_slice-690-8395_135475-patch_Hx_Vb_MSEM6_s1_25k' -> '$POD/main332/runs/score_default/published/s1'
+  path /slice/lines_dir: '$TEAM/fibers/PHerc0332_vcslices.volpkg.json' -> '$POD/main332/data/slice_lines/PHerc0332_vcslices.volpkg.json'
+2026-11-22 08:48:26 exit 0, wall 73 s

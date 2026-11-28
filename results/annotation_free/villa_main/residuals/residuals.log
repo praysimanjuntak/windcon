@@ -1,0 +1,9 @@
+001006 the automatic patches without the rays: 3079 points, 49.0% within ¼, 81.2% within ½, 0 jumps (0.0 per 1,000 points), 0.72 windings per turn
+001006 reading the automatic patches, seed 2: 3079 points, 57.7% within ¼, 86.3% within ½, 0 jumps (0.0 per 1,000 points), 1.01 windings per turn
+001006 reading the automatic patches, seed 1: 3079 points, 56.5% within ¼, 86.3% within ½, 0 jumps (0.0 per 1,000 points), 1.01 windings per turn
+001006 the team's annotated fit: 3079 points, 56.4% within ¼, 83.5% within ½, 2 jumps (0.6 per 1,000 points), 1.09 windings per turn
+001041 the automatic patches without the rays: 2916 points, 53.3% within ¼, 83.9% within ½, 0 jumps (0.0 per 1,000 points), 0.87 windings per turn
+001041 reading the automatic patches, seed 2: 2916 points, 52.0% within ¼, 84.1% within ½, 1 jumps (0.3 per 1,000 points), 0.96 windings per turn
+001041 reading the automatic patches, seed 1: 2916 points, 53.7% within ¼, 84.9% within ½, 1 jumps (0.3 per 1,000 points), 0.97 windings per turn
+001041 the team's annotated fit: 2916 points, 57.8% within ¼, 88.6% within ½, 2 jumps (0.7 per 1,000 points), 1.01 windings per turn
+-> $POD/clean/out_scores/figs/line_residuals_patch_fits.png (385 KB)

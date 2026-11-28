@@ -1,0 +1,231 @@
+{
+ "window": "2500-3500",
+ "reference_label": "team_s1",
+ "reference": {
+  "k": 0,
+  "held": {
+   "as_defined": 0.8450704225352113,
+   "best_offset": 0.8450704225352113,
+   "median_centred": 0.8433098591549295
+  },
+  "held_records": 568,
+  "held_fibres": 11,
+  "held_consistency": 0.8711433756805808,
+  "held_consistency_fibres": 10,
+  "held_consistency_above_90": 3,
+  "train_as_defined": 0.966984592809978,
+  "train_records": 2726,
+  "f025": 0.5673773545849721,
+  "f05": 0.8525640327272331,
+  "jumps_per_1k": 0.806196820969833,
+  "line_points": 91789,
+  "lines": 32
+ },
+ "runs": [
+  {
+   "label": "T1a77_s1",
+   "fibres": 75,
+   "series": "no rays",
+   "source": "$P/arms7/compare/T1a77_s1__vs__team_s1.json",
+   "checkpoint_sha256": "11de7701603858bd0c1afecbf448ac50b57e2a0d1b6550f9f0b8a3191a96c91a",
+   "k": 0,
+   "held": {
+    "as_defined": 0.568661971830986,
+    "best_offset": 0.568661971830986,
+    "median_centred": 0.6373239436619718
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.7404718693284936,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 1,
+   "train_as_defined": 0.9581804842259721,
+   "train_records": 2726,
+   "f025": 0.4565193707238419,
+   "f05": 0.7360439273107596,
+   "jumps_per_1k": 2.8870876367281126,
+   "line_points": 91788,
+   "lines": 32,
+   "D": {
+    "230": -0.10245704650878906,
+    "400": 0.18661212921142578,
+    "700": 0.25958824157714844,
+    "1000": 0.02388763427734375
+   },
+   "dense_k": 0,
+   "dense_within_half": 0.6776635348923757,
+   "dense_nodes": 9759324
+  },
+  {
+   "label": "T1r36_s1",
+   "fibres": 0,
+   "series": "rays",
+   "source": "$P/arms7/compare/T1r36_s1__vs__team_s1.json",
+   "checkpoint_sha256": "5cdedfe5636134029b4630733a1e97c51db9c53b4a9d83ec27ee957fc0fa04d4",
+   "k": -9,
+   "held": {
+    "as_defined": 0.0,
+    "best_offset": 0.13732394366197187,
+    "median_centred": 0.48415492957746475
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.7586206896551724,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 4,
+   "train_as_defined": 0.0,
+   "train_records": 2726,
+   "f025": 0.5598383248537406,
+   "f05": 0.8440335987972415,
+   "jumps_per_1k": 1.154822473281112,
+   "line_points": 91789,
+   "lines": 32,
+   "D": {
+    "230": 6.18834114074707,
+    "400": 9.05331039428711,
+    "700": 9.077363967895508,
+    "1000": 7.060905456542969
+   },
+   "dense_k": 9,
+   "dense_within_half": 0.4307742475615363,
+   "dense_nodes": 9761064
+  },
+  {
+   "label": "T1r36a5_s1",
+   "fibres": 5,
+   "series": "rays",
+   "source": "$P/arms7/compare/T1r36a5_s1__vs__team_s1.json",
+   "checkpoint_sha256": "c48867a644bb40cc277b71acbf8c95a79db8da6b7ed4c7f08ea52f1a0e8e3d58",
+   "k": 0,
+   "held": {
+    "as_defined": 0.39084507042253525,
+    "best_offset": 0.39084507042253525,
+    "median_centred": 0.5
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.7313974591651543,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 2,
+   "train_as_defined": 0.2872340425531915,
+   "train_records": 2726,
+   "f025": 0.4754273387878722,
+   "f05": 0.7704953752628311,
+   "jumps_per_1k": 1.3400298510714792,
+   "line_points": 91789,
+   "lines": 32,
+   "D": {
+    "230": 1.3069238662719727,
+    "400": 2.104614734649658,
+    "700": 1.112222671508789,
+    "1000": -0.0342559814453125
+   },
+   "dense_k": 1,
+   "dense_within_half": 0.4037506696307142,
+   "dense_nodes": 9760977
+  },
+  {
+   "label": "T1r36a15_s1",
+   "fibres": 15,
+   "series": "rays",
+   "source": "$P/arms7/compare/T1r36a15_s1__vs__team_s1.json",
+   "checkpoint_sha256": "5351179ce65a69318e2347c7eeb510c5ca820f01f5508692c3c6ef6b9e621972",
+   "k": 0,
+   "held": {
+    "as_defined": 0.39612676056338025,
+    "best_offset": 0.39612676056338025,
+    "median_centred": 0.5316901408450705
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.705989110707804,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 1,
+   "train_as_defined": 0.48752751283932505,
+   "train_records": 2726,
+   "f025": 0.4914205405876521,
+   "f05": 0.7864994716142457,
+   "jumps_per_1k": 1.4707644706882088,
+   "line_points": 91789,
+   "lines": 32,
+   "D": {
+    "230": 0.2994060516357422,
+    "400": 1.0759143829345703,
+    "700": 0.9966163635253906,
+    "1000": -0.002834320068359375
+   },
+   "dense_k": 1,
+   "dense_within_half": 0.4694495356164666,
+   "dense_nodes": 9760359
+  },
+  {
+   "label": "T1r36a40_s1",
+   "fibres": 39,
+   "series": "rays",
+   "source": "$P/arms7/compare/T1r36a40_s1__vs__team_s1.json",
+   "checkpoint_sha256": "f5e3214a7d8d4b81585c88b474df5845662d7c57ecf4df6bc75c2ab90f0f9a44",
+   "k": 0,
+   "held": {
+    "as_defined": 0.4595070422535211,
+    "best_offset": 0.4595070422535211,
+    "median_centred": 0.5845070422535211
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.6896551724137931,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 2,
+   "train_as_defined": 0.7905355832721936,
+   "train_records": 2726,
+   "f025": 0.4641296887426598,
+   "f05": 0.7654838815108564,
+   "jumps_per_1k": 1.6341827452091209,
+   "line_points": 91789,
+   "lines": 32,
+   "D": {
+    "230": -0.015761852264404297,
+    "400": 0.15766096115112305,
+    "700": 0.2604198455810547,
+    "1000": -0.0501251220703125
+   },
+   "dense_k": 0,
+   "dense_within_half": 0.6845163212946032,
+   "dense_nodes": 9758172
+  },
+  {
+   "label": "T1r36a77_s1",
+   "fibres": 75,
+   "series": "rays",
+   "source": "$P/arms7/compare/T1r36a77_s1__vs__team_s1.json",
+   "checkpoint_sha256": "a2c30134b8177bed79e39d22aa0b868005dfbbe202241d491f9055f7f41bcb97",
+   "k": 0,
+   "held": {
+    "as_defined": 0.5492957746478873,
+    "best_offset": 0.5492957746478873,
+    "median_centred": 0.6408450704225352
+   },
+   "held_records": 568,
+   "held_fibres": 11,
+   "held_consistency": 0.7368421052631579,
+   "held_consistency_fibres": 10,
+   "held_consistency_above_90": 1,
+   "train_as_defined": 0.9563462949376376,
+   "train_records": 2726,
+   "f025": 0.47478456024142324,
+   "f05": 0.7658216126115329,
+   "jumps_per_1k": 2.02638660405931,
+   "line_points": 91789,
+   "lines": 32,
+   "D": {
+    "230": -0.14214515686035156,
+    "400": 0.15982484817504883,
+    "700": 0.2145395278930664,
+    "1000": -0.0155181884765625
+   },
+   "dense_k": 0,
+   "dense_within_half": 0.7500217760974487,
+   "dense_nodes": 9758406
+  }
+ ],
+ "reference_from": "$P/arms7/compare/T1r36_s1__vs__team_s1.json"
+}

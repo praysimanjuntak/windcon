@@ -1,0 +1,22 @@
+DRY RUN 2026-11-27 12:47:40: dataset_from_store.sh $P/pp_final/store_run/dataset $P/pp_final/store_run/out/store_team_s1 (CORE_RADIUS=230; writes nothing)
+# 1. $P/pp_final/store_run/out/store_team_s1/seed_dataset: spiral-scroll.json, umbilicus.json, tracks and lasagna_inputs of $P/pp_final/store_run/dataset
+mkdir -p $P/pp_final/store_run/out/store_team_s1/seed_dataset
+ln -sfn $P/pp_final/store_run/dataset/spiral-scroll.json $P/pp_final/store_run/out/store_team_s1/seed_dataset/spiral-scroll.json
+ln -sfn $P/pp_final/store_run/dataset/umbilicus.json $P/pp_final/store_run/out/store_team_s1/seed_dataset/umbilicus.json
+ln -sfn $P/pp_final/store_run/dataset/tracks $P/pp_final/store_run/out/store_team_s1/seed_dataset/tracks
+ln -sfn $P/pp_final/store_run/dataset/lasagna_inputs $P/pp_final/store_run/out/store_team_s1/seed_dataset/lasagna_inputs
+# 2. kept: $P/pp_final/store_run/out/store_team_s1/store_core230 (it has manifest.json)
+# 2. $P/pp_final/store_run/out/store_team_s1/tracks_core230: the track store without the tracks whose two ends lie within 230 voxels of the axis
+rm -rf $P/pp_final/store_run/out/store_team_s1/tracks_core230.partial
+(cd $P/villa/spiral-fitting && .venv/bin/python $P/pp_final/clone/experiments/spiral_fit/filter_tracks_core.py $P/pp_final/store_run/out/store_team_s1/seed_dataset 230 $P/pp_final/store_run/out/store_team_s1/tracks_core230)
+# 3. $P/pp_final/store_run/out/store_team_s1/dataset (core radius 230)
+mkdir -p $P/pp_final/store_run/out/store_team_s1/dataset
+echo 230 > $P/pp_final/store_run/out/store_team_s1/dataset/CORE_RADIUS
+ln -sfn $P/pp_final/store_run/out/store_team_s1/seed_dataset/umbilicus.json $P/pp_final/store_run/out/store_team_s1/dataset/umbilicus.json
+ln -sfn $P/pp_final/store_run/out/store_team_s1/seed_dataset/lasagna_inputs $P/pp_final/store_run/out/store_team_s1/dataset/lasagna_inputs
+cp $P/pp_final/store_run/out/store_team_s1/seed_dataset/spiral-scroll.json $P/pp_final/store_run/out/store_team_s1/dataset/spiral-scroll.json
+ln -sfn $P/pp_final/store_run/out/store_team_s1/tracks_core230/tracks $P/pp_final/store_run/out/store_team_s1/dataset/tracks
+ln -sfn $P/pp_final/store_run/out/store_team_s1/store_core230 $P/pp_final/store_run/out/store_team_s1/dataset/winding_inference
+ln -sfn $P/pp_final/store_run/out/store_team_s1/outer_shell $P/pp_final/store_run/out/store_team_s1/dataset/outer_shell
+# then: exit 0 only when $P/pp_final/store_run/out/store_team_s1/dataset holds every item the fit reads
+exit 0

@@ -1,0 +1,7 @@
+{
+ "input_use_outer_shell": true,
+ "model_gap_expander_capacity_windings": 70,
+ "model_gap_expander_num_windings": 70,
+ "model_initial_dr_per_winding": 20.0,
+ "shell_outer_winding_idx": 62
+}

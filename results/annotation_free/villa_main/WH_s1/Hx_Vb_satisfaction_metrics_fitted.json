@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "satisfied_patches": 25346,
+    "total_patches": 135433,
+    "satisfied_patches_fraction": 0.1871478886238952,
+    "satisfied_patches_area": 1397260880.0,
+    "all_patches_area": 7881535840.0,
+    "satisfied_patches_area_weighted_fraction": 0.1772828175073045,
+    "boundary_satisfied_patches": 30270,
+    "boundary_total_patches": 135433,
+    "boundary_satisfied_patches_fraction": 0.22350534950861312,
+    "satisfied_area": 5294007360.0,
+    "total_area": 7881535840.0,
+    "satisfied_area_fraction": 0.6716974289620181,
+    "satisfied_tracks": 603521,
+    "total_tracks": 1329533,
+    "satisfied_tracks_fraction": 0.4539345770281746,
+    "satisfied_track_points": 80241201,
+    "total_track_points": 109631005,
+    "satisfied_track_points_fraction": 0.7319206915963236
+  }
+}

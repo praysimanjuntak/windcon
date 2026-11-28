@@ -1,0 +1,67 @@
+{
+ "title": "How large a band is: quartiles over the 3984 loaded band-seed patches",
+ "source": {
+  "joined": "$NOTES/patch_zones/mac_run/with_new/patches_joined.npz"
+ },
+ "fits": [
+  "ours_Va",
+  "ours_Vb",
+  "team_s1",
+  "team_s2",
+  "cpu_MSEM6_s1",
+  "cpu_WD_s1_Va",
+  "cpu_WD_s1_Vb",
+  "cpu_WE_s1_Va",
+  "cpu_WE_s1_Vb",
+  "cpu_WSc230",
+  "cpu_WSc230_Va",
+  "cpu_WSrel_Va",
+  "cpu_teamsettings_s1",
+  "WG_s1_Va",
+  "WG_s1_Vb",
+  "WG_s1_HxVb",
+  "WH_s1_Va",
+  "WH_s1_Vb",
+  "WH_s1_HxVb",
+  "WG_s2_Va",
+  "WG_s2_Vb",
+  "WL_s1_Va",
+  "WN_s1_Va",
+  "WN_s1_Vb",
+  "WM_s1_Va",
+  "WM_s1_Vb"
+ ],
+ "min_patches": 20,
+ "computed": "min, Q1, median, Q3, max of each column of patches_geometry over loaded band-seed patches (held out or not)",
+ "n": 3984,
+ "quartiles": {
+  "z extent (z_max - z_min, slices)": [
+   18.14111328125,
+   309.80848693847656,
+   537.1509399414062,
+   782.7533264160156,
+   956.32177734375
+  ],
+  "angular extent (ang_span_deg, degrees about the axis)": [
+   2.4808849584479065,
+   30.663541139973148,
+   52.038250507880925,
+   80.45799803280138,
+   359.9475278132118
+  ],
+  "radial extent (r_max - r_min, voxels)": [
+   8.101455270613087,
+   116.69927206948721,
+   164.11168279037014,
+   238.05853392906482,
+   673.7762726030454
+  ],
+  "area (total_area_fitter, voxels\u00b2)": [
+   400.0,
+   96400.0,
+   245200.0,
+   422900.0,
+   837600.0
+  ]
+ }
+}

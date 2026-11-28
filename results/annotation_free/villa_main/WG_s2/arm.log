@@ -1,0 +1,13 @@
+2026-11-23 20:25:52 WG_s2: start (stages Va Vb; store $POD/main332/runs/main/m6seam22_run.vcobj; inputs $POD/main332/arms/inputs_rays_core230.json; cache $POD/main332/runs/main/cache; CPUs 0-7; MPS none)
+2026-11-23 20:25:52 WG_s2: Va waits for the loading lock
+2026-11-23 20:56:47 WG_s2: === Va  (card free 24563 MiB)
+2026-11-23 21:23:47 WG_s2: Va released the loading lock after 1620 s
+2026-11-23 22:39:30 WG_s2: Va exit 0 after 6163 s; tracebacks 0
+2026-11-23 22:39:30 WG_s2: held-out pass of Va left out (NO_HELD)
+2026-11-23 22:39:30 WG_s2: Vb waits for the loading lock
+2026-11-23 22:54:49 WG_s2: === Vb from $POD/main332/arms/WG_s2/Va/checkpoint_fitted.ckpt (card free 18278 MiB)
+2026-11-23 23:22:29 WG_s2: Vb released the loading lock after 1660 s
+2026-11-24 02:03:59 WG_s2: Vb exit 0 after 11350 s; tracebacks 0
+2026-11-24 02:03:59 WG_s2: held-out pass of Vb left out (NO_HELD)
+2026-11-24 02:03:59 WG_s2: pruned Va/checkpoint_fitted.ckpt
+2026-11-24 02:03:59 WG_s2: done

@@ -5,6 +5,11 @@ slices of the CT volume, linked through z into chains, and **relative windings**
 neighbouring paths (pairs of points on adjacent sheets, one winding apart). Both are written as
 point-collection documents that `villa/spiral-fitting/fit_spiral.py` already consumes.
 
+**New in November 2026.** One fit of the whole of PHerc. 0332 without annotation of that scroll puts 57.0 % of the
+points of the Scroll Prize team's 51 hand-traced lines within a quarter winding, as the team's annotated fit does
+(57.0 %): the recipe, one command, the measurements and where it fails are in
+[`experiments/annotation_free/`](experiments/annotation_free/README.md).
+
 ## Findings in brief
 
 Points 1–7 are measured on PHerc. Paris 4 with the published `fit_spiral.py`, scored on human
@@ -12,7 +17,7 @@ annotations the fits never saw (details and numbers in the sections below). Roun
 things about points 2–5: their fits ran without villa's surface tracks, the fitter's default, and
 92 % of the verified patches they call human were grown automatically. Point 6 is the result with
 the tracks on. Points 8 and 9 are on PHerc. 0332, 0139, 343 and 0358; point 10 is the ink
-screen.
+screen. Point 11 is the fit of the whole of PHerc. 0332 without annotation.
 
 1. **The tracer is precise.** 97.6 % of traced length lies on the human arc it claims (held-out
    slices); paths cover 39 % of the arcs' length. Paths link across slices into chains with 1.0 %
@@ -97,6 +102,16 @@ screen.
    the other. On PHerc. 0139 the ink maps of such windings agree with the Scroll Prize team's ink
    detection from the 2.4 µm scan at a pixel AUC of 0.80, where the hand-curated surface gives
    0.86.
+11. **A spiral fit of the whole of PHerc. 0332 without annotation**
+   ([`experiments/annotation_free/`](experiments/annotation_free/)): the team's fit settings, winding-model rays
+   built from a first fit, nothing read within 230 voxels of the axis. On the team's 51 hand-traced lines it has
+   57.0 % of points within a quarter winding (two stages; three more seeds 56.75 to 56.89 %, the team's current
+   code 56.9 %); the team's annotated fit has 57.0 %. Above z 4700 it lies one winding off between radius 300 and
+   700, and beyond radius 800 it is about three windings short. Reading the patches the team's dataset makes
+   automatically, in place of the tracks as the team's fit does, two seeds hold 69.4 and 68.7 % of the fibre
+   strips' area on one winding (the recipe alone 54.9 %, the annotated fit 70.4 %) with a quarter and a sixth of
+   the recipe's jumps; on the lines they have 56.2 and 56.0 % within a quarter winding, 0.7 and 0.9 points under
+   the recipe on the same code.
 
 ![All 2,553 paths traced on slice z 10425, one colour per path](results/spiral_fit/auto_z10425.png)
 
@@ -1307,6 +1322,93 @@ bash $E/screen_band.sh $P/p358/runs/minimal_s1_meshes/meshes/fitted $I/out/lane3
   9.362 20 100
 bash $E/triage_lane.sh $I/out/lane358_minimal 9.362
 ```
+
+## A spiral fit of PHerc. 0332 without annotation (`experiments/annotation_free/`)
+
+One command fits the Scroll Prize team's spiral model (`fit_spiral.py`) to PHerc. 0332 without human annotation of
+that scroll: no traced patches, no fibres, no winding anchors. Given by hand are the axis, the winding sense, the z
+range, the team's two per-scroll keys and the radius of the team's track rule for this scroll (230). The winding
+model it runs was trained by the team on three other scrolls with annotation of those. The fitter, the winding
+model, the fit settings (with the rule that keeps the core's tracks out of a fit), the tracks and normals, and the
+scorers are the team's. Ours are the way the winding model's ray store is built without annotation, the filter
+that leaves the core's ray crossings out of it, the measurements and the tools.
+
+The whole scroll (z 690-8395) in one fit, scored by the team's `eval/slice_eval.py` on all 51 hand-traced lines
+(about 152,100 points; a few dozen fall outside a fit's model, so the count differs slightly from fit to fit). A
+jump is a step of over half a winding between consecutive points of a line.
+
+| fit | stages | within 1/4 winding | within 1/2 | jumps per 1,000 points |
+|---|---|---|---|---|
+| the team's settings, tracks and normals | two | 47.14 % | 78.31 % | 0.23 |
+| + winding-model rays (pair term), the core read (its tracks and its ray crossings) | first | 43.64 % | 73.72 % | 0.67 |
+| the same without the core's tracks (the team's rule); without the core's ray crossings | first | 55.95 %; 55.84 % | 84.81 %; 84.67 % | 0.68; 0.72 |
+| the same without both: the recipe, seed 1 | first | 55.89 % | 84.69 % | 0.78 |
+| the recipe, seed 2 | first | 56.00 % | 84.79 % | 0.91 |
+| **the recipe, two stages (seed 1)** | two | **57.01 %** | **85.15 %** | 1.20 |
+| the recipe, two stages, seed 2 | two | 56.89 % | 85.11 % | 1.26 |
+| the recipe, two stages, seeds 3; 4 (second stage on our 12 GB card) | two | 56.75 %; 56.83 % | 85.02 %; 85.07 % | 1.17; 1.25 |
+| the recipe on the team's current code (villa main `f29334cd8`) | first | 56.05 % | 84.88 % | 0.76 |
+| the same, two stages | two | 56.88 % | 85.11 % | 1.25 |
+| the recipe on the head of villa main (`ee9198c85`), from the published ray store as it is, on our 12 GB card | first | 56.03 % | 84.71 % | 0.79 |
+| the same, two stages | two | 56.70 % | 84.95 % | 1.21 |
+| the team's annotated fit, its first stage as published | first | 54.39 % | 83.98 % | |
+| the team's annotated fit (MSEM6, seed 1) | two | 56.97 % | 85.81 % | 1.04 |
+| the recipe reading the team's automatic patches (bands and strips; villa main), seed 1 | two | 56.20 % | 86.32 % | 0.30 |
+| the same, seed 2 | two | 56.00 % | 86.07 % | 0.21 |
+| the same without the ray store, seed 1 | two | 51.38 % | 83.15 % | 0.13 |
+| the same with every track kept beside the patches, seed 1 | two | 56.56 % | 85.71 % | 0.40 |
+
+![Each line's share within a quarter winding, four fits](experiments/annotation_free/figures/whole_scroll_lines.png)
+*Each of the 51 lines, by height: the recipe (two stages) against the team's annotated fit, the team's settings alone
+and the fit that reads the core (its tracks and its ray crossings).*
+
+![The scan on the surface of one winding, four fits](experiments/annotation_free/figures/render_001006_crop1.png)
+*The scan on the surface of one winding in four fits (top to bottom: the team's settings alone, the recipe, the
+recipe reading the team's automatic patches, the team's annotated fit); the ticks are a hand-traced line. Fibres
+cross nearly everywhere on the team's fit and on the fit that reads the automatic patches; the recipe shows them
+over the last third of the window and below the line on the left, and swirls, where it passes through sheets,
+elsewhere.*
+
+- On the whole scroll the fit with rays must not read both the tracks and the ray crossings of the core (within
+  230 voxels of the axis): with both it has 43.6 %. Leaving out the tracks there (a rule of the team's current
+  code that the pinned version lacks; the recipe applies it to the track store) gives 55.95 %, leaving out the ray
+  crossings (our filter) 55.84 %, and both, as the recipe runs, 55.9 to 56.0 %. On the head of villa main the
+  published ray store as it is gives 56.03 % with main's track rule on and 44.09 % with that key at its default.
+  Which of the fitter's ray terms is used does not matter once the core is out (56.35 % with both,
+  first stage). No line was held out from that choice: the fit without the core is higher on 45 of the 51 lines
+  in each of two seeds, by about 18 points on the 30 inner lines and 3 to 4 on the 21 outer.
+- From the ray store we publish (71 MB, a release asset) step 3 alone runs on a 12 GB card: both stages in 3.7 hours
+  from a fresh clone, 56.9 % and 85.2 %.
+- It repeats: four seeds have 56.75 to 57.01 % after two stages (55.89 to 56.00 % after the first), and two of them
+  lie on the same surfaces at 95 to 98 % of ten million grid nodes in each of four windows.
+- Along the lines the recipe's fit and the team's are nearer each other (rms difference 0.25 windings) than either is
+  to the lines (0.36 and 0.35).
+- The hand-traced lines lie between z 1900 and 4400. On the team's winding anchors (derived from its network of
+  hand-annotated fibres), above z 4700 the fit lies one winding off between radius 300 and 700, and beyond radius
+  800 it counts about three windings fewer than the anchors. Inside radius 230 it reads no ray crossing and no
+  track with both ends there.
+- The team's fit also reads about 131,000 strips built around fibres, which the dataset's README calls automatically
+  traced; the recipe has nothing from fibres. Of the area of the strips that run up the scroll, 48 % lies on one
+  winding of the recipe's fit and 71 % on one of the team's; of those that run round it, as the hand-traced lines
+  do, 60 % and 71 %.
+- Reading the patches the team's dataset makes automatically (4,000 bands grown from tracks, 131,000 strips built
+  around automatically traced fibres), in place of nearly all the tracks as the team's fit does and still without
+  the anchor and fibre inputs, two seeds of the recipe hold 69.4 and 68.7 % of the strips they read (the recipe
+  alone 54.9 %, the team's fit 70.4 %) and have 56.2 / 86.3 and 56.0 / 86.1 % on the lines with 0.30 and 0.21
+  jumps: 0.7 and 0.9 points under the recipe on the same code within a quarter winding, 1.2 and 1.0 over it within
+  half, a quarter and a sixth of its jumps. The numbering and the outer shortfall stay; the pocket above z 4700 is
+  gone in one seed and there in the other. They leave out the 280 strips we take to follow hand-annotated fibres
+  (a fit with them scored the same). Three quarters of the strips come from a fibre model trained on regions of
+  30 scrolls, this one among them; a fit that draws none of those holds them at 63.7 % (the recipe alone 56.0 %).
+  The bands alone, added to every track, change little. The rays carry the line score: without the ray store the
+  same fit has 51.4 % and 83.1 % on the lines, all of the loss on 21 of the 51 lines, where it counts 0.70
+  windings per turn instead of 0.99. With every track kept beside the patches the fit lies between: 56.6 % and
+  85.7 % with 0.40 jumps, and 62.1 % on the strips.
+- The recipe's winding numbers are its own (about ten more than the team's).
+- A fit of one 1,000-slice window is less repeatable: two seeds of one window gave 52 % and 35 % on its lines.
+
+The recipe, the settings, the measurements with what each one sees, where the fit fails, and the tools:
+[`experiments/annotation_free/README.md`](experiments/annotation_free/README.md).
 
 ## Winding-inference rays from any fit (`experiments/winding_inference/`)
 

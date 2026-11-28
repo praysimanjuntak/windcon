@@ -1,0 +1,148 @@
+{
+ "checkpoint": "$POD/P/p332/runs/Y2out_s5/checkpoint_fitted.ckpt",
+ "all": {
+  "lines": 14,
+  "points": 36829,
+  "turns": 38.548075514642754,
+  "within_a_quarter": 0.5302886312416846,
+  "within_half": 0.8041217518803118,
+  "distance_median": 0.2309589385986328,
+  "distance_p90": 0.6828437805175782,
+  "steps_over_half_a_winding_per_1000_points": 0.9503380488202232,
+  "line_median_within_a_quarter": 0.5351508916323731,
+  "fit_windings_per_turn_median": 0.9445029302151484,
+  "fit_windings_per_turn_10th_90th": [
+   0.901741157000056,
+   1.0145368263940104
+  ],
+  "points_over_three_windings_off": 1
+ },
+ "lines": {
+  "dj_20261023T141346553_001001": {
+   "z": 3559.136385388359,
+   "points": 3078,
+   "turns": 3.0369266588377664,
+   "within_a_quarter": 0.4766081871345029,
+   "within_half": 0.7693307342430149,
+   "steps_over_half_a_winding": 4,
+   "fit_windings_per_turn": 0.9538381628723883
+  },
+  "dj_20261023T141346553_001002": {
+   "z": 3511.1179980851994,
+   "points": 887,
+   "turns": 0.28748601148739106,
+   "within_a_quarter": 0.26719278466741825,
+   "within_half": 0.4633596392333709,
+   "steps_over_half_a_winding": 3,
+   "fit_windings_per_turn": -0.07685501493688895
+  },
+  "dj_20261023T141346553_001022": {
+   "z": 4378.371777194012,
+   "points": 2916,
+   "turns": 3.163061166223721,
+   "within_a_quarter": 0.4502743484224966,
+   "within_half": 0.7486282578875172,
+   "steps_over_half_a_winding": 3,
+   "fit_windings_per_turn": 0.9876414757359863
+  },
+  "dj_20261023T141346553_001023": {
+   "z": 4297.035329726337,
+   "points": 2916,
+   "turns": 3.1761533866612877,
+   "within_a_quarter": 0.522633744855967,
+   "within_half": 0.7781207133058985,
+   "steps_over_half_a_winding": 1,
+   "fit_windings_per_turn": 0.9472478711347988
+  },
+  "dj_20261023T141346553_001024": {
+   "z": 4214.705185357156,
+   "points": 2916,
+   "turns": 3.1904141386293574,
+   "within_a_quarter": 0.5308641975308642,
+   "within_half": 0.852880658436214,
+   "steps_over_half_a_winding": 1,
+   "fit_windings_per_turn": 0.9919682503795192
+  },
+  "dj_20261023T141346553_001025": {
+   "z": 4131.9801207143155,
+   "points": 2916,
+   "turns": 3.196583734670144,
+   "within_a_quarter": 0.5699588477366255,
+   "within_half": 0.828875171467764,
+   "steps_over_half_a_winding": 2,
+   "fit_windings_per_turn": 1.0045822872630987
+  },
+  "dj_20261023T141346553_001026": {
+   "z": 4049.991717081908,
+   "points": 2916,
+   "turns": 3.196153963989368,
+   "within_a_quarter": 0.6056241426611797,
+   "within_half": 0.8882030178326474,
+   "steps_over_half_a_winding": 0,
+   "fit_windings_per_turn": 1.0188030574501155
+  },
+  "dj_20261023T141346553_001027": {
+   "z": 3968.3306941869746,
+   "points": 2916,
+   "turns": 3.190788622723351,
+   "within_a_quarter": 0.5984224965706447,
+   "within_half": 0.8583676268861454,
+   "steps_over_half_a_winding": 1,
+   "fit_windings_per_turn": 0.9417579892954981
+  },
+  "dj_20261023T141346553_001028": {
+   "z": 3886.8442674862895,
+   "points": 2916,
+   "turns": 3.1776900274425586,
+   "within_a_quarter": 0.586076817558299,
+   "within_half": 0.8755144032921811,
+   "steps_over_half_a_winding": 1,
+   "fit_windings_per_turn": 0.9357257490902043
+  },
+  "dj_20261023T141346553_001029": {
+   "z": 3804.9307005227233,
+   "points": 2916,
+   "turns": 3.1717482182105923,
+   "within_a_quarter": 0.5655006858710563,
+   "within_half": 0.8340192043895748,
+   "steps_over_half_a_winding": 3,
+   "fit_windings_per_turn": 0.914071325649835
+  },
+  "dj_20261023T141346553_001030": {
+   "z": 3722.6959313236353,
+   "points": 2916,
+   "turns": 3.1635392415201267,
+   "within_a_quarter": 0.5486968449931413,
+   "within_half": 0.8220164609053497,
+   "steps_over_half_a_winding": 4,
+   "fit_windings_per_turn": 0.9249099835008365
+  },
+  "dj_20261023T141346553_001031": {
+   "z": 3640.7078324550475,
+   "points": 2916,
+   "turns": 3.1577412077701887,
+   "within_a_quarter": 0.539437585733882,
+   "within_half": 0.8209876543209876,
+   "steps_over_half_a_winding": 5,
+   "fit_windings_per_turn": 0.9281958465968349
+  },
+  "dj_20261023T141346553_001032": {
+   "z": 3558.5277181935967,
+   "points": 2916,
+   "turns": 3.1597040903011644,
+   "within_a_quarter": 0.5257201646090535,
+   "within_half": 0.7925240054869684,
+   "steps_over_half_a_winding": 6,
+   "fit_windings_per_turn": 0.8964567990072936
+  },
+  "dj_20261023T141346553_001033": {
+   "z": 3509.943486323982,
+   "points": 788,
+   "turns": 0.28008504617573765,
+   "within_a_quarter": 0.25888324873096447,
+   "within_half": 0.38071065989847713,
+   "steps_over_half_a_winding": 1,
+   "fit_windings_per_turn": 1.5861596078080713
+  }
+ }
+}

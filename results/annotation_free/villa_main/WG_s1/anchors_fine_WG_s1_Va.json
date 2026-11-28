@@ -1,0 +1,736 @@
+{
+ "checkpoint": "$POD/wg_ckpt/WG_s1_Va.ckpt",
+ "anchors": 24452,
+ "by_true_winding": {
+  "0-20": {
+   "anchors": 4014,
+   "fit_windings_per_true_winding": 1.2050198629667983,
+   "fit_minus_true_median": 9.919532775878906
+  },
+  "20-40": {
+   "anchors": 8840,
+   "fit_windings_per_true_winding": 0.9944556905771119,
+   "fit_minus_true_median": 10.089359283447266
+  },
+  "40-70": {
+   "anchors": 11598,
+   "fit_windings_per_true_winding": 0.8164655842190515,
+   "fit_minus_true_median": 8.046791076660156
+  }
+ },
+ "by_radius": {
+  "100-200": {
+   "anchors": 426,
+   "true_winding_median": 4.0,
+   "fit_coordinate_median": 12.280136585235596,
+   "fit_minus_true_median": 6.740834712982178
+  },
+  "200-300": {
+   "anchors": 846,
+   "true_winding_median": 10.0,
+   "fit_coordinate_median": 18.66585922241211,
+   "fit_minus_true_median": 8.806099891662598
+  },
+  "300-400": {
+   "anchors": 1145,
+   "true_winding_median": 13.0,
+   "fit_coordinate_median": 22.816226959228516,
+   "fit_minus_true_median": 9.957021713256836
+  },
+  "400-500": {
+   "anchors": 2654,
+   "true_winding_median": 19.0,
+   "fit_coordinate_median": 29.4655704498291,
+   "fit_minus_true_median": 10.135628700256348
+  },
+  "500-600": {
+   "anchors": 2783,
+   "true_winding_median": 22.0,
+   "fit_coordinate_median": 32.0494499206543,
+   "fit_minus_true_median": 10.12518310546875
+  },
+  "600-700": {
+   "anchors": 2150,
+   "true_winding_median": 29.0,
+   "fit_coordinate_median": 39.13707160949707,
+   "fit_minus_true_median": 10.049539566040039
+  },
+  "700-800": {
+   "anchors": 2753,
+   "true_winding_median": 38.0,
+   "fit_coordinate_median": 47.86021423339844,
+   "fit_minus_true_median": 9.834060668945312
+  },
+  "800-900": {
+   "anchors": 3626,
+   "true_winding_median": 45.0,
+   "fit_coordinate_median": 53.56926918029785,
+   "fit_minus_true_median": 8.919151306152344
+  },
+  "900-1000": {
+   "anchors": 3383,
+   "true_winding_median": 50.0,
+   "fit_coordinate_median": 57.74601745605469,
+   "fit_minus_true_median": 8.210830688476562
+  },
+  "1000-1100": {
+   "anchors": 2547,
+   "true_winding_median": 55.0,
+   "fit_coordinate_median": 61.832664489746094,
+   "fit_minus_true_median": 7.535152435302734
+  },
+  "1100-1200": {
+   "anchors": 1310,
+   "true_winding_median": 55.0,
+   "fit_coordinate_median": 62.66070747375488,
+   "fit_minus_true_median": 7.485898971557617
+  },
+  "1200-1300": {
+   "anchors": 522,
+   "true_winding_median": 56.0,
+   "fit_coordinate_median": 63.75614356994629,
+   "fit_minus_true_median": 7.4937896728515625
+  },
+  "1300-1400": {
+   "anchors": 206,
+   "true_winding_median": 54.0,
+   "fit_coordinate_median": 61.90447235107422,
+   "fit_minus_true_median": 7.7106781005859375
+  },
+  "1400-1500": {
+   "anchors": 91,
+   "true_winding_median": 57.0,
+   "fit_coordinate_median": 64.93383026123047,
+   "fit_minus_true_median": 7.4574432373046875
+  }
+ },
+ "by_height": {
+  "500-1000": {
+   "300-400": {
+    "anchors": 18,
+    "fit_minus_true_median": 10.166754722595215,
+    "within_half_of_median": 0.7222222222222222
+   },
+   "400-500": {
+    "anchors": 27,
+    "fit_minus_true_median": 10.125469207763672,
+    "within_half_of_median": 0.7777777777777778
+   },
+   "500-600": {
+    "anchors": 21,
+    "fit_minus_true_median": 10.060678482055664,
+    "within_half_of_median": 0.6666666666666666
+   },
+   "800-1000": {
+    "anchors": 39,
+    "fit_minus_true_median": 9.184123992919922,
+    "within_half_of_median": 0.23076923076923078
+   }
+  },
+  "1000-1500": {
+   "0-230": {
+    "anchors": 27,
+    "fit_minus_true_median": 6.681659698486328,
+    "within_half_of_median": 0.18518518518518517
+   },
+   "230-300": {
+    "anchors": 20,
+    "fit_minus_true_median": 9.360093116760254,
+    "within_half_of_median": 0.3
+   },
+   "300-400": {
+    "anchors": 53,
+    "fit_minus_true_median": 9.889951705932617,
+    "within_half_of_median": 0.5471698113207547
+   },
+   "400-500": {
+    "anchors": 186,
+    "fit_minus_true_median": 9.924755096435547,
+    "within_half_of_median": 0.8172043010752689
+   },
+   "500-600": {
+    "anchors": 163,
+    "fit_minus_true_median": 10.050483703613281,
+    "within_half_of_median": 0.7484662576687117
+   },
+   "600-700": {
+    "anchors": 53,
+    "fit_minus_true_median": 10.120037078857422,
+    "within_half_of_median": 0.7169811320754716
+   },
+   "700-800": {
+    "anchors": 86,
+    "fit_minus_true_median": 9.06747817993164,
+    "within_half_of_median": 0.46511627906976744
+   },
+   "800-1000": {
+    "anchors": 422,
+    "fit_minus_true_median": 8.690670013427734,
+    "within_half_of_median": 0.5379146919431279
+   },
+   "1000-end": {
+    "anchors": 245,
+    "fit_minus_true_median": 7.6678924560546875,
+    "within_half_of_median": 0.3346938775510204
+   }
+  },
+  "1500-2000": {
+   "0-230": {
+    "anchors": 181,
+    "fit_minus_true_median": 6.851478576660156,
+    "within_half_of_median": 0.20994475138121546
+   },
+   "230-300": {
+    "anchors": 124,
+    "fit_minus_true_median": 8.505932807922363,
+    "within_half_of_median": 0.717741935483871
+   },
+   "300-400": {
+    "anchors": 80,
+    "fit_minus_true_median": 9.795555114746094,
+    "within_half_of_median": 0.5125
+   },
+   "400-500": {
+    "anchors": 274,
+    "fit_minus_true_median": 10.071038246154785,
+    "within_half_of_median": 0.843065693430657
+   },
+   "500-600": {
+    "anchors": 287,
+    "fit_minus_true_median": 10.089178085327148,
+    "within_half_of_median": 0.8327526132404182
+   },
+   "600-700": {
+    "anchors": 187,
+    "fit_minus_true_median": 10.02462387084961,
+    "within_half_of_median": 0.8235294117647058
+   },
+   "700-800": {
+    "anchors": 89,
+    "fit_minus_true_median": 9.988792419433594,
+    "within_half_of_median": 0.43820224719101125
+   },
+   "800-1000": {
+    "anchors": 368,
+    "fit_minus_true_median": 8.526655197143555,
+    "within_half_of_median": 0.4701086956521739
+   },
+   "1000-end": {
+    "anchors": 171,
+    "fit_minus_true_median": 7.646892547607422,
+    "within_half_of_median": 0.5380116959064327
+   }
+  },
+  "2000-2500": {
+   "0-230": {
+    "anchors": 55,
+    "fit_minus_true_median": 6.282820224761963,
+    "within_half_of_median": 0.14545454545454545
+   },
+   "230-300": {
+    "anchors": 96,
+    "fit_minus_true_median": 8.55975341796875,
+    "within_half_of_median": 0.5520833333333334
+   },
+   "300-400": {
+    "anchors": 229,
+    "fit_minus_true_median": 9.883121490478516,
+    "within_half_of_median": 0.6812227074235808
+   },
+   "400-500": {
+    "anchors": 296,
+    "fit_minus_true_median": 10.165698051452637,
+    "within_half_of_median": 0.8547297297297297
+   },
+   "500-600": {
+    "anchors": 277,
+    "fit_minus_true_median": 10.104331970214844,
+    "within_half_of_median": 0.8339350180505415
+   },
+   "600-700": {
+    "anchors": 427,
+    "fit_minus_true_median": 9.978755950927734,
+    "within_half_of_median": 0.8992974238875878
+   },
+   "700-800": {
+    "anchors": 559,
+    "fit_minus_true_median": 9.99985122680664,
+    "within_half_of_median": 0.8085867620751341
+   },
+   "800-1000": {
+    "anchors": 797,
+    "fit_minus_true_median": 9.726295471191406,
+    "within_half_of_median": 0.43914680050188204
+   },
+   "1000-end": {
+    "anchors": 198,
+    "fit_minus_true_median": 7.708778381347656,
+    "within_half_of_median": 0.37373737373737376
+   }
+  },
+  "2500-3000": {
+   "0-230": {
+    "anchors": 38,
+    "fit_minus_true_median": 7.37107515335083,
+    "within_half_of_median": 0.23684210526315788
+   },
+   "230-300": {
+    "anchors": 26,
+    "fit_minus_true_median": 8.849944114685059,
+    "within_half_of_median": 0.6923076923076923
+   },
+   "300-400": {
+    "anchors": 45,
+    "fit_minus_true_median": 10.020612716674805,
+    "within_half_of_median": 0.7111111111111111
+   },
+   "400-500": {
+    "anchors": 140,
+    "fit_minus_true_median": 10.150397300720215,
+    "within_half_of_median": 0.7785714285714286
+   },
+   "500-600": {
+    "anchors": 102,
+    "fit_minus_true_median": 10.10487174987793,
+    "within_half_of_median": 0.7156862745098039
+   },
+   "600-700": {
+    "anchors": 40,
+    "fit_minus_true_median": 9.895376205444336,
+    "within_half_of_median": 0.775
+   },
+   "700-800": {
+    "anchors": 174,
+    "fit_minus_true_median": 9.396949768066406,
+    "within_half_of_median": 0.42528735632183906
+   },
+   "800-1000": {
+    "anchors": 618,
+    "fit_minus_true_median": 8.040218353271484,
+    "within_half_of_median": 0.25080906148867316
+   },
+   "1000-end": {
+    "anchors": 398,
+    "fit_minus_true_median": 7.348819732666016,
+    "within_half_of_median": 0.550251256281407
+   }
+  },
+  "3000-3500": {
+   "0-230": {
+    "anchors": 30,
+    "fit_minus_true_median": 5.611058712005615,
+    "within_half_of_median": 0.26666666666666666
+   },
+   "230-300": {
+    "anchors": 31,
+    "fit_minus_true_median": 8.753650665283203,
+    "within_half_of_median": 0.7096774193548387
+   },
+   "300-400": {
+    "anchors": 48,
+    "fit_minus_true_median": 9.960514068603516,
+    "within_half_of_median": 0.6875
+   },
+   "400-500": {
+    "anchors": 236,
+    "fit_minus_true_median": 10.039677619934082,
+    "within_half_of_median": 0.7669491525423728
+   },
+   "500-600": {
+    "anchors": 219,
+    "fit_minus_true_median": 10.147785186767578,
+    "within_half_of_median": 0.8264840182648402
+   },
+   "600-700": {
+    "anchors": 67,
+    "fit_minus_true_median": 10.113880157470703,
+    "within_half_of_median": 0.6865671641791045
+   },
+   "700-800": {
+    "anchors": 166,
+    "fit_minus_true_median": 8.400760650634766,
+    "within_half_of_median": 0.42771084337349397
+   },
+   "800-1000": {
+    "anchors": 523,
+    "fit_minus_true_median": 7.745735168457031,
+    "within_half_of_median": 0.38049713193116635
+   },
+   "1000-end": {
+    "anchors": 393,
+    "fit_minus_true_median": 7.740047454833984,
+    "within_half_of_median": 0.5979643765903307
+   }
+  },
+  "3500-4000": {
+   "0-230": {
+    "anchors": 94,
+    "fit_minus_true_median": 7.8037614822387695,
+    "within_half_of_median": 0.2765957446808511
+   },
+   "230-300": {
+    "anchors": 128,
+    "fit_minus_true_median": 8.902297019958496,
+    "within_half_of_median": 0.65625
+   },
+   "300-400": {
+    "anchors": 189,
+    "fit_minus_true_median": 9.981155395507812,
+    "within_half_of_median": 0.7619047619047619
+   },
+   "400-500": {
+    "anchors": 426,
+    "fit_minus_true_median": 10.14653491973877,
+    "within_half_of_median": 0.9225352112676056
+   },
+   "500-600": {
+    "anchors": 405,
+    "fit_minus_true_median": 10.00762939453125,
+    "within_half_of_median": 0.7901234567901234
+   },
+   "600-700": {
+    "anchors": 206,
+    "fit_minus_true_median": 9.961444854736328,
+    "within_half_of_median": 0.6893203883495146
+   },
+   "700-800": {
+    "anchors": 281,
+    "fit_minus_true_median": 8.977737426757812,
+    "within_half_of_median": 0.33451957295373663
+   },
+   "800-1000": {
+    "anchors": 654,
+    "fit_minus_true_median": 8.624650955200195,
+    "within_half_of_median": 0.39602446483180426
+   },
+   "1000-end": {
+    "anchors": 354,
+    "fit_minus_true_median": 8.32066535949707,
+    "within_half_of_median": 0.4322033898305085
+   }
+  },
+  "4000-4500": {
+   "0-230": {
+    "anchors": 140,
+    "fit_minus_true_median": 8.335216999053955,
+    "within_half_of_median": 0.35
+   },
+   "230-300": {
+    "anchors": 48,
+    "fit_minus_true_median": 9.013440132141113,
+    "within_half_of_median": 0.3333333333333333
+   },
+   "300-400": {
+    "anchors": 71,
+    "fit_minus_true_median": 9.405048370361328,
+    "within_half_of_median": 0.49295774647887325
+   },
+   "400-500": {
+    "anchors": 142,
+    "fit_minus_true_median": 10.012679100036621,
+    "within_half_of_median": 0.7323943661971831
+   },
+   "500-600": {
+    "anchors": 133,
+    "fit_minus_true_median": 9.978885650634766,
+    "within_half_of_median": 0.7593984962406015
+   },
+   "600-700": {
+    "anchors": 270,
+    "fit_minus_true_median": 10.064393997192383,
+    "within_half_of_median": 0.8222222222222222
+   },
+   "700-800": {
+    "anchors": 200,
+    "fit_minus_true_median": 9.950061798095703,
+    "within_half_of_median": 0.67
+   },
+   "800-1000": {
+    "anchors": 470,
+    "fit_minus_true_median": 8.170600891113281,
+    "within_half_of_median": 0.5425531914893617
+   },
+   "1000-end": {
+    "anchors": 279,
+    "fit_minus_true_median": 7.819480895996094,
+    "within_half_of_median": 0.5304659498207885
+   }
+  },
+  "4500-5000": {
+   "0-230": {
+    "anchors": 51,
+    "fit_minus_true_median": 8.934402465820312,
+    "within_half_of_median": 0.6666666666666666
+   },
+   "230-300": {
+    "anchors": 77,
+    "fit_minus_true_median": 9.24508285522461,
+    "within_half_of_median": 0.5454545454545454
+   },
+   "300-400": {
+    "anchors": 113,
+    "fit_minus_true_median": 9.573348999023438,
+    "within_half_of_median": 0.504424778761062
+   },
+   "400-500": {
+    "anchors": 82,
+    "fit_minus_true_median": 10.028875350952148,
+    "within_half_of_median": 0.7804878048780488
+   },
+   "500-600": {
+    "anchors": 62,
+    "fit_minus_true_median": 10.125711441040039,
+    "within_half_of_median": 0.7419354838709677
+   },
+   "600-700": {
+    "anchors": 77,
+    "fit_minus_true_median": 10.006477355957031,
+    "within_half_of_median": 0.7662337662337663
+   },
+   "700-800": {
+    "anchors": 148,
+    "fit_minus_true_median": 9.868074417114258,
+    "within_half_of_median": 0.6216216216216216
+   },
+   "800-1000": {
+    "anchors": 479,
+    "fit_minus_true_median": 7.977481842041016,
+    "within_half_of_median": 0.3653444676409186
+   },
+   "1000-end": {
+    "anchors": 358,
+    "fit_minus_true_median": 7.878360748291016,
+    "within_half_of_median": 0.61731843575419
+   }
+  },
+  "5000-5500": {
+   "300-400": {
+    "anchors": 50,
+    "fit_minus_true_median": 9.928324699401855,
+    "within_half_of_median": 0.58
+   },
+   "400-500": {
+    "anchors": 275,
+    "fit_minus_true_median": 10.224523544311523,
+    "within_half_of_median": 0.8618181818181818
+   },
+   "500-600": {
+    "anchors": 159,
+    "fit_minus_true_median": 10.154867172241211,
+    "within_half_of_median": 0.89937106918239
+   },
+   "600-700": {
+    "anchors": 121,
+    "fit_minus_true_median": 10.28555679321289,
+    "within_half_of_median": 0.8842975206611571
+   },
+   "700-800": {
+    "anchors": 150,
+    "fit_minus_true_median": 9.935962677001953,
+    "within_half_of_median": 0.54
+   },
+   "800-1000": {
+    "anchors": 506,
+    "fit_minus_true_median": 9.232967376708984,
+    "within_half_of_median": 0.28063241106719367
+   },
+   "1000-end": {
+    "anchors": 324,
+    "fit_minus_true_median": 7.120521545410156,
+    "within_half_of_median": 0.4228395061728395
+   }
+  },
+  "5500-6000": {
+   "230-300": {
+    "anchors": 63,
+    "fit_minus_true_median": 10.037729263305664,
+    "within_half_of_median": 0.8571428571428571
+   },
+   "300-400": {
+    "anchors": 202,
+    "fit_minus_true_median": 10.132685661315918,
+    "within_half_of_median": 0.8762376237623762
+   },
+   "400-500": {
+    "anchors": 281,
+    "fit_minus_true_median": 10.183021545410156,
+    "within_half_of_median": 0.896797153024911
+   },
+   "500-600": {
+    "anchors": 301,
+    "fit_minus_true_median": 10.172395706176758,
+    "within_half_of_median": 0.8637873754152824
+   },
+   "600-700": {
+    "anchors": 217,
+    "fit_minus_true_median": 10.092582702636719,
+    "within_half_of_median": 0.847926267281106
+   },
+   "700-800": {
+    "anchors": 85,
+    "fit_minus_true_median": 9.781391143798828,
+    "within_half_of_median": 0.5058823529411764
+   },
+   "800-1000": {
+    "anchors": 289,
+    "fit_minus_true_median": 9.107738494873047,
+    "within_half_of_median": 0.3391003460207612
+   },
+   "1000-end": {
+    "anchors": 270,
+    "fit_minus_true_median": 6.922395706176758,
+    "within_half_of_median": 0.4222222222222222
+   }
+  },
+  "6000-6500": {
+   "300-400": {
+    "anchors": 27,
+    "fit_minus_true_median": 10.26655387878418,
+    "within_half_of_median": 0.7407407407407407
+   },
+   "400-500": {
+    "anchors": 113,
+    "fit_minus_true_median": 10.135665893554688,
+    "within_half_of_median": 0.7256637168141593
+   },
+   "500-600": {
+    "anchors": 293,
+    "fit_minus_true_median": 10.178699493408203,
+    "within_half_of_median": 0.8703071672354948
+   },
+   "600-700": {
+    "anchors": 118,
+    "fit_minus_true_median": 10.086517333984375,
+    "within_half_of_median": 0.8050847457627118
+   },
+   "700-800": {
+    "anchors": 246,
+    "fit_minus_true_median": 10.070671081542969,
+    "within_half_of_median": 0.7764227642276422
+   },
+   "800-1000": {
+    "anchors": 378,
+    "fit_minus_true_median": 8.264507293701172,
+    "within_half_of_median": 0.3439153439153439
+   },
+   "1000-end": {
+    "anchors": 348,
+    "fit_minus_true_median": 6.842506408691406,
+    "within_half_of_median": 0.2557471264367816
+   }
+  },
+  "6500-7000": {
+   "300-400": {
+    "anchors": 20,
+    "fit_minus_true_median": 10.009803771972656,
+    "within_half_of_median": 0.4
+   },
+   "400-500": {
+    "anchors": 63,
+    "fit_minus_true_median": 10.453788757324219,
+    "within_half_of_median": 0.7142857142857143
+   },
+   "500-600": {
+    "anchors": 180,
+    "fit_minus_true_median": 10.24664306640625,
+    "within_half_of_median": 0.7722222222222223
+   },
+   "600-700": {
+    "anchors": 279,
+    "fit_minus_true_median": 10.11984634399414,
+    "within_half_of_median": 0.7670250896057348
+   },
+   "700-800": {
+    "anchors": 323,
+    "fit_minus_true_median": 9.684890747070312,
+    "within_half_of_median": 0.4953560371517028
+   },
+   "800-1000": {
+    "anchors": 689,
+    "fit_minus_true_median": 9.037406921386719,
+    "within_half_of_median": 0.3149492017416546
+   },
+   "1000-end": {
+    "anchors": 507,
+    "fit_minus_true_median": 8.453407287597656,
+    "within_half_of_median": 0.3234714003944773
+   }
+  },
+  "7000-7500": {
+   "400-500": {
+    "anchors": 45,
+    "fit_minus_true_median": 10.480134963989258,
+    "within_half_of_median": 0.5555555555555556
+   },
+   "500-600": {
+    "anchors": 72,
+    "fit_minus_true_median": 10.31391716003418,
+    "within_half_of_median": 0.6388888888888888
+   },
+   "600-700": {
+    "anchors": 51,
+    "fit_minus_true_median": 10.054210662841797,
+    "within_half_of_median": 0.6274509803921569
+   },
+   "700-800": {
+    "anchors": 199,
+    "fit_minus_true_median": 9.944419860839844,
+    "within_half_of_median": 0.6984924623115578
+   },
+   "800-1000": {
+    "anchors": 521,
+    "fit_minus_true_median": 9.099319458007812,
+    "within_half_of_median": 0.32053742802303264
+   },
+   "1000-end": {
+    "anchors": 371,
+    "fit_minus_true_median": 6.2350616455078125,
+    "within_half_of_median": 0.18059299191374664
+   }
+  },
+  "7500-8000": {
+   "400-500": {
+    "anchors": 65,
+    "fit_minus_true_median": 10.089723587036133,
+    "within_half_of_median": 0.6923076923076923
+   },
+   "500-600": {
+    "anchors": 102,
+    "fit_minus_true_median": 10.187026023864746,
+    "within_half_of_median": 0.6666666666666666
+   },
+   "600-700": {
+    "anchors": 22,
+    "fit_minus_true_median": 9.626601219177246,
+    "within_half_of_median": 0.3181818181818182
+   },
+   "700-800": {
+    "anchors": 37,
+    "fit_minus_true_median": 9.856651306152344,
+    "within_half_of_median": 0.5405405405405406
+   },
+   "800-1000": {
+    "anchors": 204,
+    "fit_minus_true_median": 8.727750778198242,
+    "within_half_of_median": 0.16176470588235295
+   },
+   "1000-end": {
+    "anchors": 421,
+    "fit_minus_true_median": 4.972797393798828,
+    "within_half_of_median": 0.4845605700712589
+   }
+  },
+  "8000-8500": {
+   "800-1000": {
+    "anchors": 52,
+    "fit_minus_true_median": 7.417459487915039,
+    "within_half_of_median": 0.36538461538461536
+   },
+   "1000-end": {
+    "anchors": 36,
+    "fit_minus_true_median": 5.068641662597656,
+    "within_half_of_median": 0.19444444444444445
+   }
+  }
+ }
+}

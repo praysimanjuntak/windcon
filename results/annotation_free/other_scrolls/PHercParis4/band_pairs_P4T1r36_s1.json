@@ -1,0 +1,61 @@
+{
+ "store": "$P/wi/stores/TX_s1_ws8_centre",
+ "counted_by": "$P/arms3/p4/runs/P4T1r36_s1/checkpoint_fitted.ckpt",
+ "rays": 10269,
+ "pairs_left_out": 119,
+ "traced_sheet_distance_um_10_50_90": [
+  81.60000033815064,
+  115.19999824400216,
+  172.8000043460431
+ ],
+ "all": {
+  "pairs": 7051,
+  "windings_per_traced_winding": 1.061122320906091,
+  "pairs_one_traced_winding_apart": 6695,
+  "of_those_counted_as_one": 0.9251680358476475,
+  "of_those_counted_as_none": 0.0008961911874533233,
+  "of_those_counted_as_two_or_more": 0.07393577296489919
+ },
+ "by_sheet_distance_um": {
+  "0-115": {
+   "pairs": 3437,
+   "windings_per_traced_winding": 0.921834374472733,
+   "pairs_one_traced_winding_apart": 3097,
+   "of_those_counted_as_one": 0.996125282531482,
+   "of_those_counted_as_none": 0.0019373587342589602,
+   "of_those_counted_as_two_or_more": 0.0019373587342589602
+  },
+  "115-145": {
+   "pairs": 2151,
+   "windings_per_traced_winding": 1.1177440038220636,
+   "pairs_one_traced_winding_apart": 2135,
+   "of_those_counted_as_one": 0.9634660421545668,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.03653395784543326
+  },
+  "145-175": {
+   "pairs": 766,
+   "windings_per_traced_winding": 1.2736113326667806,
+   "pairs_one_traced_winding_apart": 766,
+   "of_those_counted_as_one": 0.8198433420365535,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.1801566579634465
+  },
+  "175-230": {
+   "pairs": 516,
+   "windings_per_traced_winding": 1.388170641522075,
+   "pairs_one_traced_winding_apart": 516,
+   "of_those_counted_as_one": 0.6375968992248062,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.3624031007751938
+  },
+  "230-inf": {
+   "pairs": 181,
+   "windings_per_traced_winding": 1.4887702688986426,
+   "pairs_one_traced_winding_apart": 181,
+   "of_those_counted_as_one": 0.5248618784530387,
+   "of_those_counted_as_none": 0.0,
+   "of_those_counted_as_two_or_more": 0.47513812154696133
+  }
+ }
+}
