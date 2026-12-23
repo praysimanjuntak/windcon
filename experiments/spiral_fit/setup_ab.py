@@ -49,6 +49,14 @@ Variants (automatic paths are fed as drawn_control_points.json, their own sampli
      shell's radius counts, and the shell loss reads the table everywhere
   TAH, TWAH  TA and TWA with the rays' two loss weights at ten times the default: on PHerc. 343,
      where no traced shell sets the winding count, a fit follows its rays only at that weight
+  Praw, Pclean, Ptiles  A plus every unchecked auto-grown patch of the window as published, cut at
+     likely sheet switches, or cut every 32 rows and columns (github.com/praysimanjuntak/onesheet)
+  TPraw, TPclean  the same with the surface tracks;  TKraw, TKclean  and with every track kept
+     (track_exclusion_radius 0; by default a patch removes all track points within 16 voxels)
+  V, TV, TVK  every checked patch and no human point collection: without tracks, with them, and
+     with every track kept;  TVKp, Vp  TVK and V resumed for 5,000 more steps without tracks
+     (set FIT_SPIRAL_RESUME_PATH to the parent's checkpoint)
+  full_ATK  full_A with every track kept
   few family: A, Ig (gap-filled chains); rand, targ, orac (471 extra patches, select_patches.py);
      AR10, oracR10 (10-voxel deformation lattice); ALR, oracLR (fine lattice at the coarse rate);
      ANW, oracNW (no winding inference); AP, oracP (no human point collections);
@@ -104,6 +112,10 @@ AUTO_FILES = {  # relative to --postel
     "tracks": "data/PHercParis4/tracks",
     "patches_all": "data/PHercParis4/verified_patches",
     "patches_grown": "data/PHercParis4/grown_patches",
+    # Every unchecked auto-grown patch of the window, from onesheet's fit_window.py.
+    "patches_raw": "onesheet_fit/raw",
+    "patches_clean": "onesheet_fit/clean",
+    "patches_tiles": "onesheet_fit/tiles",
     "rays_tx": "wi/stores/TX_s1_ws8",
     "rays_tx_centre": "wi/stores/TX_s1_ws8_centre",
     "rays_published_thin": "wi/stores/published_thin",
@@ -115,6 +127,7 @@ NO_STRIP_DT = {"loss_weight_unattached_pcl_dt": 0.0}
 # for this 1,000-slice window; 840 scales to 88.
 MORE_STRIPS = {"sample_count_unattached_pcls_per_step": 840}
 D_SETTINGS = NO_STRIP_DT | MORE_STRIPS
+KEEP_TRACKS = {"track_exclusion_radius": 0.0}
 NO_WINDING_INFERENCE = {"input_use_winding_inference": False}
 # Automatic relative windings in the relative-windings slot; two strip files share the strip
 # draws equally, so 1,680 keeps the chains' 840.
@@ -193,8 +206,26 @@ REGIMES = {
     "sparse_TB": (False, None, TRACKS | BAND_SEED_ONLY, False, BAND_SEED_LINKS),
     "sparse_TG": (False, None, TRACKS | PATCHES_ONLY, False, GROWN_LINKS),
     "sparse_TBR": (False, "relwind", TRACKS | BAND_SEED_ONLY | D_SETTINGS, False, BAND_SEED_LINKS),
+    # Unchecked patches as published, cut at likely sheet switches, or cut every 32 rows and columns.
+    "sparse_Praw": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_raw"}),
+    "sparse_Pclean": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_clean"}),
+    "sparse_Ptiles": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_tiles"}),
+    "sparse_TPraw": (False, None, TRACKS | PATCHES_ONLY, False, TRACK_LINKS | {"verified_patches": "patches_raw"}),
+    "sparse_TPclean": (False, None, TRACKS | PATCHES_ONLY, False, TRACK_LINKS | {"verified_patches": "patches_clean"}),
+    # The same with every track kept: by default a patch removes all track points within 16 voxels.
+    "sparse_TKraw": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS, False, TRACK_LINKS | {"verified_patches": "patches_raw"}),
+    "sparse_TKclean": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS, False, TRACK_LINKS | {"verified_patches": "patches_clean"}),
+    # Every checked patch with the tracks, by default and with every track kept. The patches are not held out here.
+    "sparse_V": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_all"}),
+    "sparse_TV": (False, None, TRACKS | PATCHES_ONLY, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
+    "sparse_TVK": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
+    # 5,000 more steps without tracks, resumed from sparse_TVK and, as the control, from sparse_V (fits.sh sets the parent).
+    "sparse_TVKp": (False, None, PATCHES_ONLY | {"optimizer_num_training_steps": 35000}, False, {"verified_patches": "patches_all"}),
+    "sparse_Vp": (False, None, PATCHES_ONLY | {"optimizer_num_training_steps": 35000}, False, {"verified_patches": "patches_all"}),
     "full_A": (True, None, {}, False),
     "full_B": (True, "auto", {}, False),
+    # Every human input and every track.
+    "full_ATK": (True, None, TRACKS | KEEP_TRACKS, False, TRACK_LINKS),
     "fullnodt_A": (True, None, D_SETTINGS, False),
     "fullnodt_D": (True, "auto", D_SETTINGS, False),
     "fullnodt_E": (True, "chains", D_SETTINGS, True),
@@ -343,7 +374,7 @@ def main() -> None:
         for seed in SEEDS:
             run = f"{regime}_s{seed}"
             # Scoring resumes the checkpoint, so the model's shape settings must match training.
-            seeded = base | {"optimizer_random_seed": seed} | {k: v for k, v in extra.items() if k.startswith("model_")}
+            seeded = base | {"optimizer_random_seed": seed} | {k: v for k, v in extra.items() if k.startswith(("model_", "optimizer_num_training_steps"))}
             config = seeded | toggles(use_human, auto_key is not None) | extra
             if budget:
                 (cfg_dir / f"{run}_base.json").write_text(json.dumps(config))

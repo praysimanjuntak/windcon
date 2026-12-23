@@ -30,9 +30,13 @@ evaluate() {  # <run> <patches|pcls>
   esac
   if ! ok "$R/$1"; then log "skip eval $1 $2: training did not finish"; return; fi
   if ok "$out"; then log "skip eval $1 $2"; return; fi
-  rm -rf "$out"
-  FIT_SPIRAL_RESUME_PATH="$R/$1/checkpoint_fitted.ckpt" \
-    "$POSTEL/tools/run_fit.sh" "$root" "$out" "$C/$1_eval_$2.json" > /dev/null 2>&1
+  for try in 1 2 3 4 5 6 7 8; do  # a short job of someone else can hold the memory just when a fit ends
+    rm -rf "$out"
+    FIT_SPIRAL_RESUME_PATH="$R/$1/checkpoint_fitted.ckpt" \
+      "$POSTEL/tools/run_fit.sh" "$root" "$out" "$C/$1_eval_$2.json" > /dev/null 2>&1
+    ok "$out" && break
+    sleep 40
+  done
   rm -f "$out/checkpoint_fitted.ckpt"  # zero-step resume: identical to the trained checkpoint
   log "eval $1 $2: $(cat "$out/DONE" 2>/dev/null || echo FAILED)"
 }
