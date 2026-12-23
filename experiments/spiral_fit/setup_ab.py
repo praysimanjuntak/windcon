@@ -56,6 +56,9 @@ Variants (automatic paths are fed as drawn_control_points.json, their own sampli
   V, TV, TVK  every checked patch and no human point collection: without tracks, with them, and
      with every track kept;  TVKp, Vp  TVK and V resumed for 5,000 more steps without tracks
      (set FIT_SPIRAL_RESUME_PATH to the parent's checkpoint)
+  TVKl  TVK at a tenth of the track weights;  VTp, VTlp  V resumed for 5,000 more steps with every
+     track kept, at full weight and at a tenth
+  VPclean, VPraw  V plus the unchecked traces of the window, cut or as published
   full_ATK  full_A with every track kept
   few family: A, Ig (gap-filled chains); rand, targ, orac (471 extra patches, select_patches.py);
      AR10, oracR10 (10-voxel deformation lattice); ALR, oracLR (fine lattice at the coarse rate);
@@ -116,6 +119,9 @@ AUTO_FILES = {  # relative to --postel
     "patches_raw": "onesheet_fit/raw",
     "patches_clean": "onesheet_fit/clean",
     "patches_tiles": "onesheet_fit/tiles",
+    # Every checked patch and those traces in one folder (links).
+    "patches_checked_clean": "onesheet_fit/checked_clean",
+    "patches_checked_raw": "onesheet_fit/checked_raw",
     "rays_tx": "wi/stores/TX_s1_ws8",
     "rays_tx_centre": "wi/stores/TX_s1_ws8_centre",
     "rays_published_thin": "wi/stores/published_thin",
@@ -128,6 +134,7 @@ NO_STRIP_DT = {"loss_weight_unattached_pcl_dt": 0.0}
 MORE_STRIPS = {"sample_count_unattached_pcls_per_step": 840}
 D_SETTINGS = NO_STRIP_DT | MORE_STRIPS
 KEEP_TRACKS = {"track_exclusion_radius": 0.0}
+LIGHT_TRACKS = {"loss_weight_track_radius": 5.0, "loss_weight_track_dt": 1.0}  # defaults 50 and 10
 NO_WINDING_INFERENCE = {"input_use_winding_inference": False}
 # Automatic relative windings in the relative-windings slot; two strip files share the strip
 # draws equally, so 1,680 keeps the chains' 840.
@@ -219,9 +226,16 @@ REGIMES = {
     "sparse_V": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_all"}),
     "sparse_TV": (False, None, TRACKS | PATCHES_ONLY, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
     "sparse_TVK": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
+    # Every track kept at a tenth of its weight, so that checked patches win where both exist.
+    "sparse_TVKl": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS | LIGHT_TRACKS, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
     # 5,000 more steps without tracks, resumed from sparse_TVK and, as the control, from sparse_V (fits.sh sets the parent).
     "sparse_TVKp": (False, None, PATCHES_ONLY | {"optimizer_num_training_steps": 35000}, False, {"verified_patches": "patches_all"}),
     "sparse_Vp": (False, None, PATCHES_ONLY | {"optimizer_num_training_steps": 35000}, False, {"verified_patches": "patches_all"}),
+    # The other way round: the winding count is settled without tracks (resumed from sparse_V), then they come in.
+    "sparse_VTp": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS | {"optimizer_num_training_steps": 35000}, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
+    "sparse_VTlp": (False, None, TRACKS | PATCHES_ONLY | KEEP_TRACKS | LIGHT_TRACKS | {"optimizer_num_training_steps": 35000}, False, TRACK_LINKS | {"verified_patches": "patches_all"}),
+    "sparse_VPclean": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_checked_clean"}),
+    "sparse_VPraw": (False, None, PATCHES_ONLY, False, {"verified_patches": "patches_checked_raw"}),
     "full_A": (True, None, {}, False),
     "full_B": (True, "auto", {}, False),
     # Every human input and every track.
